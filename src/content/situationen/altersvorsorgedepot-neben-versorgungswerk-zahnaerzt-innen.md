@@ -35,6 +35,7 @@ verwandt:
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
   - altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen
+  - altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen
 hinweise:
   - nach: "Wie viel darfst du freiwillig ins Versorgungswerk zahlen?"
     art: einschaetzen

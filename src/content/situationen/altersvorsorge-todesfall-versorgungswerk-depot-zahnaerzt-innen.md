@@ -38,6 +38,7 @@ verwandt:
   - berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
   - altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen
+  - altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen
 hinweise:
   - nach: "Wie sieht das in Zahlen aus?"
     art: einschaetzen
