@@ -20,7 +20,7 @@ faq:
   - frage: "Darf ich als Zahnärztin oder Zahnarzt neben dem Versorgungswerk ein Altersvorsorgedepot haben?"
     antwort: "Ja. Ab 01.01.2027 können nach § 10a Abs. 1 Satz 5 EStG auch Selbstständige mit freiberuflichen Einkünften, die für das Jahr eine Steuererklärung abgeben, und angestellte Pflichtmitglieder eines Versorgungswerks, die eine Einwilligung erteilen, gefördert werden, jeweils vor Vollendung des 67. Lebensjahres. Ein Verbot für Mitglieder eines Versorgungswerks steht nicht im Gesetz. Das Versorgungsstatut aus Sachsen-Anhalt (Stand 01.08.2025) enthält keine Regel zu privaten Vorsorgeverträgen."
   - frage: "Wird mein Beitrag zum Versorgungswerk auf die Zulage angerechnet?"
-    antwort: "Nach dem Wortlaut der Vorschriften ab 2027 nicht. Grundzulage und Kinderzulage richten sich nach den Beiträgen in den geförderten Vertrag (§§ 84, 85 EStG), der Mindesteigenbeitrag beträgt fest 120 Euro im Jahr (§ 86 EStG). Beiträge zum Versorgungswerk kommen in diesen Vorschriften nicht vor. Für Angestellte, die den Weg über Nummer 2 nehmen, ist die Versorgungsabgabe an das Versorgungswerk eine Voraussetzung der Förderung (§ 10a Abs. 1 Satz 5 Nr. 2 EStG). Das gilt für Verträge ab 2027; für vor 2027 abgeschlossene Verträge gilt bis zur Auszahlung das bisherige Recht (§ 52 Abs. 50a EStG)."
+    antwort: "Nach dem Wortlaut der Vorschriften ab 2027 nicht. Grundzulage und Kinderzulage richten sich nach den Beiträgen in den geförderten Vertrag (§§ 84, 85 EStG), der Mindesteigenbeitrag beträgt fest 120 Euro im Jahr (§ 86 EStG). Beiträge zum Versorgungswerk kommen in diesen Vorschriften nicht vor. Für Angestellte, die den Weg über Nummer 2 nehmen, ist die Versorgungsabgabe an das Versorgungswerk eine Voraussetzung der Förderung (§ 10a Abs. 1 Satz 5 Nr. 2 EStG). Das gilt für Verträge ab 2027; für vor 2027 abgeschlossene Verträge gilt bis zur Auszahlung das bisherige Recht, es sei denn, du schließt nach dem 31.12.2026 einen neuen zertifizierten Vertrag ab oder erklärst den Wechsel ins neue Recht (§ 52 Abs. 50a Satz 4 und 6 EStG)."
   - frage: "Wie viel darf ich zusätzlich ins Versorgungswerk einzahlen?"
     antwort: "Das regelt deine Satzung. In Sachsen-Anhalt darf die zusätzliche Beitragszahlung pro Kalenderjahr das 1,5-Fache des Regelbeitrags nicht übersteigen (§ 21 Abs. 1 VST). Mit dem Regelbeitrag 2026 von 18.860,40 Euro sind das rechnerisch 28.290,60 Euro im Jahr. Für Zahlungen nach Vollendung des 57. Lebensjahres gibt es nur die Hälfte der Punkte (§ 21 Abs. 2)."
   - frage: "Begrenzt die Satzung, wie viel ich in das Depot einzahle?"
@@ -36,6 +36,7 @@ verwandt:
   - altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen
   - altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen
+  - altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen
 hinweise:
   - nach: "Wie viel darfst du freiwillig ins Versorgungswerk zahlen?"
     art: einschaetzen

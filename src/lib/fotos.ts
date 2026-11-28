@@ -103,6 +103,8 @@ export const fotoJeSeite: Record<string, FotoKey> = {
   'berufsunfaehigkeit-zahnaerztin-berufsstart': 'patrick-04-hoch',
   'berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen': 'schreibtisch-01-hoch',
   'berufsunfaehigkeit-teilweise-zahnaerzt-innen': 'patrick-02-hoch',
+  // Altersvorsorgedepot Überblick (28.11.2026): Motiv, das auf 21 bis 25 nicht vorkommt, anders als Nachbarn 14 (patrick-02) und 21 (patrick-06).
+  'altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen': 'kollege-01-hoch',
   'altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen': 'patrick-06-hoch',
   // Altersvorsorge Todesfall (28.11.2026): anderes Motiv als Seite 21.
   'altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen': 'patrick-04-hoch',
