@@ -32,6 +32,7 @@ verwandt:
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen
   - altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen
+  - altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen
 hinweise:
   - nach: "Was gilt beim Auszahlungsplan bis 85 und danach?"
     art: mail
