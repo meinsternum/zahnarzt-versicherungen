@@ -165,6 +165,32 @@ export const grafiken = {
       fuss: 'Stand: 28.11.2026, Beispiel: Versorgungsstatut Sachsen-Anhalt (Stand 01.08.2025); Gesetz: Altersvorsorgereformgesetz, Änderungen ab 01.01.2027 (siehe Quellen).',
     },
   ],
+  'altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen': [
+    {
+      typ: 'tabelle', nach: 'Was ist der Unterschied zwischen Leibrente und Auszahlungsplan?',
+      titel: 'Leibrente und Auszahlungsplan im Vergleich',
+      spalten: ['', 'Lebenslange Leibrente', 'Leibrente aus 80 % mit Rest', 'Auszahlungsplan'],
+      zeilen: [
+        ['Laufzeit', 'Lebenslang', 'Lebenslang, beide Teile', 'Endet frühestens mit Vollendung des 85. Lebensjahres'],
+        ['Monatliche Höhe', 'Bleibt gleich oder steigt', '80-%-Teil bleibt gleich oder steigt, Rest in veränderlicher Höhe', 'Mindestens 80 % des Restkapitals geteilt durch die restlichen Monate, neu festgelegt alle bis zu drei Jahre'],
+        ['Restkapital', 'Ganzes Kapital wird in die Rente umgewandelt', 'Rest bleibt angelegt, auf Rechnung und Risiko des Vertragspartners', 'Wird am Ende mit der letzten Auszahlung ausgezahlt'],
+        ['Rentengarantiezeit', '10 oder 20 Jahre vereinbar', 'Gesetz nennt sie nur bei lebenslanger Leibrente', 'Im Wortlaut nicht vorgesehen'],
+      ],
+      fuss: 'Stand: 28.11.2026, nach § 1 Abs. 1 Satz 1 Nr. 2 und 4 und Abs. 1b AltZertG in der Fassung ab 01.01.2027 (siehe Quellen). Bei allen Formen bis zu 30 % des Kapitals außerhalb der Monatsleistungen, wenn der Vertrag es vorsieht.',
+    },
+    {
+      typ: 'tabelle', nach: 'Was gilt beim Auszahlungsplan bis 85 und danach?',
+      titel: 'Fiktives Beispiel: So rechnet der Auszahlungsplan',
+      spalten: ['Zeitpunkt', 'Kapital (erfunden)', 'Rechnung mit 80 %', 'Monatliche Auszahlung'],
+      zeilen: [
+        ['Beginn mit 65, Ende mit 85', '100.000 €', '80.000 € geteilt durch 240 Monate', '333,33 €'],
+        ['Beginn mit 65, 30 % zu Beginn gesondert ausgezahlt', '70.000 €', '56.000 € geteilt durch 240 Monate', '233,33 €'],
+        ['Stichtag nach drei Jahren, Fall A', '90.000 €', '72.000 € geteilt durch 204 Monate', '352,94 €'],
+        ['Stichtag nach drei Jahren, Fall B', '70.000 €', '56.000 € geteilt durch 204 Monate', '274,51 €'],
+      ],
+      fuss: 'Fiktives Beispiel mit erfundenen Zahlen, ohne Annahme zur Wertentwicklung, keine Prognose. Formel nach § 1 Abs. 1 Satz 1 Nr. 4 Buchst. b AltZertG in der Fassung ab 01.01.2027; 80 % ist der Mindestanteil.',
+    },
+  ],
   'altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen': [
     {
       typ: 'tabelle', nach: 'Was bekommen Hinterbliebene aus dem Versorgungswerk?',

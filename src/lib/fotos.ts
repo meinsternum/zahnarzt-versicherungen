@@ -110,6 +110,8 @@ export const fotoJeSeite: Record<string, FotoKey> = {
   'altersvorsorgedepot-foerderung-zahnaerzt-innen': 'patrick-03-hoch',
   // Depot neben dem Versorgungswerk (28.11.2026): anders als 21 (patrick-06), 22 (patrick-03) und 24 (patrick-04), nicht patrick-05 (ähnlich 04).
   'altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen': 'schreibtisch-02-hoch',
+  // Depot Auszahlungsplan oder Rente (28.11.2026): anders als 21 (patrick-06), 22 (patrick-03), 23 (schreibtisch-02) und 24 (patrick-04).
+  'altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen': 'patrick-02-hoch',
   'krankengeld-luecke-zahnaerzt-innen': 'schreibtisch-02-hoch',
   'pkv-oder-gkv-wechsel-zahnaerzt-innen': 'patrick-03-hoch',
   'krankentagegeld-praxisinhaber-zahnaerzt-innen': 'patrick-06-hoch',
