@@ -75,7 +75,7 @@ Eine feste Rentenhöhe sagt die Satzung nicht zu. Satzungsänderungen, die die V
 
 ## Was gilt beim Auszahlungsplan bis 85 und danach?
 
-Der Plan läuft mindestens bis zum 85. Geburtstag und endet dann mit einer Schlusszahlung. Das Gesetz regelt drei Punkte (§ 1 Abs. 1 Satz 1 Nr. 4 Buchst. b AltZertG ab 2027):
+Der Plan läuft mindestens bis zum 85. Geburtstag und endet mit einer Schlusszahlung, die ein etwaiges Restkapital enthält. Das Gesetz regelt drei Punkte (§ 1 Abs. 1 Satz 1 Nr. 4 Buchst. b AltZertG ab 2027):
 
 - Der Auszahlungsplan endet frühestens mit der Vollendung des 85. Lebensjahres. Ein späteres Ende ist nach dem Wortlaut möglich.
 - Die monatliche Auszahlung wird zu Beginn und danach wiederkehrend zu Stichtagen in gleichem zeitlichen Abstand von bis zu drei Jahren neu festgelegt. Dafür werden jeweils mindestens 80 Prozent des am Stichtag verbleibenden Kapitals durch die Zahl der Monate bis zum Ende des Plans geteilt.
