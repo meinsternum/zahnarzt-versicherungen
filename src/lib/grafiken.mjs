@@ -122,13 +122,13 @@ export const grafiken = {
       spalten: ['Frage', 'Kurzantwort', 'Ausführlich auf der Seite'],
       zeilen: [
         ['Wer wird gefördert?', 'Unter 67: mit eigener Praxis über Einkünfte aus selbständiger Arbeit und Steuererklärung, angestellt über Versorgungsabgabe und Einwilligung beim Versorgungswerk', 'Altersvorsorgedepot: Förderung für Zahnärzt*innen'],
-        ['Wie hoch ist die Zulage?', 'Grundzulage höchstens 540 € im Jahr, unter 25 einmalig 200 € mehr, Kinderzulage bis 300 € je Kind, Mindesteigenbeitrag 120 €', 'Altersvorsorgedepot: Förderung für Zahnärzt*innen'],
+        ['Wie hoch ist die Zulage?', 'Grundzulage höchstens 540 € im Jahr, einmalig 200 € mehr bei Beginn des Beitragsjahres vor dem 25. Geburtstag, Kinderzulage bis 300 € je Kind, Mindesteigenbeitrag 120 €', 'Altersvorsorgedepot: Förderung für Zahnärzt*innen'],
         ['Was ist mit dem Versorgungswerk?', 'Es bleibt; Beiträge dorthin kommen in den Vorschriften zur Zulage nach dem Wortlaut nicht vor', 'Depot neben dem Versorgungswerk: Was begrenzt die Satzung?'],
-        ['Wie wird ausgezahlt?', 'Monatlich, Beginn frühestens ab 65 und spätestens ab 70 (früher nur bei früher beginnender Leistung aus einem gesetzlichen Alterssicherungssystem): Leibrente, Leibrente aus 80 % oder Auszahlungsplan bis mindestens 85; bis 30 % gesondert', 'Depot: Auszahlungsplan oder Rente neben dem Versorgungswerk?'],
-        ['Was gilt im Todesfall?', 'Auszahlung kann Zulagen kosten; ausgenommen sind unter anderem Leistungen an Hinterbliebene und die Übertragung auf einen Vertrag des Ehegatten', 'Altersvorsorge im Todesfall bei Zahnärzt*innen'],
+        ['Wie wird ausgezahlt?', 'Monatlich: lebenslange Leibrente, Leibrente aus 80 % mit lebenslang veränderlichem Rest oder Auszahlungsplan bis mindestens 85; Beginn nicht vor 65 und spätestens mit 70, früher nur ab einer vor 65 beginnenden Leistung aus einem gesetzlichen Alterssicherungssystem', 'Depot: Auszahlungsplan oder Rente neben dem Versorgungswerk?'],
+        ['Was gilt im Todesfall?', 'Auszahlung kann Zulagen kosten; bei Verträgen ab 2027 ausgenommen unter anderem Leistungen an Hinterbliebene und die Übertragung auf einen Vertrag des Ehegatten, für ältere Verträge gilt die bisherige Fassung', 'Altersvorsorge im Todesfall bei Zahnärzt*innen'],
         ['Reicht das Versorgungswerk im Alter?', 'Das rechnest du mit deinem Bedarf und der Renteninformation deines Versorgungswerks nach', 'Reicht das Versorgungswerk im Alter für Zahnärzt*innen?'],
       ],
-      fuss: 'Stand: 28.11.2026, nach §§ 10a, 84 bis 86 und 93 EStG und § 1 AltZertG in der Fassung ab 01.01.2027 (siehe Quellen). Vereinfachte Übersicht, Einzelheiten und Fundstellen auf den genannten Seiten.',
+      fuss: 'Stand: 28.11.2026, nach §§ 10a, 84 bis 86 und 93 EStG (Verträge vor 2027: § 52 Abs. 51a) und § 1 AltZertG in der Fassung ab 01.01.2027 (siehe Quellen). Vereinfachte Übersicht, Einzelheiten und Fundstellen auf den genannten Seiten.',
     },
   ],
   'altersvorsorgedepot-foerderung-zahnaerzt-innen': [
