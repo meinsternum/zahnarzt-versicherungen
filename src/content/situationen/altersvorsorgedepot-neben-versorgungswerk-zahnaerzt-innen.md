@@ -74,7 +74,7 @@ In Sachsen-Anhalt zum Beispiel wirst du Pflichtmitglied, wenn du in die Zahnärz
 - **Mit eigener Praxis und niedrigerem Einkommen** kannst du einen geringeren Beitrag verlangen, nämlich den, der bei deinem Einkommen an die gesetzliche Rentenversicherung zu zahlen wäre.
 - **Angestellt** zahlst du auf Antrag nur den Beitrag, der ohne Befreiung an die gesetzliche Rentenversicherung zu zahlen wäre.
 
-Andere Vorsorgeverträge kommen in diesen Regeln nicht vor. Wie weit die Rente aus dem Versorgungswerk im Alter trägt, zeigt [Reicht das Versorgungswerk im Alter für Zahnärzt\*innen?](/ratgeber/altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen).
+Andere Vorsorgeverträge kommen in diesen Regeln nicht vor. Ob die [Rente aus dem Versorgungswerk im Alter reicht](/ratgeber/altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen), ist eine eigene Frage.
 
 ## Wie viel darfst du freiwillig ins Versorgungswerk zahlen?
 
@@ -83,13 +83,13 @@ In Sachsen-Anhalt bis zum 1,5-Fachen des Regelbeitrags im Jahr, zusätzlich zum 
 Zwei Haken gibt es dabei:
 
 - **Ab 57 zählt es nur noch halb.** Zahlst du nach deinem 57. Geburtstag zusätzlich ein, bekommst du dafür nur die Hälfte der Rentenpunkte.
-- **Bei Berufsunfähigkeit wird nicht hochgerechnet.** Wirst du früh berufsunfähig, zählen die zusätzlichen Punkte nur so, wie du sie eingezahlt hast. Das gilt nicht, wenn die Berufsunfähigkeit Folge eines Unfalls nach der Zahlung ist oder du nachweist, dass du bei der Zahlung gesund warst. Die Ausnahme musst du beim Versorgungswerk beantragen.
+- **Bei Berufsunfähigkeit wird nicht hochgerechnet.** Wirst du früh [berufsunfähig](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen), zählen die zusätzlichen Punkte nur so, wie du sie eingezahlt hast. Das gilt nicht, wenn die Berufsunfähigkeit Folge eines Unfalls nach der Zahlung ist oder du nachweist, dass du bei der Zahlung gesund warst. Die Ausnahme musst du beim Versorgungswerk beantragen.
 
 Diese Grenze betrifft nur Zahlungen ans Versorgungswerk. Was du in ein Depot steckst, zählt dort nicht mit. Für das Depot gilt eine eigene Grenze aus dem Gesetz: höchstens 6.840 Euro im Jahr pro Vertrag, Zulagen und Erträge nicht mitgerechnet. Gefördert werden höchstens zwei Verträge, die du ab 2027 abschließt.
 
 ## Ab wann zahlen Versorgungswerk und Depot?
 
-Das Versorgungswerk in Sachsen-Anhalt regulär ab 67, das Depot frühestens ab 65.
+Das Versorgungswerk in Sachsen-Anhalt regulär ab 67, das Depot frühestens ab 65. Beim Versorgungswerk bleibt es ein Beispiel: Altersgrenzen, Kürzungen und Zuschläge regelt jedes Versorgungswerk in seiner eigenen Satzung, prüf sie also für deines.
 
 **Versorgungswerk.** Die Altersrente beginnt im Monat nach deinem 67. Geburtstag. Du kannst sie bis zu fünf Jahre vorziehen, bist du zwischen 1961 und 1965 geboren, sogar bis zu sieben Jahre, aber nicht vor dem 60. Geburtstag. Für jedes Jahr früher wird die Rente um 4 Prozent gekürzt, wer bis 2004 eingetreten ist, muss mit einer weiteren Kürzung rechnen. Umgekehrt kannst du den Beginn bis zum 72. Geburtstag hinausschieben. Dann steigt die Rente um 4,5 Prozent je Jahr.
 
@@ -107,7 +107,9 @@ Auch das Depot zahlt monatlich, du hast aber mehr Auswahl:
 - eine lebenslange Rente aus 80 Prozent des Kapitals, der Rest bleibt angelegt und wird später in schwankender Höhe ausgezahlt,
 - ein Auszahlungsplan, der frühestens mit 85 endet.
 
-Bis zu 30 Prozent des Kapitals kannst du dir zu Beginn auf einmal auszahlen lassen, wenn dein Vertrag das vorsieht. Was mit Versorgungswerk und Depot im Todesfall passiert, steht auf [Altersvorsorge im Todesfall bei Zahnärzt\*innen](/ratgeber/altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen).
+Was für die lebenslange Rente und was für den Auszahlungsplan spricht, erklären wir auf [Auszahlungsplan oder lebenslange Rente beim Altersvorsorgedepot](/ratgeber/altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen).
+
+Bis zu 30 Prozent des Kapitals kannst du dir zu Beginn auf einmal auszahlen lassen, wenn dein Vertrag das vorsieht. Und was mit beidem passiert, wenn du stirbst, steht in unserem Beitrag zur [Altersvorsorge im Todesfall](/ratgeber/altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen).
 
 ## Was steht nicht in der Satzung?
 

@@ -122,7 +122,7 @@ const krumenKopf = [{ name: 'Startseite', href: '/' }, ...krumen];
                 <h2 id="quellen">Quellen</h2>
                 <ol class="quellen-liste">
                   {d.quellen.map((q) => (
-                    <li>{q.url ? <a href={q.url}>{q.titel}</a> : q.titel}{q.url && <span class="url">{q.url.replace(/^https?:\/\//, '')}</span>}</li>
+                    <li>{q.url ? <a href={q.url} target="_blank" rel="noopener">{q.titel}</a> : q.titel}{q.url && <span class="url">{q.url.replace(/^https?:\/\//, '')}</span>}</li>
                   ))}
                 </ol>
                 <p class="quellen-stand">Stand dieser Seite: {datumDe(d.stand)}. Fassungen und Abrufdaten der Quellen stehen im Hinweis am Ende des Textes.</p>
