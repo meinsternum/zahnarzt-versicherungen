@@ -1,10 +1,10 @@
 ---
 frage: "Was passiert bei Zahnärzt*innen mit Versorgungswerk und Altersvorsorgedepot im Todesfall?"
 titel: "Altersvorsorge im Todesfall bei Zahnärzt*innen"
-kurzantwort: "Das Versorgungswerk für Zahnärzt*innen sichert Hinterbliebene mit Renten ab, vererben lassen sich die Ansprüche nach der Satzung aus Westfalen-Lippe nicht. Beim Altersvorsorgedepot kann eine Auszahlung im Todesfall Zulagen kosten, wenn keine Ausnahme greift."
+kurzantwort: "Das Versorgungswerk zahlt den Hinterbliebenen von Zahnärzt*innen Renten, vererben lassen sich die Ansprüche nach der Satzung aus Westfalen-Lippe nicht. Beim Altersvorsorgedepot können im Todesfall Zulagen verloren gehen. Ausnahmen gibt es etwa, wenn das Geld an Hinterbliebene oder in einen Vertrag des Ehepartners geht."
 metaDescription: "Was Hinterbliebene von Zahnärzt*innen aus Versorgungswerk und Altersvorsorgedepot bekommen: Renten, Wartezeit der Ehe, Zulagenrückzahlung. Mit Satzungen."
 status: freigegeben
-stand: "2026-11-28"
+stand: "2026-12-01"
 pruefenBis: "2027-01-15"
 reihenfolge: 24
 quellen:
@@ -20,19 +20,19 @@ quellen:
     url: "https://www.bzaek.de/fileadmin/PDFs/b/schritte_in_das_zahnaerztliche_berufsleben.pdf"
 faq:
   - frage: "Kann ich Ansprüche aus dem Versorgungswerk vererben?"
-    antwort: "Nach der Satzung aus Westfalen-Lippe nicht. Anwartschaften und Ansprüche können dort nicht abgetreten, übertragen oder vererbt werden, und bereits gezahlte Beiträge werden nur erstattet, soweit die Satzung es ausdrücklich zulässt (§ 57). Hinterbliebene erhalten stattdessen Renten nach den Hinterbliebenenregeln. Maßgeblich ist die Satzung deines Versorgungswerks."
+    antwort: "Nach der Satzung aus Westfalen-Lippe nicht. Ansprüche lassen sich dort weder vererben noch übertragen, und gezahlte Beiträge gibt es nur zurück, wenn die Satzung das ausdrücklich vorsieht. Stattdessen bekommen Hinterbliebene Renten. Maßgeblich ist die Satzung deines Versorgungswerks."
   - frage: "Wie hoch ist die Witwen- oder Witwerrente im Versorgungswerk?"
-    antwort: "In Westfalen-Lippe beträgt sie bei Rentenbeginn 60 Prozent der Berechnungsgrundlage, bei größerem Altersabstand weniger, außer bei Ehen, die vor dem 01.01.2010 geschlossen wurden (§ 54 Abs. 4, § 69 Abs. 4). In Niedersachsen sind es 60 Prozent der zuletzt bezogenen Rente oder der Anwartschaft auf Altersrente, für ältere Ehen und Mitgliedschaften zwei Drittel (§ 18 Abs. 1, 1a). Dein Versorgungswerk kann es anders regeln."
+    antwort: "In Westfalen-Lippe beträgt sie 60 Prozent der Rente, auf die du Anspruch hattest. Ist dein Ehepartner deutlich jünger, wird sie gekürzt, außer bei Ehen, die vor 2010 geschlossen wurden. In Niedersachsen sind es ebenfalls 60 Prozent, bei älteren Ehen und Mitgliedschaften zwei Drittel. Dein Versorgungswerk kann es anders regeln."
   - frage: "Bekommen unverheiratete Partner eine Rente aus dem Versorgungswerk?"
-    antwort: "In den gelesenen Regelungen zur Witwen- und Witwerrente ist von Ehe die Rede, in Niedersachsen zusätzlich von eingetragenen Lebenspartnerschaften (§ 18 Abs. 2). Partner ohne Trauschein werden dort nicht genannt. Frag dein Versorgungswerk, wer nach seiner Satzung Hinterbliebene ist."
+    antwort: "In den Satzungen aus Westfalen-Lippe und Niedersachsen nicht. Dort ist von Ehe und eingetragener Lebenspartnerschaft die Rede, Partner ohne Trauschein kommen nicht vor. Frag dein Versorgungswerk, wer nach seiner Satzung als Hinterbliebene gilt."
   - frage: "Was bekommen Kinder aus dem Versorgungswerk?"
-    antwort: "Eine Waisenrente. In Westfalen-Lippe zahlt das Versorgungswerk sie bis zum 18. Geburtstag und bei Schul- oder Berufsausbildung längstens bis zum 27. (§ 46). In Niedersachsen läuft sie bis zum 18., bei Ausbildung auf Antrag bis zum 25. Geburtstag (§ 19 Abs. 2)."
+    antwort: "Eine Waisenrente. In Westfalen-Lippe läuft sie bis zum 18. Geburtstag, während einer Schul- oder Berufsausbildung längstens bis zum 27. In Niedersachsen bis zum 18., bei Ausbildung auf Antrag bis zum 25. Geburtstag."
   - frage: "Muss ich beim Altersvorsorgedepot Zulagen zurückzahlen, wenn ich sterbe?"
-    antwort: "Das kann sein. Nach § 93 Abs. 1 Satz 2 EStG gelten auch Auszahlungen im Fall des Todes als schädliche Verwendung, dann sind die darauf entfallenden Zulagen und gesondert festgestellten Beträge zurückzuzahlen. Ausgenommen sind ab 2027 unter anderem Leistungen an Hinterbliebene, etwa aus einer Rentengarantiezeit, und die Übertragung auf einen Vertrag des Ehegatten (§ 93 Abs. 1 Satz 4 in der Fassung ab 01.01.2027)."
+    antwort: "Das kann sein. Wird das geförderte Geld im Todesfall einfach ausgezahlt, müssen die Zulagen und eine zusätzliche Steuerersparnis zurückgezahlt werden. Ab 2027 gilt das unter anderem nicht für Leistungen an Hinterbliebene, etwa aus einer Rentengarantiezeit, und nicht, wenn das Geld in einen Altersvorsorgevertrag des Ehepartners fließt."
   - frage: "Kann ich beim Altersvorsorgedepot einen Todesfallschutz dazuwählen?"
-    antwort: "Das Gesetz sieht für zertifizierte Verträge ab 2027 als ergänzende Absicherung nur eine Rentengarantiezeit von zehn oder zwanzig Jahren vor, also eine Mindestauszahlungsdauer bei einer lebenslangen Leibrente (§ 1 Abs. 1 Satz 1 Nr. 2 Buchst. b AltZertG in der Fassung ab 2027). Was der einzelne Vertrag anbietet, steht in seinen Bedingungen."
+    antwort: "Nur sehr begrenzt. Das Gesetz erlaubt für Verträge ab 2027 als Zusatz nur eine Rentengarantiezeit von zehn oder zwanzig Jahren bei einer lebenslangen Rente. Stirbst du in dieser Zeit, wird die Rente bis zu deren Ende weitergezahlt. Was der einzelne Vertrag anbietet, steht in seinen Bedingungen."
   - frage: "Gilt für den Ehegatten etwas Besonderes beim Altersvorsorgedepot?"
-    antwort: "Ja. Wird gefördertes Vermögen im Todesfall auf einen Altersvorsorgevertrag des Ehegatten übertragen, besteht keine Rückzahlungspflicht für Zulagen und Steuerermäßigung. Voraussetzung ist unter anderem, dass die Ehegatten nicht dauernd getrennt lebten und in der EU oder im EWR wohnten (§ 93 Abs. 1 Satz 4 Buchst. c EStG in der Fassung ab 01.01.2027)."
+    antwort: "Ja. Fließt das geförderte Geld im Todesfall in einen Altersvorsorgevertrag des Ehepartners, müssen keine Zulagen zurückgezahlt werden. Voraussetzung ist unter anderem, dass ihr nicht dauerhaft getrennt gelebt und in der EU oder im EWR gewohnt habt."
 verwandt:
   - altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen
   - berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen
@@ -53,84 +53,89 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Wenn dir etwas passiert, bekommen deine Angehörigen doch das ganze Geld aus dem Versorgungswerk.“ So einfach ist es nicht. Als Zahnärztin oder Zahnarzt bist du in der Regel Pflichtmitglied deiner Kammer und damit im Versorgungswerk, das Hinterbliebene in erster Linie mit Renten absichert. Wer zusätzlich ein Altersvorsorgedepot plant, trifft auf eine eigene Regel für den Todesfall. Diese Seite zeigt beides.
+„Wenn mir etwas passiert, bekommt meine Familie doch das Geld aus dem Versorgungswerk.“ Das hören wir oft, und ganz so einfach ist es nicht. Das Versorgungswerk zahlt deiner Familie Renten, ein vererbbares Guthaben gibt es dort in der Regel nicht. Und wer zusätzlich ein Altersvorsorgedepot plant, sollte wissen, dass beim Tod Zulagen verloren gehen können. Hier erklären wir beides.
 
 ## Was bekommen Hinterbliebene aus dem Versorgungswerk?
 
-Renten für Witwe oder Witwer und für Kinder, nach den Regeln deiner Satzung. Zwei Beispiele mit Fassungsdatum zeigen, dass die Satzungen im Detail verschieden sind.
+Eine Rente für deinen Ehepartner und eine Waisenrente für deine Kinder. Wie hoch sie ausfallen, regelt jedes Versorgungswerk in seiner eigenen Satzung. Wir zeigen es dir beispielsweise an zwei Versorgungswerken, denn die Unterschiede stecken im Detail.
 
-**Westfalen-Lippe (Satzung des Versorgungswerkes, Stand Juli 2026).** Die Witwen- oder Witwerrente beträgt bei Rentenbeginn 60 Prozent der Berechnungsgrundlage. Das ist bei einem Mitglied, das Altersrente bezog oder beziehen konnte, die Altersrente, bei einem Mitglied mit Berufsunfähigkeitsrente diese Rente, sonst die Berufsunfähigkeitsrente, die zu zahlen gewesen wäre (§ 54 Abs. 1 bis 3). Ist die Hinterbliebene oder der Hinterbliebene mindestens zehn Jahre jünger als du, sinkt der Anteil auf 45 Prozent, bei mindestens 20 Jahren auf 30 Prozent, bei mindestens 30 Jahren auf 15 Prozent. Bei mindestens 40 Jahren Altersabstand entfällt die Rente. Maßgeblich ist der Unterschied der Geburtsjahre (§ 54 Abs. 4). Das gilt nicht für Ehen, die vor dem 01.01.2010 geschlossen wurden: Dort entfällt die Kürzung wegen des Altersunterschieds (§ 69 Abs. 4). Die Waisenrente beträgt 15 Prozent der Berechnungsgrundlage, bei Vollwaisen 30 Prozent. Alle Hinterbliebenenrenten zusammen dürfen die Berechnungsgrundlage nicht übersteigen (§ 54 Abs. 4).
+**Beispiel Westfalen-Lippe (Satzung, Stand Juli 2026).** Dein Ehepartner bekommt 60 Prozent der Rente, die dir zugestanden hätte. Bist du schon in Rente oder hättest du in Rente gehen können, ist das deine Altersrente, sonst deine Berufsunfähigkeitsrente. Ist dein Ehepartner deutlich jünger als du, wird gekürzt: ab zehn Jahren Unterschied auf 45 Prozent, ab 20 Jahren auf 30 Prozent, ab 30 Jahren auf 15 Prozent. Ab 40 Jahren gibt es keine Witwen- oder Witwerrente mehr. Es zählen dabei nur die Geburtsjahre. Für Ehen, die vor 2010 geschlossen wurden, gilt diese Kürzung nicht. Jedes Kind bekommt 15 Prozent, Vollwaisen 30 Prozent. Zusammen dürfen alle Hinterbliebenenrenten nicht höher sein als die Rente, die dir zugestanden hätte.
 
-**Niedersachsen (Satzung ABH, Stand 01.02.2024).** Die Witwen- oder Witwerrente beträgt 60 Prozent der zuletzt bezogenen Rente. Besteht eine Anwartschaft auf Altersrente, sind es 60 Prozent dieser Anwartschaft nach § 15 Abs. 6. Wer vor dem 01.01.2017 geheiratet und vor diesem Tag die Mitgliedschaft begründet hat, bekommt zwei Drittel (§ 18 Abs. 1, 1a). Für ab dem 01.12.2019 geschlossene Ehen sinkt der Anteil bei größerem Altersabstand (§ 18 Abs. 1c). Die Waisenrente beträgt ein Sechstel, für Vollwaisen ein Drittel (§ 19 Abs. 1).
+**Beispiel Niedersachsen (Satzung, Stand 01.02.2024).** Auch hier bekommt dein Ehepartner 60 Prozent deiner Rente oder deines Anspruchs auf Altersrente. Wer vor 2017 geheiratet hat und schon vorher Mitglied war, bekommt zwei Drittel. Für Ehen ab Dezember 2019 gibt es bei großem Altersabstand ebenfalls Kürzungen. Kinder bekommen ein Sechstel, Vollwaisen ein Drittel.
 
 ## Kann ich meine Ansprüche im Versorgungswerk vererben?
 
-Nach der Satzung aus Westfalen-Lippe nicht. Anwartschaften und Ansprüche können dort nicht abgetreten, übertragen oder vererbt werden, und bereits gezahlte Beiträge werden nur erstattet, wenn die Satzung es ausdrücklich zulässt (§ 57). Es gibt aber ein Sterbegeld, und das nur in einem engen Fall: Hat das Mitglied keine Versorgungsleistungen bezogen und gibt es keine anspruchsberechtigten Hinterbliebenen, erhält auf Antrag, wer die Bestattung bezahlt hat, die nachgewiesenen und angemessenen Kosten, höchstens aber das Doppelte der Berufsunfähigkeitsrente, die zu zahlen gewesen wäre (§ 50).
+Nach der Satzung aus Westfalen-Lippe nicht. Deine Ansprüche lassen sich weder vererben noch übertragen, und gezahlte Beiträge gibt es nur zurück, wenn die Satzung das ausdrücklich vorsieht. Konkret heißt das: Gibt es keinen Ehepartner und keine Kinder mit Anspruch auf eine Rente, bekommt deine Familie aus deinen Beiträgen in der Regel nichts zurück.
 
-Eine Ausnahme betrifft Altbeiträge: Hat ein Mitglied schon vor dem 01.01.2005 Beiträge gezahlt, steht bei vorzeitigem Tod die Kapitalleistung aus diesen Beiträgen der Witwe oder dem Witwer zu, abzüglich des Werts der Waisenrenten (§ 68 Abs. 5).
+Ganz ohne Leistung geht deine Familie dann aber nicht aus. Hast du selbst noch keine Rente bezogen und gibt es keine Hinterbliebenen mit Anspruch, zahlt das Versorgungswerk auf Antrag ein Sterbegeld an die Person, die die Beerdigung bezahlt hat. Erstattet werden die nachgewiesenen, angemessenen Kosten, höchstens das Doppelte deiner Berufsunfähigkeitsrente.
 
-Wie dein eigenes Versorgungswerk das regelt, steht in dessen Satzung. In den gelesenen Paragrafen der Niedersächsischen Satzung geht es um Renten für Witwe, Witwer und Waisen (§§ 18, 19).
+Eine Besonderheit gibt es für langjährige Mitglieder: Wer schon vor 2005 Beiträge gezahlt hat, dessen Witwe oder Witwer bekommt bei einem frühen Tod aus diesen alten Beiträgen eine Kapitalleistung, abzüglich des Werts der Waisenrenten.
+
+Wie dein eigenes Versorgungswerk das regelt, steht in seiner Satzung. In Niedersachsen geht es in den Regeln für Hinterbliebene ebenfalls um Renten für Witwe, Witwer und Waisen.
 
 ## Wer zählt als Hinterbliebene?
 
-In Westfalen-Lippe ist Witwe oder Witwer, wer standesamtlich geheiratet hat und dessen Ehe bis zum Tod bestand (§ 45 Abs. 2). Eingetragene Partnerschaften nennt die Satzung in § 49 Abs. 2, und für bis zum 30.09.2017 geschlossene eingetragene Lebenspartnerschaften gilt eine Gleichstellung mit der Ehe (§ 69 Abs. 4). In Niedersachsen gelten die Regeln auch für eingetragene Lebenspartnerschaften (§ 18 Abs. 2). Partner ohne Trauschein stehen in diesen Paragrafen nicht.
+Vor allem dein Ehepartner und deine Kinder. In Westfalen-Lippe zählt die standesamtliche Ehe, die bis zu deinem Tod bestanden hat. Eingetragene Lebenspartnerschaften sind dort und in Niedersachsen der Ehe gleichgestellt, in Westfalen-Lippe für Partnerschaften bis September 2017. Partner ohne Trauschein kommen in beiden Satzungen nicht vor. Lebst du unverheiratet zusammen, ist das ein Punkt, den du dir genauer anschauen solltest.
 
-Beide Satzungen kennen außerdem eine Wartezeit für späte Ehen. In Westfalen-Lippe besteht Anspruch auf Hinterbliebenenrente nur, wenn eine Ehe, die nach dem Antrag auf Berufsunfähigkeitsrente oder in der Zeit geschlossen wurde, in der du Altersrente beziehst oder beziehen kannst, mindestens drei Jahre bestand (§ 49 Abs. 2). In Niedersachsen gibt es keinen Anspruch, wenn die Ehe später als 36 Monate vor dem Tod oder vor dem Rentenbeginn geschlossen wurde, außer der Tod ist Folge eines Unfalls nach der Eheschließung und die Ehe wurde vor Rentenbeginn geschlossen (§ 18 Abs. 1b).
+Wichtig ist an der Stelle auch eine Wartezeit für späte Ehen:
 
-Kinder gelten in Westfalen-Lippe als Kinder, wenn sie eheliche, nichteheliche, für ehelich erklärte oder als Kind angenommene Kinder sind (§ 46 Abs. 2). In Niedersachsen zählen angenommene Kinder nur, wenn die Adoption vor dem 55. Geburtstag des Mitglieds erfolgte (§ 19 Abs. 3).
+- **Westfalen-Lippe:** Heiratest du erst, nachdem du Berufsunfähigkeitsrente beantragt hast oder schon in Rente gehen könntest, muss die Ehe mindestens drei Jahre bestanden haben.
+- **Niedersachsen:** Wurde die Ehe weniger als 36 Monate vor dem Tod oder vor Rentenbeginn geschlossen, gibt es keine Rente. Ausnahme: Der Tod ist Folge eines Unfalls nach der Hochzeit, und ihr habt vor Rentenbeginn geheiratet.
+
+Als Kinder zählen leibliche und adoptierte Kinder. In Niedersachsen gilt eine Adoption allerdings nur, wenn sie vor deinem 55. Geburtstag erfolgt ist.
 
 ## Wie sieht das in Zahlen aus?
 
-*Fiktives Beispiel mit erfundenen Zahlen, nach der Satzung aus Westfalen-Lippe, Stand Juli 2026, keine Prognose.* Die Ausgangslage:
+*Fiktives Beispiel mit erfundenen Zahlen nach der Satzung aus Westfalen-Lippe, keine Prognose.*
 
-- Dr. M. ist verheiratet und stirbt. Die Berechnungsgrundlage nach § 54 Abs. 1 beträgt angenommen 3.000 Euro im Monat.
-- Die Ehe wurde 2015 geschlossen und besteht seit vielen Jahren, die Wartezeit nach § 49 Abs. 2 spielt keine Rolle. Die Kürzung wegen des Altersunterschieds gilt, weil die Ehe nach dem 01.01.2010 geschlossen wurde (§ 69 Abs. 4).
-- Ein minderjähriges Kind ist Halbwaise.
+Dr. M. ist verheiratet und stirbt. Die Rente, die ihr zugestanden hätte, beträgt angenommen 3.000 Euro im Monat. Sie hat 2015 geheiratet, die Ehe besteht also lange genug, und weil sie nach 2010 geschlossen wurde, kann der Altersabstand die Rente kürzen. Dazu gibt es ein minderjähriges Kind.
 
-Der Altersabstand zum Ehepartner entscheidet, deshalb rechnen wir zwei Fälle:
+Wie viel der Ehepartner bekommt, hängt am Altersabstand. Deshalb zwei Fälle:
 
-- **Fall A:** Der Ehepartner ist vier Geburtsjahre jünger. Es bleibt bei 60 Prozent: 3.000 × 0,60 = 1.800 Euro im Monat.
-- **Fall B:** Der Ehepartner ist zwölf Geburtsjahre jünger, also mindestens zehn. Der Anteil sinkt auf 45 Prozent: 3.000 × 0,45 = 1.350 Euro im Monat.
+- **Ehepartner vier Jahre jünger:** Es bleibt bei 60 Prozent, also 1.800 Euro im Monat.
+- **Ehepartner zwölf Jahre jünger:** Die Rente sinkt auf 45 Prozent, also 1.350 Euro im Monat.
 
-Das Kind bekommt in beiden Fällen 15 Prozent: 3.000 × 0,15 = 450 Euro im Monat. Im Fall A sind das zusammen 2.250 Euro, im Fall B 1.800 Euro. Beide Summen liegen unter der Berechnungsgrundlage, die Kürzungsregel greift also nicht. Alle Werte vor Steuern und ohne Kranken- und Pflegeversicherung.
+Das Kind bekommt in beiden Fällen 15 Prozent, also 450 Euro im Monat. Zusammen sind das 2.250 Euro oder 1.800 Euro, je nach Altersabstand. Alle Beträge vor Steuern und vor Kranken- und Pflegeversicherung.
 
-Derselbe Todesfall ergibt also je nach Altersabstand eine andere Rente. Genau deshalb lohnt es sich, die eigene Satzung einmal mit den eigenen Daten durchzurechnen.
+Derselbe Todesfall, zwei verschiedene Renten. Genau deshalb lohnt es sich aus unserer Sicht, die eigene Satzung einmal mit den Daten der eigenen Familie durchzurechnen.
 
 ## Was passiert beim Altersvorsorgedepot im Todesfall?
 
-Das hängt davon ab, was mit dem geförderten Kapital geschieht. Das Altersvorsorgereformgesetz vom 26.05.2026 (BGBl. 2026 I Nr. 156) öffnet die Förderung ab dem 01.01.2027 auch für Selbstständige mit Einkünften aus Gewerbebetrieb oder freiberuflicher Tätigkeit und für angestellte Pflichtmitglieder berufsständischer Versorgungseinrichtungen, jeweils nur vor dem 67. Lebensjahr und unter weiteren Voraussetzungen (§ 10a Abs. 1 Satz 5 Nr. 1 und 2 EStG in der Fassung ab 2027). Für Zahnärzt\*innen mit Versorgungswerk-Mitgliedschaft oder eigener Praxis kann das Depot deshalb in Frage kommen.
+Ab 2027 können auch Zahnärzt\*innen mit Versorgungswerk ein gefördertes Altersvorsorgedepot haben, angestellt wie mit eigener Praxis. Wie das geht, erklären wir bei der [Förderung des Altersvorsorgedepots](/ratgeber/altersvorsorgedepot-foerderung-zahnaerzt-innen). Für den Todesfall gilt eine eigene Regel.
 
-Im Todesfall gilt: Auch Auszahlungen im Fall des Todes des Zulageberechtigten gehören zur schädlichen Verwendung (§ 93 Abs. 1 Satz 2 EStG). Dann sind die auf das ausgezahlte geförderte Vermögen entfallenden Zulagen und die nach § 10a Abs. 4 gesondert festgestellten Beträge zurückzuzahlen (§ 93 Abs. 1 Satz 1, Rückzahlungsbetrag). Keine Rückzahlung gibt es unter anderem für den Teil, der
+Wird das geförderte Geld nach deinem Tod einfach ausgezahlt, etwa an deine Erben, müssen die Zulagen zurückgezahlt werden. Hattest du über die Zulage hinaus einen Steuervorteil, gilt das auch für ihn. Das Gesetz nennt das „schädliche Verwendung“.
 
-- im Todesfall auf einen Altersvorsorgevertrag des Ehegatten übertragen wird, wenn die Ehegatten nicht dauernd getrennt lebten und in der EU oder im EWR ihren Wohnsitz oder gewöhnlichen Aufenthalt hatten (§ 93 Abs. 1 Satz 4 Buchst. c),
-- als Leistung an Hinterbliebene ausgezahlt wird, etwa aus einer vereinbarten Rentengarantiezeit oder einer zusätzlichen Hinterbliebenenabsicherung (Buchst. a und b, in der Fassung ab 01.01.2027).
+Es gibt aber Ausnahmen. Die beiden wichtigsten: Keine Zulagen gehen verloren, wenn
 
-Für Verträge, die vor dem 01.01.2027 abgeschlossen wurden, gilt Satz 4 weiter in der bisherigen Fassung (§ 52 Abs. 51a EStG). Das Gesetz sagt dort nicht dasselbe wie ab 2027, deshalb zählt das Abschlussdatum.
+- das Geld in einen Altersvorsorgevertrag deines Ehepartners fließt. Voraussetzung ist unter anderem, dass ihr nicht dauerhaft getrennt gelebt und in der EU oder im EWR gewohnt habt.
+- das Geld als Leistung an Hinterbliebene ausgezahlt wird, etwa aus einer Rentengarantiezeit.
 
-Ob und wie ein Anbieter Kapital im Todesfall an Erben auszahlt, regelt der Vertrag. Für die Zulagen ist das Gesetz maßgeblich.
+Diese Regeln gelten für Verträge ab 2027. Für ältere Riester-Verträge gelten die bisherigen Regeln weiter, und die sind nicht ganz dieselben.
+
+Ob und wie dein Anbieter das Kapital im Todesfall auszahlt, steht in deinem Vertrag. Ob du Zulagen zurückzahlen musst, regelt das Gesetz.
 
 ## Kann ich beim Depot Hinterbliebene absichern?
 
-Nur in engen Grenzen. Das Gesetz lässt für zertifizierte Altersvorsorgeverträge ab 2027 als ergänzende Absicherung nur die Rentengarantiezeit zu: eine Mindestauszahlungsdauer von zehn oder zwanzig Jahren bei einer lebenslangen Leibrente (§ 1 Abs. 1 Satz 1 Nr. 2 Buchst. b AltZertG in der Fassung ab 2027). Für ein Altersvorsorgedepot gilt diese Anforderung ebenfalls (§ 1 Abs. 1b Satz 2 Nr. 1 AltZertG in der Fassung ab 2027). Die Beitragsanteile, die in eine solche Rentengarantiezeit fließen, zählen zu den Altersvorsorgebeiträgen (§ 82 Abs. 3 Satz 1 EStG in der Fassung ab 2027).
+Nur in engen Grenzen. Als Zusatz erlaubt das Gesetz für Verträge ab 2027 nur eine Rentengarantiezeit von zehn oder zwanzig Jahren, und zwar bei einer lebenslangen Rente. Das gilt auch für das Depot.
 
-Vereinfacht gesagt: Läuft die Rente, solange du lebst, und stirbst du in der Garantiezeit, wird die Rente bis zu deren Ende weitergezahlt. Wer sie dann bekommt, regelt der Vertrag; ohne Rückzahlung der Zulagen bleibt die Auszahlung, wenn sie an Hinterbliebene geht. Einen weitergehenden Todesfallschutz sieht das Gesetz für diese Verträge nicht vor. Wie ein Anbieter die Rentengarantiezeit und den Todesfall im Auszahlplan in seinen Bedingungen umsetzt, siehst du erst, wenn Verträge am Markt sind.
+Vereinfacht gesagt: Du bekommst eine Rente, solange du lebst. Stirbst du innerhalb der Garantiezeit, wird die Rente bis zu ihrem Ende weitergezahlt. Wer sie dann bekommt, regelt der Vertrag. Geht sie an Hinterbliebene, bleiben die Zulagen erhalten. Mehr Todesfallschutz sieht das Gesetz für diese Verträge nicht vor. Wie die Anbieter die Garantiezeit genau umsetzen, wird sich zeigen, wenn die ersten Verträge angeboten werden. Was für die lebenslange Rente und was für den Auszahlungsplan spricht, erklären wir bei [Auszahlungsplan oder lebenslange Rente](/ratgeber/altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen).
 
 ## Worauf du achten kannst
 
-- Lies in der Satzung deines Versorgungswerks die Abschnitte zu Witwen-, Witwer- und Waisenrente und zur Wartezeit für Ehen.
-- Prüfe, ob dein Partner nach der Satzung als Hinterbliebener gilt, besonders ohne Trauschein.
-- Rechne den Altersabstand zum Partner in die Hinterbliebenenrente ein.
-- Wenn du ein Altersvorsorgedepot erwägst: Frag den Anbieter, was im Todesfall mit Kapital und Zulagen geschieht und ob der Vertrag eine Rentengarantiezeit hat.
-- Wenn du verheiratet bist: Frag, ob der Anbieter die Übertragung auf den Vertrag des Ehegatten vorsieht.
+- Schau in der Satzung deines Versorgungswerks nach, was zu Witwen-, Witwer- und Waisenrente und zur Wartezeit bei später Ehe drinsteht.
+- Prüf, ob dein Partner überhaupt als Hinterbliebener zählt, vor allem ohne Trauschein.
+- Rechne den Altersabstand zu deinem Partner mit ein.
+- Beim Altersvorsorgedepot: Frag den Anbieter, was im Todesfall mit Kapital und Zulagen passiert und ob es eine Rentengarantiezeit gibt.
+- Bist du verheiratet: Frag, ob der Anbieter die Übertragung auf einen Vertrag deines Ehepartners vorsieht.
 
-Wie weit die Altersrente des Versorgungswerks im Leben trägt, steht auf [Reicht das Versorgungswerk im Alter für Zahnärzt\*innen?](/ratgeber/altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen). Was das Versorgungswerk bei Berufsunfähigkeit zahlt, zeigt [Reicht die BU-Rente des Versorgungswerks für Zahnärzt\*innen?](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen).
+Ob die [Rente aus dem Versorgungswerk im Alter reicht](/ratgeber/altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen) und was es bei [Berufsunfähigkeit zahlt](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen), erklären wir in eigenen Beiträgen.
 
 ## Unsere Einschätzung
 
-Aus unserer Sicht ist die Hinterbliebenenversorgung des Versorgungswerks ein solider Baustein, aber kein Erbe im Sinne eines Kapitals, das du frei verteilen kannst. Wir empfehlen drei Schritte: Rechne die Hinterbliebenenrente deines Versorgungswerks einmal mit den Daten deiner Familie durch, vor allem bei großem Altersabstand oder später Ehe. Kläre, ob dein Partner nach der Satzung überhaupt Anspruch hätte. Und entscheide erst danach, ob für den Todesfall eine zusätzliche Absicherung nötig ist, etwa eine Risikolebensversicherung. Beim Altersvorsorgedepot lohnt sich der Blick auf die Zulagen, weil sie im Todesfall nicht in jedem Fall bleiben.
+Aus unserer Sicht ist die Hinterbliebenenrente des Versorgungswerks ein solider Baustein. Ein Erbe, das du frei verteilen kannst, ist sie aber nicht. Wir würden in drei Schritten vorgehen: Rechne zuerst die Hinterbliebenenrente mit den Daten deiner Familie durch, vor allem bei großem Altersabstand oder später Ehe. Kläre dann, ob dein Partner nach der Satzung überhaupt Anspruch hätte. Und entscheide erst danach, ob du zusätzlich etwas brauchst, etwa eine Risikolebensversicherung. Beim Depot lohnt der Blick auf die Zulagen, weil sie im Todesfall nicht in jedem Fall bleiben.
 
 ## Was du mitnehmen kannst
 
-Das Versorgungswerk zahlt Hinterbliebenen Renten, vererbt werden die Ansprüche nach der Satzung aus Westfalen-Lippe nicht. Beim Altersvorsorgedepot kann eine Auszahlung im Todesfall Zulagen kosten, Leistungen an Hinterbliebene und die Übertragung auf den Ehegatten sind unter Voraussetzungen davon ausgenommen. Ein Gespräch lohnt sich, wenn dein Partner unverheiratet ist, ihr einen großen Altersabstand habt oder du ein Depot erwägst und wissen willst, was im Todesfall mit den Zulagen passiert.
+Das Versorgungswerk zahlt deinen Hinterbliebenen Renten, vererben lassen sich die Ansprüche nach der Satzung aus Westfalen-Lippe nicht. Beim Altersvorsorgedepot können Zulagen im Todesfall verloren gehen, außer etwa, wenn das Geld an Hinterbliebene oder in einen Vertrag deines Ehepartners geht. Ein Gespräch lohnt sich, wenn du unverheiratet mit deinem Partner lebst, ihr einen großen Altersabstand habt oder du ein Depot planst.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 28.11.2026. Grundlagen sind Satzungen (Fassung Juli 2026 und 01.02.2024), § 93 EStG und das Altersvorsorgereformgesetz (Änderungen ab 01.01.2027, siehe Quellen). Das Beispiel ist fiktiv, maßgeblich ist die Satzung deines Versorgungswerks.*
+*Allgemeine Information, keine individuelle Beratung oder Steuerberatung. Stand: 01.12.2026. Beispiele sind die Satzungen aus Westfalen-Lippe (Stand Juli 2026) und Niedersachsen (Stand 01.02.2024), maßgeblich ist die Satzung deines Versorgungswerks. Das Rechenbeispiel ist fiktiv. Die Rechtsgrundlagen findest du unter Quellen.*
