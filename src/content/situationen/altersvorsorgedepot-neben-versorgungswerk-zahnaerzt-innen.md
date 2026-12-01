@@ -1,10 +1,10 @@
 ---
 frage: "Altersvorsorgedepot neben dem Versorgungswerk: Was begrenzt die Satzung für Zahnärzt*innen, was nicht?"
 titel: "Depot neben dem Versorgungswerk: Was begrenzt die Satzung?"
-kurzantwort: "Das Gesetz verbietet Zahnärzt*innen kein Altersvorsorgedepot neben dem Versorgungswerk, und Beiträge ins Versorgungswerk werden nach dem Gesetzeswortlaut ab 2027 nicht auf die Zulage angerechnet. Die Satzung begrenzt nur das Versorgungswerk, in Sachsen-Anhalt freiwillige Zahlungen auf das 1,5-Fache des Regelbeitrags."
+kurzantwort: "Ab 2027 dürfen Zahnärzt*innen neben dem Versorgungswerk ein gefördertes Altersvorsorgedepot haben. Was du ans Versorgungswerk zahlst, schmälert die Zulage nach dem Gesetzestext nicht. Die Satzung regelt nur das Versorgungswerk selbst, etwa wie viel du dort freiwillig zusätzlich einzahlen darfst."
 metaDescription: "Altersvorsorgedepot ab 2027 neben dem Versorgungswerk: Was das Gesetz erlaubt und was die Satzung für Zahnärzt*innen zu Beiträgen, Alter und Rente regelt."
 status: freigegeben
-stand: "2026-11-28"
+stand: "2026-12-01"
 pruefenBis: "2027-01-15"
 reihenfolge: 23
 quellen:
@@ -18,19 +18,19 @@ quellen:
     url: "https://www.gesetze-im-internet.de/rvbeitrsbek_2026/BJNR1230A0025.html"
 faq:
   - frage: "Darf ich als Zahnärztin oder Zahnarzt neben dem Versorgungswerk ein Altersvorsorgedepot haben?"
-    antwort: "Ja. Ab 01.01.2027 können nach § 10a Abs. 1 Satz 5 EStG auch Selbstständige mit freiberuflichen Einkünften, die für das Jahr eine Steuererklärung abgeben, und angestellte Pflichtmitglieder eines Versorgungswerks, die eine Einwilligung erteilen, gefördert werden, jeweils vor Vollendung des 67. Lebensjahres. Ein Verbot für Mitglieder eines Versorgungswerks steht nicht im Gesetz. Das Versorgungsstatut aus Sachsen-Anhalt (Stand 01.08.2025) enthält keine Regel zu privaten Vorsorgeverträgen."
+    antwort: "Ja. Ab 2027 können auch Mitglieder eines Versorgungswerks gefördert werden: angestellt mit einer Einwilligung beim Versorgungswerk, mit eigener Praxis über die Steuererklärung, jeweils bis zum 67. Geburtstag. Ein Verbot für Mitglieder eines Versorgungswerks steht nicht im Gesetz. Das Versorgungsstatut aus Sachsen-Anhalt (Stand 01.08.2025) sagt zu privaten Vorsorgeverträgen nichts."
   - frage: "Wird mein Beitrag zum Versorgungswerk auf die Zulage angerechnet?"
-    antwort: "Nach dem Wortlaut der Vorschriften ab 2027 nicht. Grundzulage und Kinderzulage richten sich nach den Beiträgen in den geförderten Vertrag (§§ 84, 85 EStG), der Mindesteigenbeitrag beträgt fest 120 Euro im Jahr (§ 86 EStG). Beiträge zum Versorgungswerk kommen in diesen Vorschriften nicht vor. Für Angestellte, die den Weg über Nummer 2 nehmen, ist die Versorgungsabgabe an das Versorgungswerk eine Voraussetzung der Förderung (§ 10a Abs. 1 Satz 5 Nr. 2 EStG). Das gilt für Verträge ab 2027; für vor 2027 abgeschlossene Verträge gilt bis zur Auszahlung das bisherige Recht, es sei denn, du schließt nach dem 31.12.2026 einen neuen zertifizierten Vertrag ab oder erklärst den Wechsel ins neue Recht (§ 52 Abs. 50a Satz 4 und 6 EStG)."
+    antwort: "Nach dem Gesetzestext ab 2027 nicht. Die Zulage richtet sich nur danach, was du in den geförderten Vertrag einzahlst, und der Mindestbeitrag liegt fest bei 120 Euro im Jahr. Bist du angestellt, ist der Pflichtbeitrag ans Versorgungswerk sogar eine Voraussetzung für die Förderung. Für Riester-Verträge, die vor 2027 abgeschlossen wurden, gelten die bisherigen Regeln weiter, es sei denn, du schließt ab 2027 einen neuen Vertrag ab oder erklärst den Wechsel ins neue Recht."
   - frage: "Wie viel darf ich zusätzlich ins Versorgungswerk einzahlen?"
-    antwort: "Das regelt deine Satzung. In Sachsen-Anhalt darf die zusätzliche Beitragszahlung pro Kalenderjahr das 1,5-Fache des Regelbeitrags nicht übersteigen (§ 21 Abs. 1 VST). Mit dem Regelbeitrag 2026 von 18.860,40 Euro sind das rechnerisch 28.290,60 Euro im Jahr. Für Zahlungen nach Vollendung des 57. Lebensjahres gibt es nur die Hälfte der Punkte (§ 21 Abs. 2)."
+    antwort: "Das regelt deine Satzung. In Sachsen-Anhalt darfst du pro Jahr zusätzlich bis zum 1,5-Fachen des Regelbeitrags einzahlen. Mit dem Regelbeitrag 2026 von 18.860,40 Euro sind das rechnerisch 28.290,60 Euro im Jahr. Zahlst du erst nach deinem 57. Geburtstag, bekommst du dafür nur die Hälfte der Rentenpunkte."
   - frage: "Begrenzt die Satzung, wie viel ich in das Depot einzahle?"
-    antwort: "Nein. Das Versorgungsstatut aus Sachsen-Anhalt regelt nur Zahlungen an das Versorgungswerk. Die Grenze für das Depot steht im Gesetz: Ein zertifizierter Vertrag begrenzt die jährliche Einzahlung ab 2027 auf 6.840 Euro (§ 1 Abs. 1 Satz 1 Nr. 5 AltZertG), und gefördert werden höchstens zwei Verträge, die nach dem 31.12.2026 abgeschlossen werden (§ 82 Abs. 5 EStG). Zulagen und Erträge zählen bei der Grenze von 6.840 Euro nicht mit (§ 1 Abs. 1 Satz 1 Nr. 5 AltZertG)."
+    antwort: "Nein. Das Versorgungsstatut aus Sachsen-Anhalt regelt nur Zahlungen ans Versorgungswerk. Die Grenze für das Depot steht im Gesetz: höchstens 6.840 Euro im Jahr pro Vertrag, Zulagen und Erträge nicht mitgerechnet. Gefördert werden höchstens zwei Verträge, die du ab 2027 abschließt."
   - frage: "Ab wann zahlt das Versorgungswerk, ab wann das Depot?"
-    antwort: "In Sachsen-Anhalt beginnt die Altersrente mit dem Monat nach dem 67. Geburtstag, vorgezogen bis zu fünf Jahre früher mit 4 Prozent Kürzung je Jahr (§ 16 VST). Ein Altersvorsorgedepot darf nicht vor Vollendung des 65. Lebensjahres auszahlen und muss spätestens mit Vollendung des 70. beginnen; das Gesetz nennt dazu eine Ausnahme bei einer früher beginnenden Leistung aus einem gesetzlichen Alterssicherungssystem (§ 1 Abs. 1 Satz 1 Nr. 2 AltZertG ab 2027)."
+    antwort: "In Sachsen-Anhalt beginnt die Altersrente im Monat nach dem 67. Geburtstag. Du kannst sie bis zu fünf Jahre vorziehen, dann wird sie um 4 Prozent je Jahr gekürzt. Das Depot zahlt frühestens ab 65 und spätestens ab 70. Früher geht es nur, wenn vorher schon eine eigene Rente aus einem gesetzlichen Alterssicherungssystem beginnt."
   - frage: "Kann ich mir beim Versorgungswerk Kapital auszahlen lassen?"
-    antwort: "Nach dem Versorgungsstatut aus Sachsen-Anhalt nicht. Es nennt als Leistungen Altersrente, Berufsunfähigkeitsrente, Witwen- und Witwerrente und Waisenrente (§ 14 Abs. 1), eine Kapitalauszahlung ist dort nicht aufgeführt. Beim Altersvorsorgedepot können bis zu 30 Prozent des Kapitals zu Beginn der Auszahlung außerhalb der monatlichen Leistungen ausgezahlt werden, wenn der Vertrag das vorsieht (§ 1 Abs. 1 Satz 1 Nr. 4 AltZertG ab 2027)."
+    antwort: "Nach dem Versorgungsstatut aus Sachsen-Anhalt nicht. Es kennt nur Renten: Altersrente, Berufsunfähigkeitsrente, Witwen- und Witwerrente und Waisenrente. Beim Altersvorsorgedepot können bis zu 30 Prozent des Kapitals zu Beginn der Auszahlung auf einmal ausgezahlt werden, wenn der Vertrag das vorsieht."
   - frage: "Muss ich dem Versorgungswerk melden, dass ich ein Depot habe?"
-    antwort: "Eine solche Pflicht steht im Versorgungsstatut aus Sachsen-Anhalt (Stand 01.08.2025) nicht. Bist du angestellt und willst die Förderung, willigst du gegenüber dem Versorgungswerk ein, dass es der zentralen Stelle deine Zugehörigkeit zum begünstigten Personenkreis mitteilt (§ 10a Abs. 1 Satz 5 Nr. 2, § 81a Nr. 6 EStG ab 2027). Das ist eine Einwilligung für die Förderung, keine Meldung des Vertrags."
+    antwort: "Nein, eine solche Pflicht steht im Versorgungsstatut aus Sachsen-Anhalt (Stand 01.08.2025) nicht. Bist du angestellt und willst die Förderung, gibst du beim Versorgungswerk aber eine Einwilligung ab. Damit erlaubst du ihm, dich bei der Zulagenstelle als förderberechtigt zu melden. Das betrifft die Förderung, nicht deinen Vertrag."
 verwandt:
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
   - altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen
@@ -51,83 +51,86 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Wer ins Versorgungswerk einzahlt, darf doch nicht noch gefördert privat sparen.“ Doch, ab 2027 schon. Als Zahnärztin oder Zahnarzt bist du nach dem Kammer- und Satzungsrecht Pflichtmitglied im Versorgungswerk deiner Kammer (in Sachsen-Anhalt § 9 VST), und das Altersvorsorgereformgesetz (BGBl. 2026 I Nr. 156) schließt ein Altersvorsorgedepot daneben nicht aus. Was eine Satzung trotzdem begrenzt, zeigt diese Seite am Versorgungsstatut des Altersversorgungswerks der Zahnärztekammer Sachsen-Anhalt (Stand 01.08.2025). Ob und wie du die Förderung bekommst, steht auf [Altersvorsorgedepot: Förderung für Zahnärzt\*innen](/ratgeber/altersvorsorgedepot-foerderung-zahnaerzt-innen).
+„Wer ins Versorgungswerk einzahlt, darf doch nicht noch gefördert privat sparen.“ Doch, ab 2027 schon. Als Zahnärztin oder Zahnarzt bist du in der Regel Pflichtmitglied im Versorgungswerk deiner Kammer, und das neue Gesetz zur Altersvorsorge schließt ein Depot daneben nicht aus. Hier erklären wir, was die Satzung deines Versorgungswerks trotzdem regelt und was nicht. Als Beispiel nehmen wir das Versorgungsstatut der Zahnärztekammer Sachsen-Anhalt. Wie du die Förderung bekommst, steht auf [Altersvorsorgedepot: Förderung für Zahnärzt\*innen](/ratgeber/altersvorsorgedepot-foerderung-zahnaerzt-innen).
 
 ## Darfst du neben dem Versorgungswerk ein Altersvorsorgedepot haben?
 
-Ja. Ab dem 01.01.2027 gilt § 10a Abs. 1 Satz 5 EStG. Danach können Steuerpflichtige gefördert werden, die das 67. Lebensjahr noch nicht vollendet haben und im Beitragsjahr entweder Einkünfte aus Gewerbebetrieb (§ 15) oder aus selbständiger Arbeit nach § 18 Abs. 1 Nr. 1 bis 3, etwa freiberuflich, erzielen und für das Beitragsjahr eine Steuererklärung abgegeben haben (Nummer 1) oder angestellt sind, als Pflichtmitglied eine Versorgungsabgabe an ihr Versorgungswerk zahlen und rechtzeitig einwilligen (Nummer 2).
+Ja. Ab 2027 gibt es zwei neue Wege zur Förderung, und beide passen zu Zahnärzt\*innen im Versorgungswerk:
 
-Ein Verbot für Mitglieder eines Versorgungswerks steht nicht darin. Für angestellte Mitglieder, die den Weg über Nummer 2 nehmen, ist die Pflichtmitgliedschaft mit Versorgungsabgabe sogar eine Voraussetzung. Mit eigener Zahnarztpraxis knüpft der Weg über Nummer 1 an die freiberuflichen Einkünfte und die Steuererklärung an, nicht an das Versorgungswerk.
+- **Mit eigener Praxis** reicht es, dass du für das Jahr eine Steuererklärung abgibst.
+- **Angestellt** zahlst du deinen Pflichtbeitrag ans Versorgungswerk und gibst dort eine Einwilligung ab, damit es dich bei der Zulagenstelle als förderberechtigt meldet.
 
-Auf die Höhe der Zulage hat der Beitrag zum Versorgungswerk nach dem Wortlaut keinen Einfluss. Die Grundzulage richtet sich nach den Altersvorsorgebeiträgen, die du in den geförderten Vertrag zahlst (§ 84 EStG ab 2027). Der Mindesteigenbeitrag ist ein fester Betrag von 120 Euro im Jahr (§ 86 EStG ab 2027). Beiträge an das Versorgungswerk kommen in diesen Vorschriften nicht vor.
+Beides gilt bis zum 67. Geburtstag. Ein Verbot für Mitglieder eines Versorgungswerks steht nicht im Gesetz. Bist du angestellt, ist die Mitgliedschaft im Versorgungswerk sogar die Voraussetzung dafür, dass du gefördert wirst.
+
+Eine Sorge können wir dir nehmen: Was du ans Versorgungswerk zahlst, schmälert die Zulage nach dem Gesetzestext nicht. Die Zulage richtet sich nur danach, was du in das Depot einzahlst. Mindestens 120 Euro im Jahr müssen es sein, egal wie hoch dein Beitrag zum Versorgungswerk ist.
 
 ## Was regelt die Satzung zu deinen Pflichtbeiträgen?
 
-Den Beitrag an das Versorgungswerk, nicht mehr. In Sachsen-Anhalt gehören Zahnärzt\*innen dem Altersversorgungswerk als Pflichtmitglied an, wenn sie Mitglied der Zahnärztekammer werden und zu diesem Zeitpunkt das 67. Lebensjahr noch nicht vollendet haben (§ 9 Abs. 1 VST).
+Den Beitrag ans Versorgungswerk, mehr nicht. Ein Depot ändert an deinem Pflichtbeitrag nichts.
 
-Der Pflichtbeitrag folgt drei Regeln aus § 20 VST:
+In Sachsen-Anhalt zum Beispiel wirst du Pflichtmitglied, wenn du in die Zahnärztekammer eintrittst und zu diesem Zeitpunkt jünger als 67 bist. Für den Beitrag gelten dort drei Regeln:
 
-- Grundsätzlich zahlst du den Regelbeitrag. Das ist der Beitrag, den angestellt Beschäftigte mit Einkommen über der Beitragsbemessungsgrenze an die gesetzliche Rentenversicherung zahlt (Abs. 1). 2026 sind das rechnerisch 18,6 Prozent von 101.400 Euro, also 18.860,40 Euro im Jahr oder 1.571,70 Euro im Monat.
-- Mit eigener Praxis und Einkünften aus zahnärztlicher Tätigkeit unter der Beitragsbemessungsgrenze kannst du eine Ermäßigung auf den Beitrag verlangen, der bei diesem Einkommen an die gesetzliche Rentenversicherung zu zahlen wäre (Abs. 2).
-- Angestellt zahlst du auf Antrag nur den Beitrag, der ohne Befreiung an die gesetzliche Rentenversicherung zu zahlen wäre (Abs. 3).
+- **Grundsätzlich zahlst du den Regelbeitrag.** Das ist der Höchstbeitrag zur gesetzlichen Rentenversicherung. 2026 sind das 18.860,40 Euro im Jahr, also 1.571,70 Euro im Monat.
+- **Mit eigener Praxis und niedrigerem Einkommen** kannst du einen geringeren Beitrag verlangen, nämlich den, der bei deinem Einkommen an die gesetzliche Rentenversicherung zu zahlen wäre.
+- **Angestellt** zahlst du auf Antrag nur den Beitrag, der ohne Befreiung an die gesetzliche Rentenversicherung zu zahlen wäre.
 
-Andere Vorsorgeverträge kommen in § 20 nicht vor. Konkret heißt das: Ein Depot ändert deinen Pflichtbeitrag nach dieser Satzung nicht. Wie weit die Rente aus dem Versorgungswerk im Alter trägt, zeigt [Reicht das Versorgungswerk im Alter für Zahnärzt\*innen?](/ratgeber/altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen).
+Andere Vorsorgeverträge kommen in diesen Regeln nicht vor. Wie weit die Rente aus dem Versorgungswerk im Alter trägt, zeigt [Reicht das Versorgungswerk im Alter für Zahnärzt\*innen?](/ratgeber/altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen).
 
 ## Wie viel darfst du freiwillig ins Versorgungswerk zahlen?
 
-In Sachsen-Anhalt bis zum 1,5-Fachen des Regelbeitrags im Kalenderjahr, zusätzlich zum Regelbeitrag. So steht es in § 21 Abs. 1 VST, die Satzung nennt das Höherversicherung. Mit dem Regelbeitrag 2026 sind das rechnerisch 1,5 × 18.860,40 Euro = 28.290,60 Euro im Jahr.
+In Sachsen-Anhalt bis zum 1,5-Fachen des Regelbeitrags im Jahr, zusätzlich zum Pflichtbeitrag. Mit dem Regelbeitrag 2026 sind das rechnerisch 28.290,60 Euro. Die Satzung nennt das Höherversicherung.
 
-Dazu kommen zwei Einschränkungen:
+Zwei Haken gibt es dabei:
 
-- Für zusätzliche Beiträge erwirbst du so viele Punkte, wie die Beitragssumme in Prozent des jährlichen Regelbeitrags ausmacht. Zahlst du nach Vollendung des 57. Lebensjahres, bekommst du nur die Hälfte dieser Punkte (§ 21 Abs. 2).
-- Tritt der Versorgungsfall vorzeitig ein, etwa durch Berufsunfähigkeit, werden die zusätzlichen Punkte nicht hochgerechnet. Das gilt nicht, wenn der Versorgungsfall Folge eines Unfalls nach der Zahlung ist oder du nachweist, dass bei der Zahlung keine gesundheitliche Beeinträchtigung bestand; die Aufhebung beantragst du beim Verwaltungsausschuss (§ 21 Abs. 3 und 4).
+- **Ab 57 zählt es nur noch halb.** Zahlst du nach deinem 57. Geburtstag zusätzlich ein, bekommst du dafür nur die Hälfte der Rentenpunkte.
+- **Bei Berufsunfähigkeit wird nicht hochgerechnet.** Wirst du früh berufsunfähig, zählen die zusätzlichen Punkte nur so, wie du sie eingezahlt hast. Das gilt nicht, wenn die Berufsunfähigkeit Folge eines Unfalls nach der Zahlung ist oder du nachweist, dass du bei der Zahlung gesund warst. Die Ausnahme musst du beim Versorgungswerk beantragen.
 
-Die Grenze in § 21 betrifft nur Zahlungen an das Versorgungswerk. Eine Regel, die Einzahlungen in private Verträge mitzählt, enthält das Versorgungsstatut nicht. Für das Depot gilt eine eigene Grenze aus dem Gesetz: Ein zertifizierter Vertrag begrenzt die jährliche Einzahlung ab 2027 auf 6.840 Euro (§ 1 Abs. 1 Satz 1 Nr. 5 AltZertG), und gefördert werden höchstens zwei Verträge, die nach dem 31.12.2026 abgeschlossen werden (§ 82 Abs. 5 EStG). Zulagen und Erträge zählen bei der Grenze von 6.840 Euro nicht mit (§ 1 Abs. 1 Satz 1 Nr. 5 AltZertG).
+Diese Grenze betrifft nur Zahlungen ans Versorgungswerk. Was du in ein Depot steckst, zählt dort nicht mit. Für das Depot gilt eine eigene Grenze aus dem Gesetz: höchstens 6.840 Euro im Jahr pro Vertrag, Zulagen und Erträge nicht mitgerechnet. Gefördert werden höchstens zwei Verträge, die du ab 2027 abschließt.
 
 ## Ab wann zahlen Versorgungswerk und Depot?
 
-Das Versorgungswerk in Sachsen-Anhalt in der Regel ab 67, das Depot in der Regel frühestens ab 65. Die Regeln im Einzelnen:
+Das Versorgungswerk in Sachsen-Anhalt regulär ab 67, das Depot frühestens ab 65.
 
-**Versorgungswerk (§ 16 VST).** Die Altersrente beginnt mit dem Monat nach Vollendung des 67. Lebensjahres. Auf Antrag kannst du den Beginn um höchstens fünf Jahre vorziehen, die Jahrgänge 1961 bis 1965 um höchstens sieben Jahre, frühestens bis zum 60. Geburtstag. Für jedes Jahr der Vorverlegung wird die Gesamtpunktzahl um 4 Prozent gekürzt, für Mitglieder mit Beitritt bis 2004 kommt eine weitere Kürzung hinzu (§ 16 Abs. 2 Satz 3). Du kannst den Beginn auch jahresweise bis zum vollendeten 72. Lebensjahr hinausschieben, mit oder ohne weitere Beiträge. Die Altersrente steigt dann um 4,5 Prozent je Jahr.
+**Versorgungswerk.** Die Altersrente beginnt im Monat nach deinem 67. Geburtstag. Du kannst sie bis zu fünf Jahre vorziehen, bist du zwischen 1961 und 1965 geboren, sogar bis zu sieben Jahre, aber nicht vor dem 60. Geburtstag. Für jedes Jahr früher wird die Rente um 4 Prozent gekürzt, wer bis 2004 eingetreten ist, muss mit einer weiteren Kürzung rechnen. Umgekehrt kannst du den Beginn bis zum 72. Geburtstag hinausschieben. Dann steigt die Rente um 4,5 Prozent je Jahr.
 
-**Altersvorsorgedepot (AltZertG ab 01.01.2027).** Die Auszahlung darf nicht vor Vollendung des 65. Lebensjahres beginnen und muss spätestens mit Vollendung des 70. Lebensjahres beginnen. Nach dem Wortlaut darf ein Vertrag einen früheren Beginn vorsehen, wenn bei dir vor dem 65. Geburtstag eine eigene Leistung aus einem gesetzlichen Alterssicherungssystem beginnt, dann nicht vor dieser Leistung (§ 1 Abs. 1 Satz 1 Nr. 2 Buchst. a). Ob eine vorgezogene Altersrente des Versorgungswerks als solche Leistung zählt, sagt der Gesetzestext nicht ausdrücklich. Beim Depot wählst du den Beginn in einem Zeitkorridor von mindestens fünf Jahren selbst und zeigst ihn spätestens drei Monate vorher an (§ 1 Abs. 1b Satz 2 Nr. 5). Ist kein Beginn vereinbart, beginnt die Auszahlung bei Verträgen ab 2027 mit Vollendung des 65. Lebensjahres (§ 7b Abs. 1).
+**Altersvorsorgedepot.** Die Auszahlung beginnt frühestens mit 65 und spätestens mit 70. Innerhalb dieses Rahmens legst du den Start selbst fest und sagst ihn spätestens drei Monate vorher an. Hast du nichts festgelegt, beginnt sie mit 65. Früher als 65 geht es nur, wenn vorher schon eine eigene Rente aus einem gesetzlichen Alterssicherungssystem beginnt. Ob eine vorgezogene Rente des Versorgungswerks dazu zählt, lässt das Gesetz offen.
 
-Gefördert wirst du über § 10a Abs. 1 Satz 5 EStG nur, solange du das 67. Lebensjahr noch nicht vollendet hast. Vereinfacht gesagt: Das Depot kann zwei Jahre vor der regulären Altersrente des Versorgungswerks zu zahlen beginnen, und die geförderte Einzahlung endet ungefähr dann, wenn das Versorgungswerk regulär zu zahlen beginnt.
+Vereinfacht gesagt: Das Depot kann zwei Jahre vor der regulären Rente des Versorgungswerks zu zahlen beginnen. Und gefördert einzahlen kannst du ungefähr so lange, bis das Versorgungswerk regulär zu zahlen beginnt, nämlich bis zum 67. Geburtstag.
 
 ## Was zahlt das Versorgungswerk aus, was das Depot?
 
-Das Versorgungswerk zahlt Renten. Das Versorgungsstatut aus Sachsen-Anhalt nennt als Leistungen Altersrente, Berufsunfähigkeitsrente, Witwen- und Witwerrente und Waisenrente (§ 14 Abs. 1). Die Höhe ergibt sich aus deiner Punktzahl mal dem Punktwert (§ 15 Abs. 1). Eine Kapitalauszahlung führt § 14 nicht auf, und die Leistungen sind weder abtretbar noch verpfändbar (§ 25).
+Das Versorgungswerk zahlt Renten, kein Kapital. In Sachsen-Anhalt sind das Altersrente, Berufsunfähigkeitsrente, Witwen- und Witwerrente und Waisenrente. Wie hoch sie ausfallen, hängt von deinen gesammelten Rentenpunkten ab. Abtreten oder verpfänden kannst du die Leistungen nicht.
 
-Beim Altersvorsorgedepot schreibt das Gesetz ab 2027 monatliche Leistungen vor (§ 1 Abs. 1 Satz 1 Nr. 4 AltZertG). Möglich sind:
+Auch das Depot zahlt monatlich, du hast aber mehr Auswahl:
 
-- eine lebenslange Leibrente aus dem ganzen Kapital,
-- eine lebenslange Leibrente aus 80 Prozent des Kapitals, der Rest bleibt angelegt und wird in veränderlicher Höhe lebenslang ausgezahlt,
-- ein Auszahlungsplan, der frühestens mit Vollendung des 85. Lebensjahres endet.
+- eine lebenslange Rente aus dem ganzen Kapital,
+- eine lebenslange Rente aus 80 Prozent des Kapitals, der Rest bleibt angelegt und wird später in schwankender Höhe ausgezahlt,
+- ein Auszahlungsplan, der frühestens mit 85 endet.
 
-Bis zu 30 Prozent des Kapitals zu Beginn der Auszahlung können außerhalb der monatlichen Leistungen ausgezahlt werden, wenn der Vertrag das vorsieht. Was mit Versorgungswerk und Depot im Todesfall passiert, steht auf [Altersvorsorge im Todesfall bei Zahnärzt\*innen](/ratgeber/altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen).
+Bis zu 30 Prozent des Kapitals kannst du dir zu Beginn auf einmal auszahlen lassen, wenn dein Vertrag das vorsieht. Was mit Versorgungswerk und Depot im Todesfall passiert, steht auf [Altersvorsorge im Todesfall bei Zahnärzt\*innen](/ratgeber/altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen).
 
 ## Was steht nicht in der Satzung?
 
-Alles, was das Depot betrifft. Im Versorgungsstatut aus Sachsen-Anhalt (Stand 01.08.2025) stehen keine Regeln zu privaten Vorsorgeverträgen: keine Anrechnung, keine Meldepflicht, keine Grenze für Einzahlungen außerhalb des Versorgungswerks. Auch ein Verfahren für die Einwilligung nach § 10a Abs. 1 Satz 5 Nr. 2 EStG steht nicht darin. Das ist nicht verwunderlich, denn die Fassung ist älter als das Altersvorsorgereformgesetz.
+Alles, was das Depot betrifft. Im Versorgungsstatut aus Sachsen-Anhalt steht nichts zu privaten Vorsorgeverträgen: keine Anrechnung, keine Meldepflicht, keine Grenze für Geld außerhalb des Versorgungswerks. Auch wie die Einwilligung für die Förderung abläuft, steht nicht darin. Das ist nicht verwunderlich, denn die Satzung ist älter als das neue Gesetz.
 
-Für die Einwilligung angestellter Mitglieder ist ab 2027 das Versorgungswerk die zuständige Stelle (§ 81a Nr. 6 EStG). Wie es die Einwilligung entgegennimmt, regelt das Gesetz nicht im Einzelnen. Frag dort nach, bevor das Beitragsjahr 2027 endet.
+Bist du angestellt, gibst du die Einwilligung ab 2027 trotzdem bei deinem Versorgungswerk ab. Wie es das organisiert, etwa mit einem Formular, steht noch nicht fest. Aus unserer Sicht lohnt es sich, im Laufe des Jahres 2027 einmal nachzufragen.
 
-Maßgeblich ist immer die Satzung deines eigenen Versorgungswerks. Grenzen für freiwillige Zahlungen, Altersgrenzen und Leistungen sind in anderen Kammerbereichen anders geregelt. Fehlt in deiner Satzung eine Regel, lohnt eine schriftliche Nachfrage beim Versorgungswerk.
+Wichtig ist an der Stelle: Maßgeblich ist immer die Satzung deines eigenen Versorgungswerks. Grenzen für freiwillige Zahlungen, Altersgrenzen und Leistungen sind in anderen Kammerbereichen anders geregelt. Findest du in deiner Satzung keine Antwort, frag am besten schriftlich beim Versorgungswerk nach.
 
 ## Worauf du achten kannst
 
-- Lies in der Satzung deines Versorgungswerks die Abschnitte zu Beiträgen, freiwilligen Zahlungen und Altersrente.
+- Schau in der Satzung deines Versorgungswerks nach, was zu Beiträgen, freiwilligen Zahlungen und Altersrente drinsteht.
 - Prüf, bis zu welcher Höhe und bis zu welchem Alter freiwillige Zahlungen dort voll zählen.
-- Rechne mit, dass Versorgungswerk und Depot zu unterschiedlichen Zeitpunkten auszahlen können.
-- Wenn du angestellt bist: Kläre mit deinem Versorgungswerk, wie die Einwilligung für 2027 läuft.
-- Behalte die gesetzlichen Grenzen des Depots im Blick: 6.840 Euro Einzahlung im Jahr je Vertrag, höchstens zwei ab 2027 abgeschlossene geförderte Verträge, Förderung nur, solange du das 67. Lebensjahr nicht vollendet hast.
+- Rechne damit, dass Versorgungswerk und Depot zu unterschiedlichen Zeitpunkten auszahlen.
+- Angestellt: Gib die Einwilligung bei deinem Versorgungswerk ab, für 2027 spätestens bis zum 31.12.2027.
+- Behalte die Grenzen des Depots im Blick: 6.840 Euro im Jahr pro Vertrag, höchstens zwei geförderte Verträge ab 2027, Förderung bis zum 67. Geburtstag.
 
 ## Unsere Einschätzung
 
-Aus unserer Sicht schließen sich Versorgungswerk und Altersvorsorgedepot nicht aus, sie folgen nur verschiedenen Regelwerken: das eine der Satzung deiner Kammer, das andere dem Gesetz und dem Vertrag. Die Satzung begrenzt, was du ins Versorgungswerk zahlen kannst und wann es zahlt, das Depot lässt sie unberührt. Welcher Weg für zusätzliches Geld besser passt, beantwortet keine Satzung. Das hängt von deinem Alter, deiner Gesundheit, deinem Bedarf an Flexibilität und deinen übrigen Bausteinen ab. Lies zuerst die Satzung deines Versorgungswerks, bevor du entscheidest, weil die Grenzen dort je nach Kammerbereich verschieden sind.
+Aus unserer Sicht schließen sich Versorgungswerk und Depot nicht aus. Sie folgen nur verschiedenen Regeln: das eine der Satzung deiner Kammer, das andere dem Gesetz und deinem Vertrag. Ob zusätzliches Geld besser ins Versorgungswerk oder ins Depot fließt, beantwortet keine Satzung. Das hängt von deinem Alter, deiner Gesundheit, davon, wie flexibel du bleiben willst, und von deinen übrigen Bausteinen ab. Bevor du dich entscheidest, würden wir zuerst in die Satzung deines Versorgungswerks schauen, weil die Grenzen dort je nach Kammer verschieden sind.
 
 ## Was du mitnehmen kannst
 
-Ab 2027 dürfen Zahnärzt\*innen neben dem Versorgungswerk ein gefördertes Altersvorsorgedepot haben, und Beiträge an das Versorgungswerk mindern die Zulage nach dem Wortlaut des Gesetzes nicht. Die Satzung begrenzt nur das Versorgungswerk selbst, in Sachsen-Anhalt freiwillige Zahlungen auf das 1,5-Fache des Regelbeitrags und regelt den Beginn der Altersrente mit 67, vorgezogen um bis zu fünf Jahre. Ein Gespräch lohnt sich, wenn du zusätzliches Geld zwischen Versorgungswerk und Depot aufteilen willst.
+Ab 2027 dürfen Zahnärzt\*innen neben dem Versorgungswerk ein gefördertes Altersvorsorgedepot haben, und was du ans Versorgungswerk zahlst, schmälert die Zulage nicht. Die Satzung regelt nur das Versorgungswerk selbst, in Sachsen-Anhalt etwa freiwillige Zahlungen bis zum 1,5-Fachen des Regelbeitrags und die Altersrente ab 67. Ein Gespräch lohnt sich, wenn du zusätzliches Geld zwischen Versorgungswerk und Depot aufteilen willst.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung und keine Steuerberatung. Stand: 28.11.2026. Grundlagen sind das Altersvorsorgereformgesetz (Änderungen ab 01.01.2027), das Einkommensteuergesetz, das Altersvorsorgeverträge-Zertifizierungsgesetz und das Versorgungsstatut des Altersversorgungswerks der Zahnärztekammer Sachsen-Anhalt (Stand 01.08.2025, siehe Quellen). Maßgeblich sind das Gesetz und die Satzung deines Versorgungswerks.*
+*Allgemeine Information, keine individuelle Beratung oder Steuerberatung. Stand: 01.12.2026. Beispiel ist das Versorgungsstatut aus Sachsen-Anhalt (Stand 01.08.2025), maßgeblich ist die Satzung deines Versorgungswerks. Die Rechtsgrundlagen findest du unter Quellen.*
