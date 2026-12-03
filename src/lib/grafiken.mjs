@@ -142,7 +142,6 @@ export const grafiken = {
         ['Was du tun musst', 'Einmal einwilligen beim Versorgungswerk, spätestens bis 31.12. des Jahres', 'Steuererklärung abgeben'],
         ['Alter', 'Bis zum 67. Geburtstag', 'Bis zum 67. Geburtstag'],
       ],
-      fuss: 'Stand: 01.12.2026. Rechtsgrundlagen unter Quellen.',
     },
     {
       typ: 'tabelle', nach: 'Wie hoch ist die Zulage?',
@@ -158,8 +157,8 @@ export const grafiken = {
   ],
   'altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen': [
     {
-      typ: 'tabelle', nach: 'Ab wann zahlen Versorgungswerk und Depot?',
-      titel: 'Versorgungswerk und Depot: zwei Regelwerke',
+      typ: 'tabelle', nach: 'Ab wann zahlen Versorgungswerk und Altersvorsorgedepot?',
+      titel: 'Versorgungswerk und Altersvorsorgedepot: zwei Regelwerke',
       spalten: ['', 'Versorgungswerk (Beispiel Sachsen-Anhalt)', 'Altersvorsorgedepot (ab 2027)'],
       zeilen: [
         ['Wer regelt', 'Satzung der Kammer', 'Gesetz und dein Vertrag'],
@@ -168,17 +167,16 @@ export const grafiken = {
         ['Beginn der Rente', 'Ab 67, bis zu fünf Jahre früher mit 4 % Abzug je Jahr, bis 72 später mit 4,5 % Plus je Jahr', 'Frühestens ab 65, spätestens ab 70'],
         ['Was ausgezahlt wird', 'Nur Renten: Alters-, BU-, Witwen- oder Witwer- und Waisenrente', 'Lebenslange Rente oder Auszahlungsplan bis mindestens 85, bis 30 % auf einmal'],
       ],
-      fuss: 'Stand: 01.12.2026. Beispiel: Versorgungsstatut Sachsen-Anhalt (Stand 01.08.2025). Die Satzung deines Versorgungswerks kann abweichen.',
+      fuss: 'Die Satzung deines Versorgungswerks kann abweichen.',
     },
     {
       typ: 'karten', nach: 'Was steht nicht in der Satzung?',
       titel: 'Was die Satzung begrenzt und was nicht',
       karten: [
         { kopf: 'Begrenzt die Satzung', punkte: ['Deinen Pflichtbeitrag', 'Freiwillige Zahlungen ins Versorgungswerk', 'Beginn und Art der Renten'] },
-        { kopf: 'Regelt die Satzung nicht', punkte: ['Private Vorsorgeverträge und das Depot', 'Anrechnung oder Meldepflicht', 'Wie die Einwilligung zur Förderung abläuft'] },
-        { kopf: 'Regelt das Gesetz', punkte: ['Wer gefördert wird und bis zu welchem Alter', 'Zulage und Mindesteigenbeitrag von 120 €', 'Grenzen und Auszahlung des Depots'] },
+        { kopf: 'Regelt die Satzung nicht', punkte: ['Private Vorsorgeverträge und das Altersvorsorgedepot', 'Anrechnung oder Meldepflicht', 'Wie die Einwilligung zur Förderung abläuft'] },
+        { kopf: 'Regelt das Gesetz', punkte: ['Wer gefördert wird und bis zu welchem Alter', 'Zulage und Mindesteigenbeitrag von 120 €', 'Grenzen und Auszahlung des Altersvorsorgedepots'] },
       ],
-      fuss: 'Stand: 01.12.2026. Beispiel: Versorgungsstatut Sachsen-Anhalt (Stand 01.08.2025). Rechtsgrundlagen unter Quellen.',
     },
   ],
   'altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen': [
@@ -218,7 +216,7 @@ export const grafiken = {
         ['Waisenrente bis', '18, in Ausbildung längstens 27', '18, in Ausbildung auf Antrag 25'],
         ['Späte Ehe', 'Heirat nach BU-Antrag oder ab möglichem Rentenbeginn: Ehe muss drei Jahre bestehen', 'Heirat weniger als 36 Monate vor Tod oder Rentenbeginn: keine Rente, außer bei Unfalltod'],
       ],
-      fuss: 'Stand: 01.12.2026. Satzungen Westfalen-Lippe (Juli 2026) und Niedersachsen (01.02.2024). Die Satzung deines Versorgungswerks kann abweichen.',
+      fuss: 'Die Satzung deines Versorgungswerks kann abweichen.',
     },
     {
       typ: 'karten', nach: 'Was passiert beim Altersvorsorgedepot im Todesfall?',
@@ -226,9 +224,8 @@ export const grafiken = {
       karten: [
         { kopf: 'Grundregel', punkte: ['Wird das Geld nach dem Tod einfach ausgezahlt, gehen die Zulagen verloren', 'Ein zusätzlicher Steuervorteil ebenso'] },
         { kopf: 'Ausnahmen', punkte: ['Leistungen an Hinterbliebene, etwa aus der Rentengarantiezeit', 'Übertragung auf einen Vertrag des Ehepartners (nicht dauerhaft getrennt, EU oder EWR)'] },
-        { kopf: 'Absicherung', punkte: ['Als Zusatz nur eine Rentengarantiezeit von zehn oder zwanzig Jahren', 'Gilt auch für das Depot'] },
+        { kopf: 'Absicherung', punkte: ['Als Zusatz nur eine Rentengarantiezeit von zehn oder zwanzig Jahren', 'Gilt auch für das Altersvorsorgedepot'] },
       ],
-      fuss: 'Stand: 01.12.2026. Gilt für Verträge ab 2027. Rechtsgrundlagen unter Quellen.',
     },
   ],
   'berufshaftpflicht-pflicht-mindestsumme-zahnaerzt-innen': [
@@ -803,7 +800,7 @@ export function grafikHtml(g) {
   } else if (g.typ === 'ablauf') {
     innen = `<ol class="grafik-ablauf">${g.schritte.map((s) => `<li><p class="grafik-schritt-titel">${esc(s.titel)}</p><p>${esc(s.text)}</p></li>`).join('')}</ol>`;
   }
-  return `<figure class="grafik grafik--${g.typ}"><figcaption class="grafik-titel">${esc(g.titel)}</figcaption>${innen}<p class="grafik-fuss">${esc(g.fuss)}</p></figure>`;
+  return `<figure class="grafik grafik--${g.typ}"><figcaption class="grafik-titel">${esc(g.titel)}</figcaption>${innen}${g.fuss ? `<p class="grafik-fuss">${esc(g.fuss)}</p>` : ''}</figure>`;
 }
 
 // Remark-Plugin: setzt die Grafiken einer Seite ans Ende des genannten Abschnitts.

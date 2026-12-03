@@ -1,7 +1,7 @@
 ---
 frage: "Was passiert bei Zahnärzt*innen mit Versorgungswerk und Altersvorsorgedepot im Todesfall?"
 titel: "Altersvorsorge im Todesfall bei Zahnärzt*innen"
-kurzantwort: "Das Versorgungswerk zahlt den Hinterbliebenen von Zahnärzt*innen Renten, vererben lassen sich die Ansprüche nach der Satzung aus Westfalen-Lippe nicht. Beim Altersvorsorgedepot können im Todesfall Zulagen verloren gehen. Ausnahmen gibt es etwa, wenn das Geld an Hinterbliebene oder in einen Vertrag des Ehepartners geht."
+kurzantwort: "Das Versorgungswerk zahlt den Hinterbliebenen von Zahnärzt*innen Renten, vererben lassen sich die Ansprüche etwa in Westfalen-Lippe nicht. Beim Altersvorsorgedepot können im Todesfall Zulagen verloren gehen, außer zum Beispiel, wenn das Geld an Hinterbliebene oder in einen Vertrag des Ehepartners geht."
 metaDescription: "Was Hinterbliebene von Zahnärzt*innen aus Versorgungswerk und Altersvorsorgedepot bekommen: Renten, Wartezeit der Ehe, Zulagenrückzahlung. Mit Satzungen."
 status: freigegeben
 stand: "2026-12-01"
@@ -20,7 +20,7 @@ quellen:
     url: "https://www.bzaek.de/fileadmin/PDFs/b/schritte_in_das_zahnaerztliche_berufsleben.pdf"
 faq:
   - frage: "Kann ich Ansprüche aus dem Versorgungswerk vererben?"
-    antwort: "Nach der Satzung aus Westfalen-Lippe nicht. Ansprüche lassen sich dort weder vererben noch übertragen, und gezahlte Beiträge gibt es nur zurück, wenn die Satzung das ausdrücklich vorsieht. Stattdessen bekommen Hinterbliebene Renten. Maßgeblich ist die Satzung deines Versorgungswerks."
+    antwort: "In der Regel nicht, beispielsweise nach der Satzung aus Westfalen-Lippe. Ansprüche lassen sich dort weder vererben noch übertragen, und gezahlte Beiträge gibt es nur zurück, wenn die Satzung das ausdrücklich vorsieht. Stattdessen bekommen Hinterbliebene Renten. Maßgeblich ist die Satzung deines Versorgungswerks."
   - frage: "Wie hoch ist die Witwen- oder Witwerrente im Versorgungswerk?"
     antwort: "In Westfalen-Lippe beträgt sie 60 Prozent der Rente, auf die du Anspruch hattest. Ist dein Ehepartner deutlich jünger, wird sie gekürzt, außer bei Ehen, die vor 2010 geschlossen wurden. In Niedersachsen sind es ebenfalls 60 Prozent, bei älteren Ehen und Mitgliedschaften zwei Drittel. Dein Versorgungswerk kann es anders regeln."
   - frage: "Bekommen unverheiratete Partner eine Rente aus dem Versorgungswerk?"
@@ -28,7 +28,7 @@ faq:
   - frage: "Was bekommen Kinder aus dem Versorgungswerk?"
     antwort: "Eine Waisenrente. In Westfalen-Lippe läuft sie bis zum 18. Geburtstag, während einer Schul- oder Berufsausbildung längstens bis zum 27. In Niedersachsen bis zum 18., bei Ausbildung auf Antrag bis zum 25. Geburtstag."
   - frage: "Muss ich beim Altersvorsorgedepot Zulagen zurückzahlen, wenn ich sterbe?"
-    antwort: "Das kann sein. Wird das geförderte Geld im Todesfall einfach ausgezahlt, müssen die Zulagen und eine zusätzliche Steuerersparnis zurückgezahlt werden. Ab 2027 gilt das unter anderem nicht für Leistungen an Hinterbliebene, etwa aus einer Rentengarantiezeit, und nicht, wenn das Geld in einen Altersvorsorgevertrag des Ehepartners fließt."
+    antwort: "Das kann sein. Wird das geförderte Geld im Todesfall einfach ausgezahlt, müssen die Zulagen und eine zusätzliche Steuerersparnis zurückgezahlt werden. Ab 2027 gilt das unter anderem nicht für Leistungen an Hinterbliebene, etwa aus einer Rentengarantiezeit, also einer vereinbarten Mindestlaufzeit der Rente, und nicht, wenn das Geld in einen Altersvorsorgevertrag des Ehepartners fließt."
   - frage: "Kann ich beim Altersvorsorgedepot einen Todesfallschutz dazuwählen?"
     antwort: "Nur sehr begrenzt. Das Gesetz erlaubt für Verträge ab 2027 als Zusatz nur eine Rentengarantiezeit von zehn oder zwanzig Jahren bei einer lebenslangen Rente. Stirbst du in dieser Zeit, wird die Rente bis zu deren Ende weitergezahlt. Was der einzelne Vertrag anbietet, steht in seinen Bedingungen."
   - frage: "Gilt für den Ehegatten etwas Besonderes beim Altersvorsorgedepot?"
@@ -44,7 +44,7 @@ hinweise:
     art: einschaetzen
     text: "Du willst wissen, was deine Familie aus dem Versorgungswerk bekäme? Wir gehen deine Satzung und deine Lage mit dir durch."
     button: "Absicherung einschätzen lassen"
-  - nach: "Kann ich beim Depot Hinterbliebene absichern?"
+  - nach: "Kann ich beim Altersvorsorgedepot Hinterbliebene absichern?"
     art: mail
     text: "Du hast eine Frage zum Todesfall beim Altersvorsorgedepot? Schreib uns kurz per E-Mail."
 cta:
@@ -65,7 +65,7 @@ Eine Rente für deinen Ehepartner und eine Waisenrente für deine Kinder. Wie ho
 
 ## Kann ich meine Ansprüche im Versorgungswerk vererben?
 
-Nach der Satzung aus Westfalen-Lippe nicht. Deine Ansprüche lassen sich weder vererben noch übertragen, und gezahlte Beiträge gibt es nur zurück, wenn die Satzung das ausdrücklich vorsieht. Konkret heißt das: Gibt es keinen Ehepartner und keine Kinder mit Anspruch auf eine Rente, bekommt deine Familie aus deinen Beiträgen in der Regel nichts zurück.
+In der Regel nicht. Beispielsweise nach der Satzung aus Westfalen-Lippe lassen sich deine Ansprüche weder vererben noch übertragen, und gezahlte Beiträge gibt es nur zurück, wenn die Satzung das ausdrücklich vorsieht. Konkret heißt das: Gibt es keinen Ehepartner und keine Kinder mit Anspruch auf eine Rente, bekommt deine Familie aus deinen Beiträgen in der Regel nichts zurück.
 
 Ganz ohne Leistung geht deine Familie dann aber nicht aus. Hast du selbst noch keine Rente bezogen und gibt es keine Hinterbliebenen mit Anspruch, zahlt das Versorgungswerk auf Antrag ein Sterbegeld an die Person, die die Beerdigung bezahlt hat. Erstattet werden die nachgewiesenen, angemessenen Kosten, höchstens das Doppelte deiner Berufsunfähigkeitsrente.
 
@@ -86,7 +86,7 @@ Als Kinder zählen leibliche und adoptierte Kinder. In Niedersachsen gilt eine A
 
 ## Wie sieht das in Zahlen aus?
 
-*Fiktives Beispiel mit erfundenen Zahlen nach der Satzung aus Westfalen-Lippe, keine Prognose.*
+*Fiktives Beispiel nach der Satzung aus Westfalen-Lippe.*
 
 Dr. M. ist verheiratet und stirbt. Die Rente, die ihr zugestanden hätte, beträgt angenommen 3.000 Euro im Monat. Sie hat 2015 geheiratet, die Ehe besteht also lange genug, und weil sie nach 2010 geschlossen wurde, kann der Altersabstand die Rente kürzen. Dazu gibt es ein minderjähriges Kind.
 
@@ -108,17 +108,17 @@ Wird das geförderte Geld nach deinem Tod einfach ausgezahlt, etwa an deine Erbe
 Es gibt aber Ausnahmen. Die beiden wichtigsten: Keine Zulagen gehen verloren, wenn
 
 - das Geld in einen Altersvorsorgevertrag deines Ehepartners fließt. Voraussetzung ist unter anderem, dass ihr nicht dauerhaft getrennt gelebt und in der EU oder im EWR gewohnt habt.
-- das Geld als Leistung an Hinterbliebene ausgezahlt wird, etwa aus einer Rentengarantiezeit.
+- das Geld als Leistung an Hinterbliebene ausgezahlt wird, etwa aus einer Rentengarantiezeit. Das ist eine vereinbarte Mindestlaufzeit der Rente: Stirbst du vorher, wird die Rente bis zu ihrem Ende weitergezahlt.
 
 Diese Regeln gelten für Verträge ab 2027. Für ältere Riester-Verträge gelten die bisherigen Regeln weiter, und die sind nicht ganz dieselben.
 
 Ob und wie dein Anbieter das Kapital im Todesfall auszahlt, steht in deinem Vertrag. Ob du Zulagen zurückzahlen musst, regelt das Gesetz.
 
-## Kann ich beim Depot Hinterbliebene absichern?
+## Kann ich beim Altersvorsorgedepot Hinterbliebene absichern?
 
-Nur in engen Grenzen. Als Zusatz erlaubt das Gesetz für Verträge ab 2027 nur eine Rentengarantiezeit von zehn oder zwanzig Jahren, und zwar bei einer lebenslangen Rente. Das gilt auch für das Depot.
+Nur in engen Grenzen. Als Zusatz erlaubt das Gesetz für Verträge ab 2027 nur eine Rentengarantiezeit von zehn oder zwanzig Jahren, und zwar bei einer lebenslangen Rente. Das gilt auch für das Altersvorsorgedepot.
 
-Vereinfacht gesagt: Du bekommst eine Rente, solange du lebst. Stirbst du innerhalb der Garantiezeit, wird die Rente bis zu ihrem Ende weitergezahlt. Wer sie dann bekommt, regelt der Vertrag. Geht sie an Hinterbliebene, bleiben die Zulagen erhalten. Mehr Todesfallschutz sieht das Gesetz für diese Verträge nicht vor. Wie die Anbieter die Garantiezeit genau umsetzen, wird sich zeigen, wenn die ersten Verträge angeboten werden. Was für die lebenslange Rente und was für den Auszahlungsplan spricht, erklären wir bei [Auszahlungsplan oder lebenslange Rente](/ratgeber/altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen).
+Vereinfacht gesagt: Du bekommst eine Rente, solange du lebst. Vereinbarst du zum Beispiel zehn Jahre Garantiezeit und stirbst nach vier Jahren, wird die Rente noch sechs Jahre weitergezahlt. Wer sie dann bekommt, regelt der Vertrag. Geht sie an Hinterbliebene, bleiben die Zulagen erhalten. Mehr Todesfallschutz sieht das Gesetz für diese Verträge nicht vor. Wie die Anbieter die Garantiezeit genau umsetzen, wird sich zeigen, wenn die ersten Verträge angeboten werden. Was für die lebenslange Rente und was für den Auszahlungsplan spricht, erklären wir bei [Auszahlungsplan oder lebenslange Rente](/ratgeber/altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen).
 
 ## Worauf du achten kannst
 
@@ -132,10 +132,10 @@ Ob die [Rente aus dem Versorgungswerk im Alter reicht](/ratgeber/altersvorsorge-
 
 ## Unsere Einschätzung
 
-Aus unserer Sicht ist die Hinterbliebenenrente des Versorgungswerks ein solider Baustein. Ein Erbe, das du frei verteilen kannst, ist sie aber nicht. Wir würden in drei Schritten vorgehen: Rechne zuerst die Hinterbliebenenrente mit den Daten deiner Familie durch, vor allem bei großem Altersabstand oder später Ehe. Kläre dann, ob dein Partner nach der Satzung überhaupt Anspruch hätte. Und entscheide erst danach, ob du zusätzlich etwas brauchst, etwa eine Risikolebensversicherung. Beim Depot lohnt der Blick auf die Zulagen, weil sie im Todesfall nicht in jedem Fall bleiben.
+Aus unserer Sicht ist die Hinterbliebenenrente des Versorgungswerks ein solider Baustein. Ein Erbe, das du frei verteilen kannst, ist sie aber nicht. Wir würden in drei Schritten vorgehen: Rechne zuerst die Hinterbliebenenrente mit den Daten deiner Familie durch, vor allem bei großem Altersabstand oder später Ehe. Kläre dann, ob dein Partner nach der Satzung überhaupt Anspruch hätte. Und entscheide erst danach, ob du zusätzlich etwas brauchst, etwa eine Risikolebensversicherung. Beim Altersvorsorgedepot lohnt der Blick auf die Zulagen, weil sie im Todesfall nicht in jedem Fall bleiben.
 
 ## Was du mitnehmen kannst
 
-Das Versorgungswerk zahlt deinen Hinterbliebenen Renten, vererben lassen sich die Ansprüche nach der Satzung aus Westfalen-Lippe nicht. Beim Altersvorsorgedepot können Zulagen im Todesfall verloren gehen, außer etwa, wenn das Geld an Hinterbliebene oder in einen Vertrag deines Ehepartners geht. Ein Gespräch lohnt sich, wenn du unverheiratet mit deinem Partner lebst, ihr einen großen Altersabstand habt oder du ein Depot planst.
+Das Versorgungswerk zahlt deinen Hinterbliebenen Renten, vererben lassen sich die Ansprüche zum Beispiel nach der Satzung aus Westfalen-Lippe nicht. Beim Altersvorsorgedepot können Zulagen im Todesfall verloren gehen, außer etwa, wenn das Geld an Hinterbliebene oder in einen Vertrag deines Ehepartners geht. Ein Gespräch lohnt sich, wenn du unverheiratet mit deinem Partner lebst, ihr einen großen Altersabstand habt oder du ein Altersvorsorgedepot planst.
 
-*Allgemeine Information, keine individuelle Beratung oder Steuerberatung. Stand: 01.12.2026. Beispiele sind die Satzungen aus Westfalen-Lippe (Stand Juli 2026) und Niedersachsen (Stand 01.02.2024), maßgeblich ist die Satzung deines Versorgungswerks. Das Rechenbeispiel ist fiktiv. Die Rechtsgrundlagen findest du unter Quellen.*
+*Allgemeine Information, keine individuelle Beratung oder Steuerberatung. Stand: 01.12.2026. Beispiele sind die Satzungen aus Westfalen-Lippe (Stand Juli 2026) und Niedersachsen (Stand 01.02.2024), maßgeblich ist die Satzung deines Versorgungswerks.*
