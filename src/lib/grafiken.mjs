@@ -93,13 +93,12 @@ export const grafiken = {
       karten: [
         { kopf: 'Dein Bedarf', punkte: ['Lebensstil, Verpflichtungen, Wohnsituation', 'Eine allgemeine Zahl gibt es nicht'] },
         { kopf: 'Die Beitragsgrenze', punkte: ['Beitragsbemessungsgrenze 2026: 101.400 € im Jahr', 'Beitragssatz 2026: 18,6 Prozent', 'Darüber wächst der Pflichtbeitrag nicht mit'] },
-        { kopf: 'Die Preisentwicklung', punkte: ['Inflationsrate 2025: 2,2 Prozent', 'Oktober 2026: 2,8 Prozent', 'Messwerte, keine Prognose'] },
+        { kopf: 'Die Preisentwicklung', punkte: ['Inflationsrate 2025: 2,2 Prozent', 'Oktober 2026: 2,8 Prozent', 'Gemessene Werte der Vergangenheit'] },
       ],
-      fuss: 'Quellen: SVBezGrV 2026, Bekanntmachung Beitragssätze 2026, Statistisches Bundesamt (16.01.2026 und 11.11.2026).',
     },
     {
       typ: 'tabelle', nach: 'Wie sieht das in Zahlen aus?',
-      titel: 'Fiktives Beispiel: Kaufkraft nach 30 Jahren',
+      titel: 'Fiktives Beispiel: Kaufkraft nach 30 Jahren bei 2 Prozent Preissteigerung im Jahr',
       spalten: ['', 'Fall A: keine Anpassung', 'Fall B: Anpassung wie die Preise'],
       zeilen: [
         ['Rente in Euro bei Rentenbeginn', '2.000 €', 'rund 3.623 €'],
@@ -107,23 +106,21 @@ export const grafiken = {
         ['Bedarf in heutigen Preisen', '4.000 €', '4.000 €'],
         ['Lücke pro Monat, vor Steuern', '2.896 €', '2.000 €'],
       ],
-      fuss: 'Fiktives Beispiel mit erfundenen Zahlen und angenommenen 2 Prozent Preisentwicklung pro Jahr, keine Prognose.',
     },
   ],
   'altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen': [
     {
       typ: 'tabelle', nach: 'Was ändert sich ab 2027 beim Altersvorsorgedepot?',
       titel: 'Altersvorsorgedepot ab 2027 auf einen Blick',
-      spalten: ['Frage', 'Kurzantwort', 'Ausführlich auf der Seite'],
+      spalten: ['Frage', 'Kurzantwort', 'Mehr dazu im Beitrag'],
       zeilen: [
         ['Wer wird gefördert?', 'Unter 67: mit eigener Praxis über Einkünfte aus selbständiger Arbeit und Steuererklärung, angestellt über Versorgungsabgabe und Einwilligung beim Versorgungswerk', 'Altersvorsorgedepot: Förderung für Zahnärzt*innen'],
         ['Wie hoch ist die Zulage?', 'Grundzulage höchstens 540 € im Jahr, einmalig 200 € mehr bei Beginn des Beitragsjahres vor dem 25. Geburtstag, Kinderzulage bis 300 € je Kind, Mindesteigenbeitrag 120 €', 'Altersvorsorgedepot: Förderung für Zahnärzt*innen'],
-        ['Was ist mit dem Versorgungswerk?', 'Es bleibt; Beiträge dorthin kommen in den Vorschriften zur Zulage nach dem Wortlaut nicht vor', 'Depot neben dem Versorgungswerk: Was begrenzt die Satzung?'],
-        ['Wie wird ausgezahlt?', 'Monatlich: lebenslange Leibrente, Leibrente aus 80 % mit lebenslang veränderlichem Rest oder Auszahlungsplan bis mindestens 85; Beginn nicht vor 65 und spätestens mit 70, früher nur ab einer vor 65 beginnenden Leistung aus einem gesetzlichen Alterssicherungssystem', 'Depot: Auszahlungsplan oder Rente neben dem Versorgungswerk?'],
-        ['Was gilt im Todesfall?', 'Auszahlung kann Zulagen kosten; bei Verträgen ab 2027 ausgenommen unter anderem Leistungen an Hinterbliebene und die Übertragung auf einen Vertrag des Ehegatten, für ältere Verträge gilt die bisherige Fassung', 'Altersvorsorge im Todesfall bei Zahnärzt*innen'],
+        ['Was ist mit dem Versorgungswerk?', 'Es bleibt. Beiträge dorthin kommen in den Regeln zur Zulage nach dem Gesetzestext nicht vor', 'Depot neben dem Versorgungswerk: Was begrenzt die Satzung?'],
+        ['Wie wird ausgezahlt?', 'Monatlich: lebenslange Leibrente, Leibrente aus 80 % mit lebenslang veränderlichem Rest oder Auszahlungsplan bis mindestens 85. Beginn nicht vor 65 und spätestens mit 70, früher nur ab einer vor 65 beginnenden Leistung aus einem gesetzlichen Alterssicherungssystem', 'Altersvorsorgedepot: Auszahlungsplan oder lebenslange Rente?'],
+        ['Was gilt im Todesfall?', 'Auszahlung kann Zulagen kosten. Bei Verträgen ab 2027 ausgenommen unter anderem Leistungen an Hinterbliebene und die Übertragung auf einen Vertrag des Ehepartners, für ältere Verträge gelten die bisherigen Regeln', 'Altersvorsorge im Todesfall bei Zahnärzt*innen'],
         ['Reicht das Versorgungswerk im Alter?', 'Das rechnest du mit deinem Bedarf und der Renteninformation deines Versorgungswerks nach', 'Reicht das Versorgungswerk im Alter für Zahnärzt*innen?'],
       ],
-      fuss: 'Stand: 28.11.2026, nach §§ 10a, 84 bis 86 und 93 EStG (Verträge vor 2027: § 52 Abs. 51a) und § 1 AltZertG in der Fassung ab 01.01.2027 (siehe Quellen). Vereinfachte Übersicht, Einzelheiten und Fundstellen auf den genannten Seiten.',
     },
   ],
   'altersvorsorgedepot-foerderung-zahnaerzt-innen': [
@@ -180,24 +177,23 @@ export const grafiken = {
       titel: 'Leibrente und Auszahlungsplan im Vergleich',
       spalten: ['', 'Lebenslange Leibrente', 'Leibrente aus 80 % mit Rest', 'Auszahlungsplan'],
       zeilen: [
-        ['Laufzeit', 'Lebenslang', 'Lebenslang, beide Teile', 'Endet frühestens mit Vollendung des 85. Lebensjahres'],
+        ['Laufzeit', 'Lebenslang', 'Lebenslang, beide Teile', 'Endet frühestens mit dem 85. Geburtstag'],
         ['Monatliche Höhe', 'Bleibt gleich oder steigt', '80-%-Teil bleibt gleich oder steigt, Rest in veränderlicher Höhe', 'Mindestens 80 % des verbleibenden Kapitals geteilt durch die restlichen Monate, neu festgelegt alle bis zu drei Jahre'],
         ['Restkapital', 'Ganzes Kapital wird in die Rente umgewandelt', 'Rest bleibt angelegt, auf deine Rechnung und dein Risiko', 'Wird am Ende mit der letzten Auszahlung ausgezahlt'],
-        ['Rentengarantiezeit', '10 oder 20 Jahre vereinbar', 'Im Wortlaut für eine lebenslange Leibrente genannt, für diese Mischform nicht gesondert geregelt', 'Im Wortlaut nicht vorgesehen'],
+        ['Rentengarantiezeit', '10 oder 20 Jahre vereinbar', 'Im Gesetz für eine lebenslange Leibrente genannt, für diese Mischform nicht gesondert geregelt', 'Im Gesetz nicht vorgesehen'],
       ],
-      fuss: 'Stand: 28.11.2026, nach § 1 Abs. 1 Satz 1 Nr. 2 und 4 und Abs. 1b AltZertG in der Fassung ab 01.01.2027 (siehe Quellen). Bei allen Formen bis zu 30 % des Kapitals außerhalb der Monatsleistungen, wenn der Vertrag es vorsieht.',
     },
     {
       typ: 'tabelle', nach: 'Was gilt beim Auszahlungsplan bis 85 und danach?',
       titel: 'Fiktives Beispiel: So rechnet der Auszahlungsplan',
-      spalten: ['Zeitpunkt', 'Kapital (erfunden)', 'Rechnung mit 80 %', 'Monatliche Auszahlung'],
+      spalten: ['Zeitpunkt', 'Kapital', 'Rechnung mit 80 %', 'Monatliche Auszahlung'],
       zeilen: [
         ['Beginn mit 65, Ende mit 85, ohne Teilauszahlung', '100.000 €', '80.000 € geteilt durch 240 Monate', '333,33 €'],
         ['Stichtag nach drei Jahren, Fall A, ohne Teilauszahlung', '90.000 €', '72.000 € geteilt durch 204 Monate', '352,94 €'],
         ['Stichtag nach drei Jahren, Fall B, ohne Teilauszahlung', '70.000 €', '56.000 € geteilt durch 204 Monate', '274,51 €'],
         ['Beginn mit 65, 30 % gesondert ausgezahlt (von 100.000 €)', '70.000 €', '56.000 € geteilt durch 240 Monate', '233,33 €'],
       ],
-      fuss: 'Fiktives Beispiel mit erfundenen Zahlen und Kapitalständen, keine Prognose. Formel nach § 1 Abs. 1 Satz 1 Nr. 4 Buchst. b AltZertG in der Fassung ab 01.01.2027; 80 % ist der Mindestanteil. Anrechnung der Teilauszahlung nach unserem Verständnis des Wortlauts.',
+      fuss: 'Anrechnung der Teilauszahlung nach unserem Verständnis des Gesetzes.',
     },
   ],
   'altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen': [
