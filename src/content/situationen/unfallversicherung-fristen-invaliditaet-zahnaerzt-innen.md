@@ -53,17 +53,17 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-Nach einem Unfall hast du anderes im Kopf als Versicherungsbedingungen. Die Hand heilt, du gehst wieder in die Praxis, und erst Monate später merkst du, dass etwas bleibt. Genau dann wird es knapp: Die Unfallversicherung zahlt bei Invalidität nur, wenn bestimmte Fristen eingehalten sind.
+„Das heilt schon wieder, das muss ich nicht gleich melden.“ Nach einem Unfall hast du anderes im Kopf als Versicherungsbedingungen. Die Hand heilt, du gehst wieder in die Praxis, und erst Monate später merkst du, dass etwas bleibt. Genau dann wird es knapp, denn die Unfallversicherung zahlt bei Invalidität nur, wenn bestimmte Fristen eingehalten sind. Hier erklären wir, welche das sind und was du nach einem Unfall tun musst.
 
 ## Welche Fristen gelten für die Invaliditätsleistung?
 
-Nach den Musterbedingungen gelten drei Voraussetzungen, alle innerhalb von 15 Monaten nach dem Unfall:
+Die Invaliditätsleistung ist die Einmalzahlung der Unfallversicherung, wenn eine dauerhafte Beeinträchtigung bleibt. Nach den Musterbedingungen, den unverbindlichen Vorlagen des Gesamtverbands der Versicherungswirtschaft (GDV), müssen dafür drei Dinge innerhalb von 15 Monaten nach dem Unfall erfüllt sein:
 
 - Die Invalidität ist eingetreten.
 - Eine Ärztin oder ein Arzt hat sie schriftlich festgestellt.
 - Du hast sie beim Versicherer geltend gemacht, also mitgeteilt, dass du von einer Invalidität ausgehst.
 
-Fehlt der Eintritt oder die ärztliche Feststellung, besteht kein Anspruch. Versäumst du die Geltendmachung, ist der Anspruch ausgeschlossen. Nur in besonderen Ausnahmefällen lässt sich das entschuldigen, etwa nach schweren Kopfverletzungen. Du musst die Geltendmachung dann unverzüglich nachholen.
+Ist die Invalidität nicht rechtzeitig eingetreten oder fehlt die ärztliche Feststellung, besteht kein Anspruch. Versäumst du die Geltendmachung, ist der Anspruch ebenfalls ausgeschlossen. Nur in besonderen Ausnahmefällen lässt sich das entschuldigen, etwa nach schweren Kopfverletzungen. Du musst die Geltendmachung dann unverzüglich nachholen.
 
 Invalidität heißt dabei: Deine körperliche oder geistige Leistungsfähigkeit ist durch den Unfall dauerhaft beeinträchtigt, voraussichtlich länger als drei Jahre und ohne zu erwartende Besserung. Ein Bruch, der innerhalb eines Jahres folgenlos ausheilt, zählt nicht.
 
@@ -73,35 +73,37 @@ Ja. Die 15 Monate sind der Wert der Musterbedingungen, Versicherer dürfen davon
 
 - einen Vertrag mit 24 Monaten für den Eintritt und 36 Monaten für die ärztliche Feststellung und die Geltendmachung,
 - einen Vertrag mit 18 Monaten für den Eintritt und 24 Monaten für die ärztliche Feststellung und die Geltendmachung, der sich mit einem Baustein für Heilberufe auf 30 Monate für Eintritt und Feststellung und 36 Monate für die Geltendmachung verlängert,
-- bei Infektionen nach den Musterbedingungen für Heilberufe 39 Monate für Eintritt, Feststellung und Geltendmachung; es gibt Verträge, die diese Frist für Heilberufe übernehmen.
+- bei Infektionen nach den Musterbedingungen für Heilberufe 39 Monate für Eintritt, Feststellung und Geltendmachung. Es gibt Verträge, die diese Frist für Heilberufe übernehmen.
 
-Für Infektionen gibt es außerdem Verträge, in denen die Fristen nicht mit der Ansteckung beginnen, sondern erst mit der ersten ärztlichen Diagnose. Mehr dazu auf [Nadelstich und Infektion: Zahlt die Unfallversicherung?](/ratgeber/unfallversicherung-nadelstich-infektion-zahnaerzt-innen).
+Für Infektionen gibt es außerdem Verträge, in denen die Fristen nicht mit der Ansteckung beginnen, sondern erst mit der ersten ärztlichen Diagnose. Mehr dazu erklären wir bei [Nadelstich und Infektion: Zahlt die Unfallversicherung?](/ratgeber/unfallversicherung-nadelstich-infektion-zahnaerzt-innen).
 
 ## Was musst du nach dem Unfall tun?
 
-Nach den Musterbedingungen hast du nach einem Unfall, der voraussichtlich zu einer Leistung führt, diese Pflichten:
+Nach einem Unfall, der voraussichtlich zu einer Leistung führt, hast du nach den Musterbedingungen diese Pflichten:
 
 - unverzüglich eine Ärztin oder einen Arzt hinzuziehen und deren Anordnungen befolgen,
 - den Versicherer unterrichten,
 - alle Fragen des Versicherers wahrheitsgemäß, vollständig und unverzüglich beantworten,
-- dich von Ärzt\*innen untersuchen lassen, die der Versicherer beauftragt; Kosten und Verdienstausfall dafür trägt der Versicherer,
-- dem Versicherer ermöglichen, Auskünfte von behandelnden Ärzt\*innen und anderen Stellen zu erhalten.
+- dich von Ärzt\*innen untersuchen lassen, die der Versicherer beauftragt. Die Kosten und deinen Verdienstausfall dafür trägt der Versicherer,
+- dem Versicherer ermöglichen, Auskünfte von behandelnden Ärzt\*innen und anderen Stellen zu bekommen.
 
-Verletzt du eine dieser Pflichten vorsätzlich, verlierst du den Versicherungsschutz. Bei grober Fahrlässigkeit kann der Versicherer die Leistung kürzen. Die Kürzung richtet sich nach der Schwere des Verschuldens. Beides gilt nur, wenn er dich vorher durch gesonderte Mitteilung in Textform auf diese Folgen hingewiesen hat. Der Schutz bleibt außerdem, wenn du nachweist, dass die Pflichtverletzung für Eintritt, Feststellung oder Umfang des Falls nicht ursächlich war, außer bei Arglist.
+Verletzt du eine dieser Pflichten vorsätzlich, also mit Absicht, verlierst du den Versicherungsschutz. Bei grober Fahrlässigkeit, also wenn du die nötige Sorgfalt in besonders schwerem Maß außer Acht lässt, kann der Versicherer die Leistung kürzen. Wie stark, richtet sich nach der Schwere des Verschuldens. Beides gilt nur, wenn er dich vorher in einer gesonderten Mitteilung in Textform, etwa per Brief oder E-Mail, auf diese Folgen hingewiesen hat. Der Schutz bleibt außerdem, wenn du nachweist, dass die Pflichtverletzung keinen Einfluss darauf hatte, ob der Fall eingetreten ist, wie er festgestellt wurde oder wie groß er ist. Das gilt nicht, wenn du den Versicherer arglistig, also bewusst, getäuscht hast.
 
 Ein praktischer Punkt: Die schriftliche ärztliche Feststellung der Invalidität muss nicht vom Versicherer kommen. Bitte deine behandelnde Ärztin oder deinen behandelnden Arzt frühzeitig darum, wenn absehbar ist, dass etwas bleibt.
 
 ## Wie läuft die Leistung ab?
 
-Nach den Musterbedingungen erklärt der Versicherer bei Invaliditätsleistung und Unfallrente innerhalb von drei Monaten, ob und in welchem Umfang er leistet. Die Frist beginnt, sobald ihm die Nachweise zum Unfallhergang, zu den Unfallfolgen und, soweit für die Bemessung nötig, zum Abschluss des Heilverfahrens vorliegen. Danach zahlt er innerhalb von zwei Wochen. Steht nur fest, dass er zahlen muss, aber nicht wie viel, kannst du einen Vorschuss verlangen. Vor Abschluss des Heilverfahrens ist er im ersten Jahr nach dem Unfall auf eine vereinbarte Todesfallsumme begrenzt.
+Nach den Musterbedingungen erklärt der Versicherer bei Invaliditätsleistung und Unfallrente innerhalb von drei Monaten, ob und in welchem Umfang er leistet. Die Frist beginnt, sobald ihm die Nachweise zum Unfallhergang, zu den Unfallfolgen und, soweit für die Bemessung nötig, zum Abschluss des Heilverfahrens vorliegen, also zum Ende deiner Behandlung. Danach zahlt er innerhalb von zwei Wochen.
 
-Den Invaliditätsgrad können du und der Versicherer bis zu drei Jahre nach dem Unfall jährlich neu ärztlich bemessen lassen. Maßgeblich ist der Zustand, der spätestens am Ende des dritten Jahres erkennbar ist. Wie der Grad bei Hand und Fingern berechnet wird, steht auf [Gliedertaxe für Zahnärzt\*innen: Hand und Finger](/ratgeber/unfallversicherung-gliedertaxe-hand-finger-zahnaerzt-innen).
+Steht nur fest, dass er zahlen muss, aber nicht wie viel, kannst du einen Vorschuss verlangen. Vor Abschluss des Heilverfahrens ist er im ersten Jahr nach dem Unfall auf eine vereinbarte Todesfallsumme begrenzt.
+
+Den Invaliditätsgrad, also wie stark du in Prozent dauerhaft beeinträchtigt bist, können du und der Versicherer bis zu drei Jahre nach dem Unfall jährlich neu ärztlich bemessen lassen. Maßgeblich ist der Zustand, der spätestens am Ende des dritten Jahres erkennbar ist. Wie der Grad bei Hand und Fingern berechnet wird, erklären wir bei [Gliedertaxe für Zahnärzt\*innen: Hand und Finger](/ratgeber/unfallversicherung-gliedertaxe-hand-finger-zahnaerzt-innen).
 
 ## Was gilt bei einem Unfall in deiner Zahnarztpraxis?
 
-Passiert der Unfall in der Praxis oder auf dem Weg dorthin, kann zusätzlich die BGW zuständig sein. Für dein angestelltes Team ist die BGW bei Arbeits- und Wegeunfällen zuständig, für dich als Inhaberin oder Inhaber nur bei einer freiwilligen Versicherung.
+Passiert der Unfall in der Praxis oder auf dem Weg dorthin, kann zusätzlich die Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege (BGW) zuständig sein, die gesetzliche Unfallversicherung für Zahnarztpraxen. Für dein angestelltes Team ist sie bei Arbeitsunfällen und Unfällen auf dem Weg zur Arbeit zuständig, für dich als Inhaberin oder Inhaber nur, wenn du dich freiwillig versichert hast.
 
-Als Inhaberin oder Inhaber hast du eine eigene Meldepflicht: Nach der Satzung der BGW musst du Unfälle deiner Mitarbeitenden anzeigen, wenn jemand getötet wird oder mehr als drei Tage arbeitsunfähig ist. Die Anzeige ist binnen drei Tagen zu erstatten, nachdem du davon erfahren hast. Mehr dazu auf [BGW für Zahnärzt\*innen mit Praxis: freiwillig versichern](/ratgeber/unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen).
+Als Inhaberin oder Inhaber hast du außerdem eine eigene Meldepflicht: Nach der Satzung der BGW musst du Unfälle deiner Mitarbeitenden anzeigen, wenn jemand getötet wird oder mehr als drei Tage arbeitsunfähig ist. Die Anzeige musst du binnen drei Tagen abgeben, nachdem du davon erfahren hast. Wie die BGW für dich selbst funktioniert, erklären wir bei [BGW für Zahnärzt\*innen mit Praxis: freiwillig versichern](/ratgeber/unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen).
 
 ## Worauf du in deinem Vertrag achten kannst
 
@@ -118,4 +120,4 @@ Wir raten dir, jeden Unfall mit einer Verletzung an Hand oder Arm dem Versichere
 
 Eintritt, ärztliche Feststellung und Geltendmachung der Invalidität haben feste Fristen, nach den Musterbedingungen jeweils 15 Monate. Notiere dir das Unfalldatum und bitte deine Ärztin oder deinen Arzt rechtzeitig um die schriftliche Feststellung. Ein Gespräch ist sinnvoll, wenn du gerade einen Unfall hattest und unsicher bist, was dein Vertrag bis wann verlangt.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 25.11.2026. Grundlagen sind Satzung der BGW und Versicherungsbedingungen (siehe Quellen, älteste Fassung 20.11.2015). Verträge unterscheiden sich, maßgeblich sind deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 25.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*
