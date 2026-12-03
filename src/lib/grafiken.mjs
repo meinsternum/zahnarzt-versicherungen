@@ -224,21 +224,20 @@ export const grafiken = {
       typ: 'karten', nach: 'start',
       titel: 'Woher die Pflicht kommt',
       karten: [
-        { kopf: 'Berufsordnung der Kammer', punkte: ['In den drei Beispielen jeweils in § 4', 'Westfalen-Lippe, Sachsen: keine Summe genannt', 'Bayern: Mindestsummen nach § 114 Abs. 1 VVG (250.000 € je Fall, 1 Mio. € im Jahr)'] },
-        { kopf: '§ 95e SGB V', punkte: ['Für Vertragszahnärzt*innen über § 72 Abs. 1 Satz 2 SGB V', '3 Mio. € je Versicherungsfall', 'Mit angestellten Zahnärzt*innen oder im MVZ: 5 Mio. €'] },
+        { kopf: 'Berufsordnung der Kammer', punkte: ['Gilt für alle Zahnärzt*innen, jede Kammer hat ihre eigene', 'Beispiele Westfalen-Lippe und Sachsen: keine Summe genannt', 'Beispiel Bayern: gesetzliche Mindestsummen, 250.000 € je Fall und 1 Mio. € im Jahr'] },
+        { kopf: 'Mit Kassenzulassung', punkte: ['Zusätzlich gesetzliche Pflicht aus dem Sozialgesetzbuch', '3 Mio. € je Versicherungsfall', 'Mit angestellten Zahnärzt*innen oder im MVZ: 5 Mio. €'] },
       ],
-      fuss: 'Stand: 16.11.2026, nach Gesetz und Berufsordnungen (siehe Quellen).',
     },
     {
       typ: 'ablauf', nach: 'Was passiert, wenn der Nachweis fehlt?',
       titel: 'Nachweis beim Zulassungsausschuss',
       schritte: [
-        { titel: 'Antrag', text: 'Versicherungsbescheinigung mit dem Antrag und auf Verlangen (§ 95e Abs. 3)' },
-        { titel: 'Fehlender Schutz', text: 'Ausschuss fordert unverzüglich zur Vorlage auf (§ 95e Abs. 4 Satz 1)' },
-        { titel: 'Keine Vorlage', text: 'Ruhen der Zulassung mit sofortiger Wirkung (Satz 2)' },
-        { titel: 'Nach zwei Jahren', text: 'Endet das Ruhen nicht, wird die Zulassung entzogen (Satz 7)' },
+        { titel: 'Antrag', text: 'Du legst die Versicherungsbescheinigung mit dem Antrag vor, später auf Verlangen' },
+        { titel: 'Fehlender Schutz', text: 'Der Ausschuss fordert dich auf, den Nachweis vorzulegen' },
+        { titel: 'Keine Vorlage', text: 'Legst du ihn nicht unverzüglich vor, ruht die Zulassung mit sofortiger Wirkung' },
+        { titel: 'Nach zwei Jahren', text: 'Endet das Ruhen nicht, wird die Zulassung entzogen' },
       ],
-      fuss: 'Gilt mit Kassenzulassung. Stand: 16.11.2026, nach SGB V (siehe Quellen).',
+      fuss: 'Gilt mit Kassenzulassung.',
     },
   ],
   'krankengeld-luecke-zahnaerzt-innen': [
@@ -246,21 +245,20 @@ export const grafiken = {
       typ: 'ablauf', nach: 'Was leistet das gesetzliche Krankengeld?',
       titel: 'Zeitachse bei Krankheit (angestellt, gesetzlich versichert)',
       schritte: [
-        { titel: 'Woche 1 bis 6', text: 'Arbeitgeber zahlt das Gehalt weiter (§ 3 Abs. 1 EntgFG)' },
-        { titel: 'Ab Woche 7', text: 'Krankengeld: 70 Prozent des Regelentgelts, höchstens 90 Prozent netto, 2026 höchstens 4.068,75 € im Monat (§ 47 SGB V)' },
-        { titel: 'Längstens 78 Wochen', text: 'Für dieselbe Krankheit innerhalb von drei Jahren, Entgeltfortzahlung zählt mit (§ 48 SGB V, BMG)' },
+        { titel: 'Woche 1 bis 6', text: 'Dein Arbeitgeber zahlt das Gehalt weiter' },
+        { titel: 'Ab Woche 7', text: 'Krankengeld: 70 Prozent des Bruttos, höchstens 90 Prozent des Nettos, 2026 höchstens 4.068,75 € im Monat' },
+        { titel: 'Längstens 78 Wochen', text: 'Für dieselbe Krankheit innerhalb von drei Jahren, die Entgeltfortzahlung zählt mit' },
       ],
-      fuss: 'Stand: 16.11.2026, nach SGB V, EntgFG und BMG (siehe Quellen).',
     },
     {
       typ: 'tabelle', nach: 'Wo entsteht bei gutem Gehalt die Lücke?',
       titel: 'Fiktives Beispiel: Gehalt und Krankengeld',
-      spalten: ['Brutto im Monat', '70 Prozent, max. Beitragsbemessungsgrenze (vor Netto-Grenze)', 'Abstand zum Brutto (vor Netto-Grenze)'],
+      spalten: ['Brutto im Monat', 'Krankengeld höchstens', 'Abstand zum Brutto'],
       zeilen: [
         ['7.000 €', '4.068,75 €', '2.931,25 €'],
         ['5.000 €', '3.500 €', '1.500 €'],
       ],
-      fuss: 'Fiktives Beispiel, Stand 2026, ohne Steuern und Beitragsabzüge; die 90-Prozent-Netto-Grenze ist nicht gerechnet.',
+      fuss: 'Ohne Steuern und Abzüge. Die Grenze von 90 Prozent des Nettos kann das Krankengeld weiter senken.',
     },
   ],
   'praxisinhalt-was-gehoert-hinein-zahnaerzt-innen': [
@@ -622,9 +620,8 @@ export const grafiken = {
         ['Angestellt, auch in der Vorbereitungsassistenz, Gehalt bis zur Grenze', 'Versicherungspflicht in der gesetzlichen Kasse'],
         ['Angestellt, regelmäßiges Jahresgehalt über der Grenze (2026: 77.400 Euro)', 'versicherungsfrei: freiwillig gesetzlich oder privat'],
         ['Eigene Zahnarztpraxis, hauptberuflich selbstständig', 'nicht versicherungspflichtig: privat oder, nach ausreichender Vorversicherung, freiwillig gesetzlich'],
-        ['Ab 55 eigentlich wieder versicherungspflichtig, vorher fünf Jahre nicht gesetzlich versichert', 'trotzdem versicherungsfrei unter den Voraussetzungen des § 6 Abs. 3a SGB V'],
+        ['Ab 55 eigentlich wieder versicherungspflichtig, vorher fünf Jahre nicht gesetzlich versichert', 'trotzdem versicherungsfrei, wenn du mindestens die Hälfte dieser Zeit versicherungsfrei, befreit oder selbstständig warst'],
       ],
-      fuss: 'Stand: 19.11.2026, nach SGB V und Sozialversicherungs-Rechengrößenverordnung 2026 (siehe Quellen).',
     },
     {
       typ: 'ablauf', nach: 'Wie läuft der Wechsel als angestellte Zahnärztin oder angestellter Zahnarzt?',
@@ -635,7 +632,7 @@ export const grafiken = {
         { titel: 'Hinweis der Kasse', text: 'Ohne Austritt binnen zwei Wochen geht es freiwillig gesetzlich weiter' },
         { titel: 'Ab 01.01.2027', text: 'Privat versichert, wenn der Austritt erklärt und die PKV nachgewiesen ist' },
       ],
-      fuss: 'Stand: 19.11.2026, nach §§ 6 und 188 SGB V (siehe Quellen). Annahme: Gehaltserhöhung in bestehender Stelle, festes Gehalt, zwölf Monatsgehälter.',
+      fuss: 'Annahme: Gehaltserhöhung in bestehender Stelle, festes Gehalt, zwölf Monatsgehälter.',
     },
   ],
 
@@ -647,10 +644,10 @@ export const grafiken = {
       spalten: ['Grundlage', 'Obergrenze für das Tagegeld'],
       zeilen: [
         ['Musterbedingungen des PKV-Verbands', 'Nettoeinkommen aus dem Beruf, Durchschnitt der letzten zwölf Monate, wenn der Tarif nichts anderes vorsieht'],
-        ['Ein Vertrag, niedergelassene Zahnärzt*innen', '80 Prozent des Praxisumsatzes, in der Berufsausübungsgemeinschaft dein Anteil'],
-        ['Ein anderer Vertrag, Freiberufler*innen', '75 Prozent der Praxiseinnahmen der letzten zwölf Monate'],
+        ['Beispiel: ein Vertrag für niedergelassene Zahnärzt*innen', '80 Prozent des Praxisumsatzes, in der Berufsausübungsgemeinschaft dein Anteil'],
+        ['Beispiel: ein anderer Vertrag für Freiberufler*innen', '75 Prozent der Praxiseinnahmen der letzten zwölf Monate'],
       ],
-      fuss: 'Stand: 20.11.2026, nach Musterbedingungen und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
     {
       typ: 'ablauf', nach: 'Ab welchem Tag sollte das Krankentagegeld zahlen?',
@@ -660,7 +657,7 @@ export const grafiken = {
         { titel: 'Beginn ab dem 22. Tag', text: '21 Tage selbst tragen: 21 × 200 Euro = 4.200 Euro' },
         { titel: 'Beginn ab dem 43. Tag', text: '42 Tage selbst tragen: 42 × 200 Euro = 8.400 Euro' },
       ],
-      fuss: 'Stand: 20.11.2026. Annahmen: privater Bedarf 6.000 Euro im Monat, Zahlung je Kalendertag einschließlich Wochenende, ohne Steuern.',
+      fuss: 'Zahlung an jedem Kalendertag, auch am Wochenende, ohne Steuern.',
     },
   ],
 
@@ -674,7 +671,7 @@ export const grafiken = {
         { kopf: 'Krankentagegeld endet', punkte: ['Mit dem Bezug von Altersrente, spätestens mit 65, wenn vereinbart', 'Sein Beitrag fällt weg'] },
         { kopf: 'Beitragsentlastungstarif', punkte: ['Vereinbarter Abzug vom Beitrag, in der Regel ab 67', 'Zusatzbeitrag läuft auch danach weiter'] },
       ],
-      fuss: 'Stand: 20.11.2026, nach Gesetz, Musterbedingungen und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
     {
       typ: 'tabelle', nach: 'Zahlt das Versorgungswerk einen Zuschuss zu meinem Beitrag?',
@@ -682,10 +679,10 @@ export const grafiken = {
       spalten: ['Rente', 'Zuschuss zur Krankenversicherung'],
       zeilen: [
         ['Gesetzliche Rente, privat versichert', 'Ja, die Hälfte von allgemeinem Beitragssatz und durchschnittlichem Zusatzbeitrag auf die Rente, höchstens die Hälfte des Beitrags'],
-        ['Rente aus dem Versorgungswerk Westfalen-Lippe', 'Nein, die Satzung (Stand Juli 2026) sieht keinen Zuschuss vor'],
+        ['Rente aus dem Versorgungswerk, zum Beispiel Westfalen-Lippe', 'Nein, die Satzung (Stand Juli 2026) sieht keinen Zuschuss vor'],
         ['Angestellt bis zum Ruhestand', 'Arbeitgeberzuschuss endet mit der Beschäftigung'],
       ],
-      fuss: 'Stand: 20.11.2026, nach SGB VI, SGB V und Satzung des Versorgungswerks der Zahnärztekammer Westfalen-Lippe, Stand Juli 2026 (siehe Quellen).',
+      fuss: 'Die Satzung deines Versorgungswerks kann abweichen.',
     },
   ],
   // Unfallversicherung (21.11.2026, Entwurf)
