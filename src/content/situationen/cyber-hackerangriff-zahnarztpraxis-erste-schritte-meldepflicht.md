@@ -28,15 +28,15 @@ quellen:
   - titel: "Versicherungsbedingungen eines Versicherers zur Cyberversicherung für Unternehmen und Freiberufler, Stand 01.06.2022"
 faq:
   - frage: "Muss ich einen Hackerangriff melden, wenn keine Daten abgeflossen sind?"
-    antwort: "Wenn personenbezogene Daten betroffen sind, in der Regel ja. Die DSGVO zählt nicht nur die Offenlegung zu den Verletzungen, sondern auch Vernichtung, Verlust und Veränderung personenbezogener Daten. Die Meldung an die Aufsicht entfällt nur, wenn die Verletzung voraussichtlich zu keinem Risiko für die Betroffenen führt; das musst du begründen können. Dokumentieren musst du jede Verletzung."
+    antwort: "Wenn personenbezogene Daten betroffen sind, in der Regel ja. Die DSGVO zählt nicht nur die Offenlegung zu den Verletzungen, sondern auch Vernichtung, Verlust und Veränderung personenbezogener Daten. Die Meldung an die Datenschutzaufsicht entfällt nur, wenn die Verletzung voraussichtlich zu keinem Risiko für die Betroffenen führt; das musst du begründen können. Dokumentieren musst du jede Verletzung."
   - frage: "Was passiert, wenn ich die 72 Stunden nicht schaffe?"
-    antwort: "Dann meldest du trotzdem und fügst eine Begründung für die Verzögerung bei. Informationen, die du noch nicht hast, darfst du ohne unangemessene weitere Verzögerung schrittweise nachreichen. Die Meldung soll unverzüglich erfolgen, nicht erst kurz vor Ablauf der 72 Stunden."
+    antwort: "Dann meldest du trotzdem und begründest, warum es länger gedauert hat. Was du noch nicht weißt, darfst du ohne unangemessene weitere Verzögerung schrittweise nachreichen. Die Meldung soll unverzüglich kommen, nicht erst kurz vor Ablauf der 72 Stunden."
   - frage: "Zahlt die Cyberversicherung den Anwalt für die Datenschutzmeldung?"
     antwort: "In der Regel sind die Kosten versichert, um gesetzliche Informationspflichten zu prüfen und zu erfüllen. Es gibt Verträge, die ausdrücklich externe Datenschutzanwälte für die Meldepflichten bezahlen, auch wenn sich am Ende kein versicherter Schaden zeigt. Stimme die Beauftragung vorher mit dem Versicherer ab."
   - frage: "Darf ich nach einem Angriff meinen eigenen IT-Dienstleister beauftragen?"
     antwort: "Je nach Vertrag. Es gibt Verträge, in denen der Versicherer den Dienstleister auswählt, und Verträge, die einen eigenen Dienstleister nur nach vorheriger Zustimmung des Versicherers bezahlen. Kläre das beim ersten Anruf beim Versicherer, bevor du jemanden beauftragst."
   - frage: "Muss mein IT-Dienstleister mir einen Vorfall melden?"
-    antwort: "Ja, wenn er Daten in deinem Auftrag verarbeitet. Nach Art. 33 DSGVO meldet ein Auftragsverarbeiter dem Verantwortlichen eine Verletzung unverzüglich. Die Meldung an die Aufsicht bleibt Aufgabe deiner Praxis."
+    antwort: "Ja, wenn er Daten in deinem Auftrag verarbeitet. Dann muss er dir eine Verletzung nach der DSGVO unverzüglich melden. Die Meldung an die Datenschutzaufsicht bleibt Aufgabe deiner Praxis."
   - frage: "Muss ich nach einem Hackerangriff Anzeige bei der Polizei erstatten?"
     antwort: "Je nach Vertrag ist das eine Pflicht. Es gibt Verträge, die bei einer Erpressung verlangen, die Ermittlungsbehörden zu informieren, und Verträge, die bei einem Diebstahl von IT-Geräten eine Anzeige bei der Polizei verlangen. Was dein Vertrag vorsieht, steht in den Pflichten für den Schadenfall."
   - frage: "Wie lange muss ich die Patientendokumentation aufbewahren?"
@@ -60,51 +60,51 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-Nach einem Angriff informierst du am besten IT und Versicherung gleichzeitig, die Versicherung also nicht erst, wenn die IT fertig ist. Denn die Cyberversicherung ist nicht nur für die Rechnung danach da. Je nach Vertrag organisiert sie die Hilfe in den ersten Stunden selbst, und es gibt Verträge, deren Meldepflicht schon beim Verdacht greift.
+„Erst bringt die IT alles wieder zum Laufen, dann rufen wir die Versicherung an.“ Besser ist es, beide gleichzeitig zu informieren. Die Cyberversicherung ist nicht nur für die Rechnung danach da: Je nach Vertrag organisiert sie die Hilfe in den ersten Stunden selbst, und es gibt Verträge, deren Meldepflicht schon beim Verdacht greift. Hier erklären wir, wen du zuerst anrufst, wen du wann informieren musst und was die Versicherung dabei übernimmt.
 
 ## Wen rufst du nach einem Hackerangriff zuerst an?
 
-Deinen Cyberversicherer, über den Weg, den dein Versicherungsschein nennt, und parallel deinen IT-Dienstleister. Den Schaden unverzüglich zu melden, ist in der Regel eine Pflicht aus dem Vertrag.
+Deinen Cyberversicherer, über den Weg, den dein Versicherungsschein nennt, und parallel deinen IT-Dienstleister. Den Schaden unverzüglich zu melden, ist in der Regel eine Pflicht aus dem Vertrag. Diese Pflicht liegt bei dir als Praxisinhaberin oder Praxisinhaber.
 
 Wie die Meldung läuft, hängt vom Vertrag ab:
 
-- Es gibt Verträge, die die Meldung über ein bestimmtes Servicetelefon ausdrücklich als Pflicht vereinbaren. Wer auf anderem Weg meldet, verletzt eine Obliegenheit.
-- Ein anderer Vertrag verlangt, schon den vermuteten Versicherungsfall beim Krisendienstleister und beim Versicherer anzuzeigen.
-- Es gibt Verträge mit einer Soforthilfe: Ein Krisendienstleister schätzt die Lage ein, empfiehlt Sofortmaßnahmen und greift, wenn möglich, per Fernwartung ein. Ein Vertrag rechnet die Kosten der ersten 240 Minuten nicht auf die Versicherungssumme an.
+- Es gibt Verträge, die die Meldung über ein bestimmtes Servicetelefon ausdrücklich als Pflicht vereinbaren. Wer auf anderem Weg meldet, verletzt eine Obliegenheit, also eine Pflicht, die du erfüllen musst, damit der Schutz voll erhalten bleibt.
+- Ein anderer Vertrag verlangt zum Beispiel, schon den vermuteten Versicherungsfall beim Krisendienstleister und beim Versicherer anzuzeigen.
+- Es gibt Verträge mit einer Soforthilfe: Ein Krisendienstleister schätzt die Lage ein, empfiehlt Sofortmaßnahmen und greift, wenn möglich, per Fernwartung ein. Ein Vertrag rechnet zum Beispiel die Kosten der ersten 240 Minuten nicht auf die Versicherungssumme an.
 
-In der Regel musst du außerdem die Weisungen des Versicherers befolgen, je nach Vertrag auch vorher einholen, wenn die Umstände es erlauben. Je nach Vertrag kommt hinzu, das Schadenbild unverändert zu lassen, bis der Versicherer eine Veränderung gestattet. Ist eine Veränderung unumgänglich, dokumentierst du das Schadenbild nachvollziehbar.
+In der Regel musst du außerdem die Weisungen des Versicherers befolgen, je nach Vertrag auch vorher einholen, wenn die Umstände es erlauben. Je nach Vertrag kommt hinzu, das Schadenbild unverändert zu lassen, bis der Versicherer eine Veränderung erlaubt. Ist eine Veränderung unumgänglich, dokumentierst du das Schadenbild nachvollziehbar.
 
-Aus unserer Sicht gehört die Notfallnummer deshalb nicht in den Ordner, sondern an den Empfang. Für die Telematikinfrastruktur verlangt die IT-Sicherheitsrichtlinie der KZBV, dass deine Praxis die Administrationsdaten der TI-Komponenten auch ohne ihre Dienstleister kennt. Im Ernstfall zahlt sich das aus.
+Aus unserer Sicht gehört die Notfallnummer deshalb nicht in den Ordner, sondern an den Empfang. Für die Telematikinfrastruktur, das Datennetz des Gesundheitswesens, verlangt die IT-Sicherheitsrichtlinie der KZBV, dass deine Praxis die Administrationsdaten der TI-Komponenten auch ohne ihre Dienstleister kennt. Gemeint sind die Zugangsdaten zu den Geräten, über die deine Praxis an dieses Netz angebunden ist. Im Ernstfall zahlt sich das aus.
 
-Wird Lösegeld gefordert, entscheide nicht allein, sondern gemeinsam mit dem Versicherer. Ob dein Vertrag ein Lösegeld übernimmt, steht auf der Seite [Cyberversicherung Zahnarztpraxis: Wann sie nicht zahlt](/ratgeber/cyber-was-zahlt-nicht-loesegeld-bussgeld-zahnarztpraxis).
+Wird Lösegeld gefordert, entscheide nicht allein, sondern gemeinsam mit dem Versicherer. Ob dein Vertrag ein Lösegeld übernimmt, erklären wir bei [Wann die Cyberversicherung nicht zahlt](/ratgeber/cyber-was-zahlt-nicht-loesegeld-bussgeld-zahnarztpraxis).
 
 ## Zahlt die Versicherung die IT-Forensik schon beim Verdacht?
 
 Je nach Vertrag. Bestätigt sich der Verdacht, ist die Forensik versichert. Bestätigt er sich nicht, unterscheiden sich die Verträge deutlich.
 
-Forensik heißt: Externe Fachleute ermitteln die Ursache und stellen den Schaden fest. Nach dem Verbandsmuster ist das nach vorheriger Abstimmung mit dem Versicherer versichert. Bestätigt sich der Versicherungsfall nicht, gibt es Geld nur bis zu der Summe und für den Zeitraum, die im Versicherungsschein stehen. In den Bedingungen, die wir vergleichen, sieht das zum Beispiel so aus:
+Forensik heißt: Externe Fachleute ermitteln die Ursache und stellen den Schaden fest. Nach dem Verbandsmuster, den unverbindlichen Musterbedingungen des Versicherungsverbands, ist das nach vorheriger Abstimmung mit dem Versicherer versichert. Bestätigt sich der Versicherungsfall nicht, gibt es Geld nur bis zu der Summe und für den Zeitraum, die im Versicherungsschein stehen. In den Bedingungen, die wir vergleichen, sieht das zum Beispiel so aus:
 
 - Ein Vertrag zahlt bei einem unbestätigten Verdacht höchstens 10.000 Euro und für höchstens 24 Stunden ab dem Einsatz der Sachverständigen.
 - Ein anderer zahlt bis zum Betrag im Versicherungsschein und höchstens für 48 Stunden ab der Schadenmeldung.
 - Es gibt Verträge, die die Forensikkosten bis zur Feststellung auch dann übernehmen, wenn sich kein versicherter Schaden zeigt, oder bei denen es reicht, dass ein Versicherungsfall nach den Umständen zu vermuten ist.
 
-Auch bei der Wahl der Fachleute gibt es Unterschiede. Es gibt Verträge, in denen der Versicherer den Dienstleister auswählt. Ein anderer Vertrag bezahlt einen eigenen Dienstleister nur, wenn der Versicherer vorher zugestimmt hat. Wichtig ist an der Stelle: Kläre das beim ersten Anruf, nicht hinterher.
+Auch bei der Wahl der Fachleute gibt es Unterschiede. Es gibt Verträge, in denen der Versicherer den Dienstleister auswählt. Ein anderer Vertrag bezahlt zum Beispiel einen eigenen Dienstleister nur, wenn der Versicherer vorher zugestimmt hat. Wichtig ist an der Stelle: Kläre das beim ersten Anruf, nicht hinterher.
 
 ## Musst du den Angriff der Datenschutzaufsicht melden?
 
-Wenn personenbezogene Daten betroffen sind, in der Regel ja: unverzüglich und möglichst binnen 72 Stunden, nachdem dir die Verletzung bekannt wurde (Art. 33 DSGVO). Die Meldung entfällt nur, wenn die Verletzung voraussichtlich zu keinem Risiko für die Betroffenen führt.
+Wenn personenbezogene Daten betroffen sind, in der Regel ja: unverzüglich und möglichst binnen 72 Stunden, nachdem dir die Verletzung bekannt wurde. Die Meldung ist Aufgabe deiner Praxis. Sie entfällt nur, wenn die Verletzung voraussichtlich zu keinem Risiko für die Betroffenen führt.
 
-Eine Verletzung liegt nicht erst vor, wenn Daten abfließen. Die DSGVO zählt auch die Vernichtung, den Verlust und die Veränderung von Daten dazu. Patientendaten sind Gesundheitsdaten und gehören zu den Daten, die die DSGVO besonders schützt.
+Eine Verletzung liegt nicht erst vor, wenn Daten abfließen. Die Datenschutz-Grundverordnung (DSGVO) zählt auch die Vernichtung, den Verlust und die Veränderung von Daten dazu. Patientendaten sind Gesundheitsdaten und gehören zu den Daten, die die DSGVO besonders schützt.
 
-- Schaffst du die 72 Stunden nicht, fügst du der Meldung eine Begründung für die Verzögerung bei. Was du noch nicht weißt, darfst du schrittweise nachreichen.
+- Schaffst du die 72 Stunden nicht, begründest du in der Meldung, warum es länger gedauert hat. Was du noch nicht weißt, darfst du schrittweise nachreichen.
 - Jede Verletzung dokumentierst du mit den Fakten, ihren Auswirkungen und den Abhilfemaßnahmen, auch wenn du sie nicht melden musst.
 - Verarbeitet ein IT-Dienstleister Daten in deinem Auftrag, muss er dir eine Verletzung unverzüglich melden.
 
-Die Kosten, um gesetzliche Informationspflichten zu prüfen und zu erfüllen, sind in der Regel versichert. Es gibt Verträge, die ausdrücklich externe Datenschutzanwälte bezahlen, die die Meldepflichten bestimmen und die Meldungen erstellen, auch wenn sich am Ende herausstellt, dass kein versicherter Schaden vorliegt.
+Die Kosten, um gesetzliche Informationspflichten zu prüfen und zu erfüllen, sind in der Regel versichert. Es gibt Verträge, die ausdrücklich externe Datenschutzanwälte bezahlen, die die Meldepflichten bestimmen und die Meldungen erstellen. Das gilt dort auch, wenn sich am Ende herausstellt, dass kein versicherter Schaden vorliegt.
 
 ## Wann musst du deine Patient\*innen informieren?
 
-Nur wenn die Verletzung voraussichtlich ein hohes Risiko für sie zur Folge hat, dann aber unverzüglich (Art. 34 DSGVO). Eine feste Stundenfrist gibt es dafür nicht.
+Nur wenn die Verletzung voraussichtlich ein hohes Risiko für sie zur Folge hat, dann aber unverzüglich. Eine feste Stundenfrist gibt es dafür nicht.
 
 Die Benachrichtigung beschreibt in klarer und einfacher Sprache, was passiert ist. Sie nennt eine Kontaktstelle, die wahrscheinlichen Folgen und die ergriffenen Maßnahmen. Sie entfällt in drei Fällen:
 
@@ -116,11 +116,11 @@ Die Aufsichtsbehörde kann verlangen, dass du eine Benachrichtigung nachholst. D
 
 ## Was bedeutet ein Angriff für die Patientendokumentation?
 
-Deine Aufbewahrungspflicht läuft weiter. Nach der Musterberufsordnung der Bundeszahnärztekammer bewahrst du die zahnärztliche Dokumentation mindestens zehn Jahre nach Abschluss der Behandlung auf, und Änderungen müssen erkennbar bleiben, auch in elektronisch geführten Patientenakten. Maßgeblich ist die Berufsordnung deiner Landeszahnärztekammer.
+Deine Aufbewahrungspflicht läuft weiter. Nach der Musterberufsordnung der Bundeszahnärztekammer bewahrst du die zahnärztliche Dokumentation mindestens zehn Jahre nach Abschluss der Behandlung auf. Änderungen müssen erkennbar bleiben, auch in elektronisch geführten Patientenakten. Maßgeblich ist die Berufsordnung deiner Landeszahnärztekammer.
 
 Die Kosten, Daten wiederherzustellen, sind in der Regel versichert. Je nach Vertrag ersetzt die Versicherung diese Kosten nur innerhalb einer Frist, in den Bedingungen, die wir vergleichen, zum Beispiel sechs oder zwölf Monate.
 
-Vereinfacht gesagt: Was sich nicht wiederherstellen lässt, fehlt in der Dokumentation. Deshalb ist eine funktionierende Datensicherung aus unserer Sicht die wichtigste Vorsorge. Was die Cyberversicherung dazu verlangt, steht auf der Seite [Cyberversicherung: IT-Pflichten für die Zahnarztpraxis](/ratgeber/cyber-obliegenheiten-it-sicherheitsrichtlinie-zahnarztpraxis).
+Vereinfacht gesagt: Was sich nicht wiederherstellen lässt, fehlt in der Dokumentation. Deshalb ist eine funktionierende Datensicherung aus unserer Sicht die wichtigste Vorsorge. Was die Cyberversicherung dazu verlangt, erklären wir bei [IT-Pflichten für die Zahnarztpraxis](/ratgeber/cyber-obliegenheiten-it-sicherheitsrichtlinie-zahnarztpraxis).
 
 ## Worauf du achten kannst
 
@@ -140,4 +140,4 @@ Wir empfehlen, den Ernstfall einmal vorher durchzuspielen: Wer ruft wen an, wo s
 
 Such heute die Notfallnummer aus deinem Versicherungsschein heraus und leg sie dort ab, wo dein Team sie findet. Kläre mit deinem IT-Dienstleister, wie er dir einen Vorfall meldet. Ein Gespräch ist sinnvoll, wenn dein Vertrag keine Soforthilfe vorsieht oder du nicht weißt, ob er das tut.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 19.11.2026. Grundlagen sind Gesetz, Berufsordnung, die Richtlinie der KZBV, Verbandsmuster und Versicherungsbedingungen (siehe Quellen mit dem jeweiligen Stand, älteste ausgewertete Fassung 01.06.2022). Verträge unterscheiden sich, maßgeblich sind deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 19.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*
