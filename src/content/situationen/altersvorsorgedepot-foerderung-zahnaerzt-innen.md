@@ -24,13 +24,13 @@ faq:
   - frage: "Muss ich in der gesetzlichen Rentenversicherung sein, um die Förderung zu bekommen?"
     antwort: "Nein. Ab 2027 können auch Mitglieder eines Versorgungswerks gefördert werden. Angestellte Zahnärzt*innen brauchen dafür ihren Pflichtbeitrag ans Versorgungswerk und eine rechtzeitige Einwilligung, Zahnärzt*innen mit eigener Praxis eine Steuererklärung für das Jahr. Beides gilt nur bis zum 67. Geburtstag."
   - frage: "Bei wem gebe ich als angestellte Zahnärztin oder angestellter Zahnarzt die Einwilligung ab?"
-    antwort: "Bei deinem Versorgungswerk, nicht beim Anbieter des Depots. Mit der Einwilligung erlaubst du dem Versorgungswerk, der Zulagenstelle jedes Jahr zu melden, dass du förderberechtigt bist. Sie muss schriftlich oder elektronisch spätestens bis zum Ende des Beitragsjahres vorliegen und gilt dann weiter, bis du sie widerrufst."
+    antwort: "Bei deinem Versorgungswerk, nicht beim Anbieter des Altersvorsorgedepots. Mit der Einwilligung erlaubst du dem Versorgungswerk, der Zulagenstelle jedes Jahr zu melden, dass du förderberechtigt bist. Sie muss schriftlich oder elektronisch spätestens bis zum Ende des Beitragsjahres vorliegen und gilt dann weiter, bis du sie widerrufst."
   - frage: "Wie hoch ist die Zulage beim Altersvorsorgedepot höchstens?"
     antwort: "Die Grundzulage beträgt höchstens 540 Euro im Jahr: 50 Prozent auf die ersten 360 Euro Beitrag und 25 Prozent auf den Beitrag von 360,01 bis 1.800 Euro. Wer zu Beginn des Beitragsjahres noch nicht 25 ist, bekommt einmalig 200 Euro mehr. Für jedes Kind, für das dir gegenüber Kindergeld festgesetzt wird, kann eine Kinderzulage von bis zu 300 Euro dazukommen."
   - frage: "Wie viel muss ich mindestens einzahlen, um die Zulage zu bekommen?"
     antwort: "120 Euro im Jahr, also 10 Euro im Monat. Grund- und Kinderzulage gibt es ab 2027 nur, wenn du mindestens so viel selbst einzahlst."
   - frage: "Wie viele Altersvorsorgeverträge werden gefördert?"
-    antwort: "Höchstens zwei Altersvorsorgeverträge, die nach dem 31.12.2026 abgeschlossen werden, gleich ob Depot oder anderer zertifizierter Vertrag. Beiträge ab dem dritten Vertrag werden nicht mehr gefördert. Welcher Vertrag der dritte ist, richtet sich nach dem Abschlussdatum."
+    antwort: "Höchstens zwei Altersvorsorgeverträge, die nach dem 31.12.2026 abgeschlossen werden, gleich ob Altersvorsorgedepot oder anderer zertifizierter Vertrag. Beiträge ab dem dritten Vertrag werden nicht mehr gefördert. Welcher Vertrag der dritte ist, richtet sich nach dem Abschlussdatum."
   - frage: "Bekomme ich die Förderung auch ab meinem 67. Geburtstag?"
     antwort: "Über die neuen Wege für Selbstständige und Versorgungswerk-Mitglieder nicht. Sie gelten nur bis zum 67. Geburtstag."
   - frage: "Gilt die neue Förderung schon 2026?"
@@ -47,15 +47,15 @@ hinweise:
     text: "Du bist angestellt und fragst dich, ob du für 2027 schon etwas beim Versorgungswerk erledigen musst? Schreib uns kurz per E-Mail."
   - nach: "Wie hoch ist die Zulage?"
     art: einschaetzen
-    text: "Du willst wissen, welcher Beitrag zu deiner Lage passt und wie das Depot neben dem Versorgungswerk wirkt? Wir gehen das mit dir durch."
+    text: "Du willst wissen, welcher Beitrag zu deiner Lage passt und wie das Altersvorsorgedepot neben dem Versorgungswerk wirkt? Wir gehen das mit dir durch."
     button: "Altersvorsorge einschätzen lassen"
 cta:
-  titel: "Die Depot-Förderung für deine Lage klären"
+  titel: "Die Förderung beim Altersvorsorgedepot klären"
   text: "Bring deinen letzten Bescheid des Versorgungswerks mit. Im Erstgespräch klären wir, welcher Weg zur Förderung für dich gilt. Das Gespräch kostet nichts, die Empfehlung kommt danach per E-Mail."
   button: "Erstgespräch buchen"
 ---
 
-„Das neue Depot ist doch nur etwas für Angestellte in der gesetzlichen Rentenversicherung.“ Das hören wir oft, und es stimmt so nicht mehr. Ab 2027 öffnet der Staat die Förderung auch für Zahnärzt\*innen im Versorgungswerk, egal ob angestellt oder mit eigener Praxis. Hier erklären wir, was du jeweils dafür tun musst und wie viel Zulage am Ende herauskommt.
+„Das neue Altersvorsorgedepot ist doch nur etwas für Angestellte in der gesetzlichen Rentenversicherung.“ Das hören wir oft, und es stimmt so nicht mehr. Ab 2027 öffnet der Staat die Förderung auch für Zahnärzt\*innen im Versorgungswerk, egal ob angestellt oder mit eigener Praxis. Hier erklären wir, was du jeweils dafür tun musst und wie viel Zulage am Ende herauskommt.
 
 ## Wer bekommt die Förderung beim Altersvorsorgedepot ab 2027?
 
@@ -74,7 +74,7 @@ Das Gesetz spricht von einer „Versorgungsabgabe“. Gemeint ist aus unserer Si
 
 Für dich heißt das konkret:
 
-- Die Einwilligung gibst du bei deinem **Versorgungswerk** ab, nicht beim Anbieter deines Depots.
+- Die Einwilligung gibst du bei deinem **Versorgungswerk** ab, nicht beim Anbieter deines Altersvorsorgedepots.
 - Schriftlich oder elektronisch reicht, sie muss bis zum Ende des Jahres vorliegen, für das du die Zulage willst. Für 2027 also bis zum 31.12.2027.
 - Du musst das nur einmal machen. Die Einwilligung gilt weiter, bis du sie widerrufst.
 
@@ -112,14 +112,14 @@ Daneben können die Beiträge bis 1.800 Euro im Jahr zuzüglich der Zulage als S
 - Schließ ab 2027 nicht mehr als zwei geförderte Verträge ab.
 - Ab dem 67. Geburtstag gelten die neuen Wege nicht mehr.
 
-Wie weit die Rente aus dem Versorgungswerk im Alter trägt, steht auf [Reicht das Versorgungswerk im Alter für Zahnärzt\*innen?](/ratgeber/altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen). Was mit Depot und Versorgungswerk im Todesfall passiert, zeigt [Altersvorsorge im Todesfall bei Zahnärzt\*innen](/ratgeber/altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen).
+Wie weit die Rente aus dem Versorgungswerk im Alter trägt, steht auf [Reicht das Versorgungswerk im Alter für Zahnärzt\*innen?](/ratgeber/altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen). Was mit Altersvorsorgedepot und Versorgungswerk im Todesfall passiert, zeigt [Altersvorsorge im Todesfall bei Zahnärzt\*innen](/ratgeber/altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen).
 
 ## Unsere Einschätzung
 
-Die Frage, ob Zahnärzt\*innen die Förderung bekommen können, ist mit dem Gesetz beantwortet: ja, angestellt wie mit eigener Praxis. Ob sich ein Depot für dich lohnt, ist eine andere Frage. Das hängt davon ab, was dein Versorgungswerk später zahlt, was du sonst schon für das Alter zurücklegst und welche Verträge ab 2027 tatsächlich angeboten werden. Wenn du angestellt bist, würden wir die Einwilligung nicht bis Dezember liegen lassen. Ohne sie gibt es auf diesem Weg keine Zulage.
+Die Frage, ob Zahnärzt\*innen die Förderung bekommen können, ist mit dem Gesetz beantwortet: ja, angestellt wie mit eigener Praxis. Ob sich ein Altersvorsorgedepot für dich lohnt, ist eine andere Frage. Das hängt davon ab, was dein Versorgungswerk später zahlt, was du sonst schon für das Alter zurücklegst und welche Verträge ab 2027 tatsächlich angeboten werden. Wenn du angestellt bist, würden wir die Einwilligung nicht bis Dezember liegen lassen. Ohne sie gibt es auf diesem Weg keine Zulage.
 
 ## Was du mitnehmen kannst
 
-Ab 2027 können Zahnärzt\*innen unter 67 beim Altersvorsorgedepot gefördert werden. Angestellt brauchst du dafür einmalig eine Einwilligung bei deinem Versorgungswerk, mit eigener Praxis nur deine Steuererklärung. Bei 150 Euro im Monat gibt es die volle Grundzulage von 540 Euro im Jahr. Ein Gespräch lohnt sich, wenn du nicht sicher bist, welcher Weg für dich gilt, oder wenn du das Depot neben deinem Versorgungswerk einordnen willst.
+Ab 2027 können Zahnärzt\*innen unter 67 beim Altersvorsorgedepot gefördert werden. Angestellt brauchst du dafür einmalig eine Einwilligung bei deinem Versorgungswerk, mit eigener Praxis nur deine Steuererklärung. Bei 150 Euro im Monat gibt es die volle Grundzulage von 540 Euro im Jahr. Ein Gespräch lohnt sich, wenn du nicht sicher bist, welcher Weg für dich gilt, oder wenn du das Altersvorsorgedepot neben deinem Versorgungswerk einordnen willst.
 
-*Allgemeine Information, keine individuelle Beratung oder Steuerberatung. Stand: 01.12.2026. Das Beispiel ist fiktiv. Die Rechtsgrundlagen findest du unter Quellen.*
+*Allgemeine Information, keine individuelle Beratung oder Steuerberatung. Stand: 01.12.2026.*
