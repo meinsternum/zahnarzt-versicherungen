@@ -55,7 +55,7 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Das neue Altersvorsorgedepot ist doch nur etwas für Angestellte in der gesetzlichen Rentenversicherung.“ Das hören wir oft, und es stimmt so nicht mehr. Ab 2027 öffnet der Staat die Förderung auch für Zahnärzt\*innen im Versorgungswerk, egal ob angestellt oder mit eigener Praxis. Hier erklären wir, was du jeweils dafür tun musst und wie viel Zulage am Ende herauskommt.
+„Das neue Altersvorsorgedepot ist doch nur etwas für Angestellte in der gesetzlichen Rentenversicherung.“ Dieser Eindruck ist verbreitet, stimmt aber so nicht mehr. Ab 2027 öffnet der Staat die Förderung auch für Zahnärzt\*innen im Versorgungswerk, egal ob angestellt oder mit eigener Praxis. Hier erklären wir, was du jeweils dafür tun musst und wie viel Zulage am Ende herauskommt.
 
 ## Wer bekommt die Förderung beim Altersvorsorgedepot ab 2027?
 

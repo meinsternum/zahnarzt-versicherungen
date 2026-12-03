@@ -53,7 +53,7 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Ich habe doch ein Krankentagegeld, dann ist die Praxis doch mit abgedeckt.“ Das hören wir oft, und genau hier entsteht in vielen Praxen eine Lücke. Beide Verträge zahlen, wenn du krank ausfällst. Sie schauen aber auf etwas anderes: das Krankentagegeld auf dein Einkommen, die Praxisausfallversicherung auf die Kosten deiner Praxis. Hier erklären wir, wo die Grenze verläuft und wie beides zusammenpasst.
+„Ich habe doch ein Krankentagegeld, dann ist die Praxis doch mit abgedeckt.“ Auf diesen Satz stoßen wir in Gesprächen mit Praxisinhaber*innen immer wieder, und genau hier entsteht eine Lücke. Beide Verträge zahlen, wenn du krank ausfällst. Sie schauen aber auf etwas anderes: das Krankentagegeld auf dein Einkommen, die Praxisausfallversicherung auf die Kosten deiner Praxis. Hier erklären wir, wo die Grenze verläuft und wie beides zusammenpasst.
 
 ## Zahlt das Krankentagegeld auch die Kosten meiner Zahnarztpraxis?
 

@@ -53,7 +53,7 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Wenn mir etwas passiert, bekommt meine Familie doch das Geld aus dem Versorgungswerk.“ Das hören wir oft, und ganz so einfach ist es nicht. Das Versorgungswerk zahlt deiner Familie Renten, ein vererbbares Guthaben gibt es dort in der Regel nicht. Und wer zusätzlich ein Altersvorsorgedepot plant, sollte wissen, dass beim Tod Zulagen verloren gehen können. Hier erklären wir beides.
+„Wenn mir etwas passiert, bekommt meine Familie doch das Geld aus dem Versorgungswerk.“ So denken viele, und ganz so einfach ist es nicht. Das Versorgungswerk zahlt deiner Familie Renten, ein vererbbares Guthaben gibt es dort in der Regel nicht. Und wer zusätzlich ein Altersvorsorgedepot plant, sollte wissen, dass beim Tod Zulagen verloren gehen können. Hier erklären wir beides.
 
 ## Was bekommen Hinterbliebene aus dem Versorgungswerk?
 
