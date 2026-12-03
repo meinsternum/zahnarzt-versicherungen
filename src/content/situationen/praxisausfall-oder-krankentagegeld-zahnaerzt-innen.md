@@ -4,7 +4,7 @@ titel: "Praxisausfall oder Krankentagegeld in der Zahnarztpraxis"
 kurzantwort: "Das Krankentagegeld sichert dein persönliches Einkommen, die Praxisausfallversicherung die laufenden Kosten deiner Zahnarztpraxis, wenn du krank ausfällst. Das eine ersetzt das andere nicht: Das Krankentagegeld ist in der Regel auf dein Nettoeinkommen begrenzt, während Miete und Personal weiterlaufen."
 metaDescription: "Krankentagegeld sichert dein Einkommen, die Praxisausfallversicherung die Kosten der Zahnarztpraxis. Wo die Grenzen liegen und worauf du achten solltest."
 status: freigegeben
-stand: "2026-11-16"
+stand: "2026-12-03"
 pruefenBis: "2027-11-16"
 reihenfolge: 61
 quellen:
@@ -26,9 +26,9 @@ faq:
   - frage: "Brauche ich als Praxisinhaberin oder Praxisinhaber beides?"
     antwort: "Wenn du Einkommen und Praxiskosten absichern willst, ja, denn die beiden Verträge decken Verschiedenes ab. Ist in der Praxisausfallversicherung der Gewinn mitversichert, können sie sich überschneiden. Dann lohnt es sich, beide Summen aufeinander abzustimmen."
   - frage: "Zählen die Kosten für eine Praxisvertretung zu den versicherten Kosten?"
-    antwort: "Das kann so vereinbart sein. Es gibt Verträge, die Aufwendungen für eine Ersatzkraft ausdrücklich zu den fortlaufenden Kosten zählen. Einnahmen, die die Vertretung erwirtschaftet, mindern dann aber die Entschädigung. Kläre das vor dem Abschluss."
+    antwort: "Das kann so vereinbart sein. Es gibt Verträge, die die Kosten für eine Vertretung ausdrücklich mitversichern. Was die Vertretung an Einnahmen erwirtschaftet, wird dann aber von der Entschädigung abgezogen. Kläre das vor dem Abschluss."
   - frage: "Was passiert, wenn aus der Krankheit eine Berufsunfähigkeit wird?"
-    antwort: "Dann endet in der Regel die Leistung der Praxisausfallversicherung. Sie ist für den vorübergehenden Ausfall gedacht. Ein Vertrag zieht die Grenze zum Beispiel dort, wo du voraussichtlich länger als zwei Jahre außerstande bist, deine Tätigkeit zu 50 Prozent oder mehr auszuüben. Ab dann geht es um deine Berufsunfähigkeitsabsicherung."
+    antwort: "Dann endet in der Regel die Leistung der Praxisausfallversicherung, denn sie ist für einen vorübergehenden Ausfall gedacht. Ein Vertrag zieht die Grenze zum Beispiel dort, wo du voraussichtlich länger als zwei Jahre höchstens noch zur Hälfte arbeiten kannst. Ab dann geht es um deine Berufsunfähigkeitsabsicherung."
   - frage: "Ist ein Brand in der Praxis mitversichert?"
     antwort: "Nein, das ist eine andere Absicherung. Steht die Praxis nach einem Sachschaden wie einem Brand still, ist das ein Fall für die Betriebsunterbrechungsversicherung. Die Praxisausfallversicherung knüpft an deine Arbeitsunfähigkeit an."
 verwandt:
@@ -53,54 +53,61 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Ich habe doch ein Krankentagegeld, ist die Praxis damit nicht mit abgedeckt?“ In der Regel nicht, und genau hier kann eine Lücke entstehen. Beide Verträge zahlen, wenn du krank ausfällst. Aber sie messen an unterschiedlichen Dingen: der eine an deinem Einkommen, der andere an den Kosten deiner Zahnarztpraxis.
+„Ich habe doch ein Krankentagegeld, dann ist die Praxis doch mit abgedeckt.“ Das hören wir oft, und genau hier entsteht in vielen Praxen eine Lücke. Beide Verträge zahlen, wenn du krank ausfällst. Sie schauen aber auf etwas anderes: das Krankentagegeld auf dein Einkommen, die Praxisausfallversicherung auf die Kosten deiner Praxis. Hier erklären wir, wo die Grenze verläuft und wie beides zusammenpasst.
 
 ## Zahlt das Krankentagegeld auch die Kosten meiner Zahnarztpraxis?
 
-In der Regel nicht. Das Krankentagegeld ersetzt deinen Verdienstausfall, wenn du wegen Krankheit oder Unfall arbeitsunfähig bist. Wie hoch es ist und wie lange es fließt, ergibt sich aus dem Tarif. Nach oben ist es üblicherweise durch dein Nettoeinkommen begrenzt: Du kannst nicht mehr Tagegeld versichern, als du netto aus dem Beruf verdienst.
+In der Regel nicht. Das Krankentagegeld ersetzt dein Einkommen, wenn du wegen Krankheit oder Unfall nicht arbeiten kannst. Wie hoch es ist und ab wann es zahlt, steht in deinem Tarif. Nach oben ist es meist begrenzt: Du kannst nicht mehr Tagegeld versichern, als du netto aus deinem Beruf verdienst.
 
 Konkret heißt das: Das Krankentagegeld hält dich privat über Wasser. Für die Gehälter deines Teams, die Miete und die Raten für den Behandlungsstuhl ist es nicht gedacht.
 
 ## Was ersetzt eine Praxisausfallversicherung?
 
-Sie setzt genau dort an, wo das Krankentagegeld aufhört: bei den Kosten, die weiterlaufen, während du nicht behandeln kannst. Dazu zählen vor allem Personalkosten, Miete, Zinsen und Leasingraten. Je nach Vereinbarung ist zusätzlich der entgehende Gewinn mitversichert.
+Genau das, was das Krankentagegeld offenlässt: die Kosten, die weiterlaufen, während du nicht behandeln kannst. Das sind vor allem Gehälter, Miete, Zinsen und Leasingraten. Je nach Vertrag kann auch der Gewinn mitversichert sein, der dir in dieser Zeit entgeht.
 
-Auslöser ist deine Arbeitsunfähigkeit als Inhaberin oder Inhaber, ärztlich festgestellt. Verträge unterscheiden sich darin, was sie außerdem abdecken, etwa eine behördlich angeordnete Quarantäne. Die Einzelheiten stehen auf der Seite [Praxisausfall Zahnarztpraxis: Karenzzeit und Haftzeit](/ratgeber/praxisausfall-wann-zahlt-karenzzeit-leistungsdauer-zahnaerzt-innen).
+Die Versicherung zahlt, wenn du als Inhaberin oder Inhaber krank bist und eine Ärztin oder ein Arzt das bestätigt. Manche Verträge zahlen auch, wenn eine Behörde Quarantäne anordnet. Zwei Begriffe begegnen dir dabei immer wieder:
+
+- **Karenzzeit:** die ersten Tage oder Wochen, in denen die Versicherung noch nicht zahlt und du die Kosten selbst trägst.
+- **Haftzeit:** wie lange die Versicherung höchstens zahlt, zum Beispiel zwölf Monate.
+
+Wie lang beides sein sollte, erklären wir bei [Karenzzeit und Haftzeit der Praxisausfallversicherung](/ratgeber/praxisausfall-wann-zahlt-karenzzeit-leistungsdauer-zahnaerzt-innen).
+
+*Fiktives Beispiel.* Deine Praxis hat laufende Kosten von 30.000 Euro im Monat, privat brauchst du 6.000 Euro. Fällst du drei Monate aus, fehlen dir persönlich 18.000 Euro und der Praxis 90.000 Euro. Das Krankentagegeld kann nur deinen Teil auffangen. Für die 90.000 Euro ist die Praxisausfallversicherung da.
 
 ## Was gilt für Vertragszahnärzt\*innen bei Vertretung?
 
-Mit Kassenzulassung musst du persönlich behandeln. Bei Krankheit, Urlaub oder Fortbildung darfst du dich innerhalb von zwölf Monaten zusammen bis zu drei Monate vertreten lassen (§ 32 Abs. 1 Zahnärzte-ZV). Dauert die Vertretung länger als eine Woche, musst du sie der Kassenzahnärztlichen Vereinigung mitteilen.
+Mit Kassenzulassung musst du deine Patient\*innen grundsätzlich selbst behandeln. Bist du krank, im Urlaub oder auf Fortbildung, darfst du dich vertreten lassen, und zwar bis zu drei Monate innerhalb von zwölf Monaten. Dauert die Vertretung länger als eine Woche, musst du sie deiner Kassenzahnärztlichen Vereinigung melden.
 
-Eine Vertretung hält die Praxis am Laufen, kostet aber Geld. Es gibt Verträge, die Aufwendungen für eine Ersatzkraft ausdrücklich zu den versicherten Kosten zählen. Wichtig ist an der Stelle: Was die Vertretung an Einnahmen erwirtschaftet, wird in solchen Verträgen auf die Entschädigung angerechnet. Die Versicherung gleicht aus, was fehlt, nicht mehr.
+Eine Vertretung hält die Praxis am Laufen, kostet aber Geld. Manche Praxisausfallversicherungen zahlen diese Kosten ausdrücklich mit. Wichtig ist an der Stelle: Was die Vertretung an Einnahmen erwirtschaftet, wird dann von der Entschädigung abgezogen. Die Versicherung gleicht aus, was fehlt, mehr nicht.
 
 ## Was passiert, wenn aus der Krankheit eine Berufsunfähigkeit wird?
 
-Dann endet in der Regel die Leistung der Praxisausfallversicherung. Sie ist für den vorübergehenden Ausfall gedacht, nicht für den dauerhaften. Ein Vertrag zieht die Grenze zum Beispiel dort, wo du voraussichtlich länger als zwei Jahre außerstande bist, deine Tätigkeit zu 50 Prozent oder mehr auszuüben. Ab diesem Punkt geht es um Versorgungswerk und private Berufsunfähigkeitsversicherung, siehe [BU bei Zahnärzt\*innen: Versorgungswerk und private BU](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen).
+Dann endet in der Regel die Praxisausfallversicherung. Sie ist für einen vorübergehenden Ausfall gedacht, nicht für einen dauerhaften. Ein Vertrag zieht die Grenze zum Beispiel dort, wo du voraussichtlich länger als zwei Jahre höchstens noch zur Hälfte arbeiten kannst. Ab dann geht es um dein Versorgungswerk und eine private [Berufsunfähigkeitsversicherung](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen).
 
 ## Krankentagegeld und Praxisausfall im Vergleich
 
 | | Krankentagegeld | Praxisausfallversicherung |
 | --- | --- | --- |
-| Was wird ersetzt? | Dein Verdienstausfall | Laufende Kosten der Praxis, je nach Vereinbarung auch entgehender Gewinn |
-| Auslöser | Deine Arbeitsunfähigkeit | Deine Arbeitsunfähigkeit als Inhaberin oder Inhaber, je nach Vertrag auch Quarantäne |
-| Grenze | In der Regel dein Nettoeinkommen | Vereinbarte Summe, die sich an den Kosten eines Jahres orientiert |
-| Dauer | Nach Tarif | Nach der Karenzzeit bis zum Ende der vereinbarten Haftzeit |
+| Was wird ersetzt? | Dein Einkommen | Die laufenden Kosten der Praxis, je nach Vertrag auch der entgehende Gewinn |
+| Wann zahlt sie? | Wenn du krank bist und nicht arbeiten kannst | Wenn du als Inhaberin oder Inhaber krank bist, je nach Vertrag auch bei Quarantäne |
+| Wie viel höchstens? | In der Regel so viel, wie du netto verdienst | Die vereinbarte Summe, meist an den Kosten eines Jahres ausgerichtet |
+| Wie lange? | Nach deinem Tarif | Nach der Karenzzeit bis zum Ende der Haftzeit |
 
 ## Worauf du in beiden Verträgen achten kannst
 
-- Sind in der Praxisausfallversicherung nur die Kosten oder auch der Gewinn versichert? Davon hängt ab, wie hoch dein Krankentagegeld sein sollte.
-- Passen die Karenzzeiten zusammen? Wenn das Krankentagegeld früher zahlt als die Praxisausfallversicherung, trägst du die Praxiskosten in der Zwischenzeit selbst.
-- Sind Vertretungskosten mitversichert?
-- Stimmt die Summe noch? Praxen wachsen, die Versicherungssumme wächst nicht von allein mit. Einen Rechenweg zeigt die Seite [Praxisausfall: Tagessatz der Zahnarztpraxis berechnen](/ratgeber/praxisausfall-tagessatz-fixkosten-zahnaerzt-innen).
+- Sind in der Praxisausfallversicherung nur die Kosten versichert oder auch dein Gewinn? Davon hängt ab, wie hoch dein Krankentagegeld sein sollte.
+- Passen die Karenzzeiten zusammen? Zahlt das Krankentagegeld früher als die Praxisausfallversicherung, trägst du die Praxiskosten in der Zwischenzeit selbst.
+- Sind die Kosten für eine Vertretung mitversichert?
+- Stimmt die Summe noch? Praxen wachsen, die Versicherungssumme wächst nicht von allein mit. Wie du den [Tagessatz deiner Praxis berechnest](/ratgeber/praxisausfall-tagessatz-fixkosten-zahnaerzt-innen), zeigen wir in einem eigenen Beitrag.
 
-Für angestellte Zahnärzt\*innen stellt sich die Frage anders, siehe [Krankengeld-Lücke für angestellte Zahnärzt\*innen](/ratgeber/krankengeld-luecke-zahnaerzt-innen).
+Bist du angestellt, stellt sich die Frage anders. Dann geht es um die [Krankengeld-Lücke](/ratgeber/krankengeld-luecke-zahnaerzt-innen).
 
 ## Unsere Einschätzung
 
-Für Zahnärzt\*innen mit eigener Praxis empfehlen wir in der Regel beides: ein Krankentagegeld für dein persönliches Einkommen und eine Praxisausfallversicherung für die laufenden Kosten der Praxis. Wichtig ist uns, dass beide Verträge aufeinander abgestimmt sind, vor allem beim Beginn der Leistung, damit keine Wochen ungedeckt bleiben und nichts doppelt versichert ist.
+Mit eigener Praxis empfehlen wir dir in der Regel beides: ein Krankentagegeld für dein Einkommen und eine Praxisausfallversicherung für die Kosten der Praxis. Das eine ersetzt das andere nicht. Genauso wichtig ist uns, dass beide Verträge zueinander passen, vor allem beim Beginn der Zahlung. Sonst bleiben Wochen ungedeckt, oder du zahlst für etwas doppelt.
 
 ## Was du mitnehmen kannst
 
-Stell dir zwei Fragen getrennt: Was fehlt dir persönlich, wenn du drei Monate ausfällst? Und was fehlt der Praxis? Für das Erste ist das Krankentagegeld da, für das Zweite die Praxisausfallversicherung. Aus unserer Sicht kommt es weniger auf den einzelnen Vertrag an als darauf, dass beide aufeinander abgestimmt sind. Ein Gespräch ist sinnvoll, wenn du nicht sicher bist, welcher deiner Verträge welche Lücke schließt.
+Stell dir zwei Fragen getrennt: Was fehlt dir persönlich, wenn du drei Monate ausfällst? Und was fehlt der Praxis? Für das Erste ist das Krankentagegeld da, für das Zweite die Praxisausfallversicherung. Ein Gespräch lohnt sich, wenn du nicht sicher bist, welcher deiner Verträge welche Lücke schließt.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 16.11.2026. Grundlagen sind Gesetz, Verbandsmuster und Versicherungsbedingungen (siehe Quellen mit dem jeweiligen Stand). Verträge unterscheiden sich, maßgeblich sind deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 03.12.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*

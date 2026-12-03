@@ -333,10 +333,9 @@ export const grafiken = {
       typ: 'karten', nach: 'start',
       titel: 'Zwei Fragen, zwei Absicherungen',
       karten: [
-        { kopf: 'Was fehlt mir persönlich?', punkte: ['Krankentagegeld: ersetzt deinen Verdienstausfall', 'Grenze: in der Regel dein Nettoeinkommen'] },
-        { kopf: 'Was fehlt der Praxis?', punkte: ['Praxisausfallversicherung: laufende Kosten, je nach Vereinbarung auch entgehender Gewinn', 'Auslöser: deine Arbeitsunfähigkeit als Inhaberin oder Inhaber'] },
+        { kopf: 'Was fehlt mir persönlich?', punkte: ['Krankentagegeld: ersetzt dein Einkommen', 'Höchstens so viel, wie du netto verdienst'] },
+        { kopf: 'Was fehlt der Praxis?', punkte: ['Praxisausfallversicherung: laufende Kosten, je nach Vertrag auch der entgehende Gewinn', 'Zahlt, wenn du als Inhaberin oder Inhaber krank bist'] },
       ],
-      fuss: 'Stand: 16.11.2026, nach Gesetz und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
     },
   ],
   // Rechtsschutz (17.11.2026, Entwurf, Prüfung siehe quellen/rechtsschutz-bedingungswerke.md)
