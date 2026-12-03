@@ -28,7 +28,7 @@ faq:
   - frage: "Kann mir die Rechtsschutzversicherung nach mehreren Fällen kündigen?"
     antwort: "Ja, je nach Vertrag nach zwei oder drei Rechtsschutzfällen innerhalb von zwölf Monaten, für die Versicherungsschutz besteht. Du selbst kannst in diesen Fällen ebenfalls kündigen, nach manchen Verträgen schon nach dem ersten Fall."
   - frage: "Bin ich nach der Abgabe meiner Zahnarztpraxis noch versichert?"
-    antwort: "Wenn der Vertrag durch Berufsaufgabe endet, für Fälle, die nach Vertragsende eintreten und mit der versicherten Tätigkeit zusammenhängen, je nach Vertrag noch ein bis drei Jahre. Ein Vertrag sieht vier Jahre nur für Auseinandersetzungen mit der Kassenärztlichen Vereinigung vor, unter Bedingungen. Für Fälle aus der aktiven Zeit zählt die Nachmeldefrist. Nicht jeder Vertrag hat eine solche Regel."
+    antwort: "Wenn der Vertrag durch Berufsaufgabe endet, für Fälle, die nach Vertragsende eintreten und mit der versicherten Tätigkeit zusammenhängen, je nach Vertrag noch ein bis drei Jahre. Ein Vertrag sieht zum Beispiel vier Jahre nur für Auseinandersetzungen mit der Kassenärztlichen Vereinigung vor, unter Bedingungen. Für Fälle aus der aktiven Zeit zählt die Nachmeldefrist. Nicht jeder Vertrag hat eine solche Regel."
   - frage: "Wie hoch ist die Selbstbeteiligung?"
     antwort: "Das steht in der Regel in deinem Versicherungsschein, für einzelne Bausteine auch in den Bedingungen. Abgezogen wird sie je Versicherungsfall. Hängen mehrere Fälle zeitlich und ursächlich zusammen, wird sie nach den Musterbedingungen und je nach Vertrag nur einmal abgezogen."
 verwandt:
@@ -50,30 +50,30 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-Eine Rechtsschutzversicherung, die du erst abschließt, wenn es Ärger gibt, zahlt für diesen Ärger nicht. Sie zahlt nur für Fälle, deren Auslöser in die versicherte Zeit fällt. Für Zahnärzt\*innen ist das an drei Stellen wichtig: vor der Gründung, beim Wechsel des Versicherers und nach der Abgabe der Praxis.
+„Wenn es Ärger gibt, schließe ich eben schnell eine Rechtsschutzversicherung ab.“ Dann kommt sie für diesen Ärger zu spät. Sie zahlt nur für Fälle, deren Auslöser in die versicherte Zeit fällt. Für Zahnärzt\*innen ist das an drei Stellen wichtig: vor der Gründung, beim Wechsel des Versicherers und nach der Abgabe der Praxis. Hier erklären wir, wie Wartezeit und Rechtsschutzfall zusammenspielen, wie du lückenlos wechselst und was nach der Praxisabgabe noch versichert ist.
 
 ## Ab wann zahlt die Rechtsschutzversicherung?
 
-Für einen Teil der Leistungsarten erst nach Ablauf einer Wartezeit. Tritt der Rechtsschutzfall innerhalb dieser Zeit nach Versicherungsbeginn ein, bist du nicht versichert.
+Für einen Teil der Leistungsarten erst nach Ablauf einer Wartezeit. Leistungsarten sind die einzelnen Rechtsgebiete in deinem Vertrag, etwa Arbeits-Rechtsschutz oder Straf-Rechtsschutz. Die Wartezeit ist die Frist nach Versicherungsbeginn, in der der Versicherer für diese Bereiche noch nicht zahlt. Tritt der Rechtsschutzfall in dieser Zeit ein, bist du nicht versichert.
 
-In den Bedingungen, die wir vergleichen, liegt die Wartezeit für Arbeits-, Vertrags- oder Verwaltungsstreit zwischen drei und sechs Monaten. Für welche Leistungsarten sie gilt, regeln die Verträge unterschiedlich. Ein Vertrag für Zahnarztpraxen sieht sie zum Beispiel nur für Arbeits-Rechtsschutz, Wohnungs- und Grundstücks-Rechtsschutz und eine vorsorgliche Rechtsberatung vor. Auch beim Sozial-Rechtsschutz, der für Streit mit der KZV wichtig ist, gibt es Verträge mit und ohne Wartezeit.
+In den Bedingungen, die wir vergleichen, liegt die Wartezeit für Arbeits-, Vertrags- oder Verwaltungsstreit zwischen drei und sechs Monaten. Für welche Leistungsarten sie gilt, regeln die Verträge unterschiedlich. Ein Vertrag für Zahnarztpraxen sieht sie zum Beispiel nur für Arbeits-Rechtsschutz, Wohnungs- und Grundstücks-Rechtsschutz und eine vorsorgliche Rechtsberatung vor. Auch beim Sozial-Rechtsschutz, der für Streit mit der Kassenzahnärztlichen Vereinigung (KZV) wichtig ist, gibt es Verträge mit und ohne Wartezeit.
 
 In den Bedingungen, die wir vergleichen, gilt im Straf- und im Disziplinar- und Standes-Rechtsschutz in der Regel keine Wartezeit. Prüf das in deinem Vertrag.
 
-Konkret heißt das: Wer eine Praxis gründet oder übernimmt, sollte den passenden Rechtsschutz abschließen, bevor Mietvertrag, Kaufvertrag und erste Arbeitsverträge verhandelt werden. Mehr dazu auf der Seite [Praxisgründung, Übernahme, BAG](/ratgeber/rechtsschutz-praxisgruendung-uebernahme-bag-zahnaerzt-innen).
+Konkret heißt das: Wer eine Praxis gründet oder übernimmt, sollte den passenden Rechtsschutz abschließen, bevor Mietvertrag, Kaufvertrag und erste Arbeitsverträge verhandelt werden. Wie du das zeitlich planst, erklären wir bei [Rechtsschutz bei Praxisgründung, Übernahme und BAG](/ratgeber/rechtsschutz-praxisgruendung-uebernahme-bag-zahnaerzt-innen).
 
 ## Was gilt als Rechtsschutzfall?
 
-In der Regel der Zeitpunkt, zu dem du oder ein anderer gegen Rechtspflichten oder Rechtsvorschriften verstoßen hat oder verstoßen haben soll. Nicht der Tag, an dem du den Anwalt einschaltest.
+In der Regel der Zeitpunkt, zu dem du oder ein anderer gegen Rechtspflichten oder Rechtsvorschriften verstoßen hat oder verstoßen haben soll. Nicht der Tag, an dem du die Anwältin oder den Anwalt einschaltest.
 
 Dazu kommen zwei Regeln, die in den Bedingungen, die wir vergleichen, durchgängig stehen:
 
 - Sind mehrere Verstöße für den Streit ursächlich, zählt der erste.
 - Erstreckt sich ein Verstoß über einen Zeitraum, zählt dessen Beginn.
 
-Im Straf-Rechtsschutz knüpfen die Bedingungen an den Zeitpunkt an, zu dem die vorgeworfene Tat begangen worden sein soll. Im Spezial-Straf-Rechtsschutz ist es je nach Vertrag die Einleitung des Ermittlungsverfahrens, siehe [Strafverfahren gegen Zahnärzt\*innen](/ratgeber/rechtsschutz-strafverfahren-zahnaerzt-innen).
+Im Straf-Rechtsschutz knüpfen die Bedingungen an den Zeitpunkt an, zu dem die vorgeworfene Tat begangen worden sein soll. Im Spezial-Straf-Rechtsschutz, einem eigenen Baustein für Strafverfahren, ist es je nach Vertrag die Einleitung des Ermittlungsverfahrens. Mehr dazu erklären wir bei [Strafverfahren gegen Zahnärzt\*innen](/ratgeber/rechtsschutz-strafverfahren-zahnaerzt-innen).
 
-**Fiktives Beispiel:** Eine Zahnärztin schließt am 1. März einen Praxis-Rechtsschutz mit drei Monaten Wartezeit im Arbeitsrecht ab. Eine ZFA erhält im August eine Kündigung, die mit Abmahnungen aus dem April begründet wird. Rechtsschutzfall ist der behauptete Pflichtverstoß, der zur ersten Abmahnung geführt hat, hier im April. Er liegt in der Wartezeit, der Streit ist nicht versichert, obwohl die Kündigung erst danach kam.
+*Fiktives Beispiel.* Eine Zahnärztin schließt am 1. März einen Praxis-Rechtsschutz mit drei Monaten Wartezeit im Arbeitsrecht ab. Eine ZFA erhält im August eine Kündigung, die mit Abmahnungen aus dem April begründet wird. Rechtsschutzfall ist der behauptete Pflichtverstoß, der zur ersten Abmahnung geführt hat, hier im April. Er liegt in der Wartezeit, der Streit ist nicht versichert, obwohl die Kündigung erst danach kam.
 
 ## Was passiert mit Streit, der vor Vertragsbeginn angelegt war?
 
@@ -82,20 +82,20 @@ Liegt der erste Verstoß vor Vertragsbeginn, besteht in der Regel kein Schutz. Z
 Zwei weitere Punkte:
 
 - Hast du vor Versicherungsbeginn einen Antrag bei einer Behörde oder bei einer anderen Versicherung gestellt, etwa auf eine Berufsunfähigkeitsrente, ist ein späterer Streit darüber je nach Vertrag nicht versichert.
-- Es gibt Verträge, die nach drei oder fünf Jahren ununterbrochener Versicherung unter weiteren Voraussetzungen auch für Fälle zahlen, die vor Beginn oder in der Wartezeit eingetreten sind. Ein Vertrag für Zahnarztpraxen beschränkt das auf den privaten Bereich.
+- Es gibt Verträge, die nach drei oder fünf Jahren ununterbrochener Versicherung unter weiteren Voraussetzungen auch für Fälle zahlen, die vor Beginn oder in der Wartezeit eingetreten sind. Ein Vertrag für Zahnarztpraxen beschränkt das zum Beispiel auf den privaten Bereich.
 
 ## Was gilt beim Wechsel des Versicherers?
 
-Wechselst du lückenlos, schützen dich die Wechselregeln vor Lücken bei Altfällen. Eine neue Wartezeit verhindern sie nur, wenn der neue Vertrag darauf verzichtet oder sie anrechnet. Die Bedingungen regeln den Versichererwechsel ausdrücklich, damit keine Nachteile entstehen. Voraussetzung ist, dass du beim bisherigen Versicherer gegen dasselbe Risiko versichert warst und der neue Vertrag ohne Unterbrechung anschließt.
+Wechselst du lückenlos, schützen dich die Wechselregeln vor Lücken bei Altfällen, also bei Fällen, deren Auslöser noch in die Zeit beim alten Versicherer fällt. Eine neue Wartezeit verhindern sie nur, wenn der neue Vertrag darauf verzichtet oder sie anrechnet. Die Bedingungen regeln den Versichererwechsel ausdrücklich, damit keine Nachteile entstehen. Voraussetzung ist, dass du beim bisherigen Versicherer gegen dasselbe Risiko versichert warst und der neue Vertrag ohne Unterbrechung anschließt.
 
 Dann gilt in der Regel:
 
 - Ein Fall aus der Zeit beim Vorversicherer, den du erst später als drei Jahre nach dessen Vertragsende geltend machst, ist beim neuen Versicherer versichert. Die Meldung beim Vorversicherer darfst du nicht vorsätzlich oder grob fahrlässig versäumt haben.
 - Du bist in genau dem Umfang geschützt, den du beim Vorversicherer hattest, höchstens aber im Umfang des neuen Vertrags.
 
-Es gibt Verträge, die bei einem lückenlosen Wechsel auf die Wartezeit verzichten oder die beim Vorversicherer erfüllte Wartezeit anrechnen. Ohne eine solche Regel gilt die Wartezeit auch im neuen Vertrag. Es gibt außerdem einen Vertrag für angestellte Ärzt\*innen und Zahnärzt\*innen, der sich bei der Niederlassung in einen Praxisvertrag umwandelt, ohne erneute Wartezeit.
+Es gibt Verträge, die bei einem lückenlosen Wechsel auf die Wartezeit verzichten oder die beim Vorversicherer erfüllte Wartezeit anrechnen. Ohne eine solche Regel gilt die Wartezeit auch im neuen Vertrag. Es gibt außerdem zum Beispiel einen Vertrag für angestellte Ärzt\*innen und Zahnärzt\*innen, der sich bei der Niederlassung in einen Praxisvertrag umwandelt, ohne erneute Wartezeit.
 
-Für Fälle aus der alten Vertragszeit bleibt zunächst der alte Versicherer zuständig. In der Regel kannst du sie dort bis drei Jahre nach Vertragsende melden (Nachmeldefrist).
+Für Fälle aus der alten Vertragszeit bleibt zunächst der alte Versicherer zuständig. In der Regel kannst du sie dort bis drei Jahre nach Vertragsende melden. Das nennt man Nachmeldefrist.
 
 ## Kann der Versicherer nach Rechtsschutzfällen kündigen?
 
@@ -105,21 +105,21 @@ Nach manchen Verträgen kannst du selbst schon nach dem ersten Fall kündigen. L
 
 ## Was gilt nach der Praxisabgabe?
 
-Grundsätzlich endet der Schutz mit dem Vertrag. Endet der Vertrag aber durch Berufsaufgabe oder Tod, sehen die Musterbedingungen und mehrere Verträge eine Nachhaftung vor: Versichert sind dann auch Fälle, die nach Vertragsende eintreten und mit der versicherten Tätigkeit zusammenhängen.
+Grundsätzlich endet der Schutz mit dem Vertrag. Endet der Vertrag aber durch Berufsaufgabe oder Tod, sehen die Musterbedingungen und mehrere Verträge eine Nachhaftung vor. Das heißt: Versichert sind dann auch Fälle, die erst nach Vertragsende eintreten und mit der versicherten Tätigkeit zusammenhängen.
 
 In den Bedingungen, die wir vergleichen, liegt diese Nachhaftung allgemein zwischen einem und drei Jahren. Ein Vertrag sieht außerdem vier Jahre vor, nur für Verfahren mit der Kassenärztlichen Vereinigung:
 
 - **Ein Jahr:** in den Musterbedingungen und in mehreren Verträgen, darunter ein Vertrag für Zahnarztpraxen.
 - **Drei Jahre:** in einem Vertrag für Selbstständige, in einem anderen nur im Spezial-Straf-Rechtsschutz für niedergelassene Heilberufe.
-- **Vier Jahre, nur für KV-Verfahren:** in einem Vertrag für niedergelassene Heilberufe für Auseinandersetzungen mit der Kassenärztlichen Vereinigung. Voraussetzung ist dort unter anderem, dass der Vertrag mindestens drei Jahre bestand und direkt danach ein Privat-Rechtsschutz beim selben Versicherer abgeschlossen wird.
+- **Vier Jahre, nur für Verfahren mit der Kassenärztlichen Vereinigung:** in einem Vertrag für niedergelassene Heilberufe. Voraussetzung ist dort unter anderem, dass der Vertrag mindestens drei Jahre bestand und direkt danach ein Privat-Rechtsschutz beim selben Versicherer abgeschlossen wird.
 
-Nicht jeder Vertrag hat eine solche Regel. Und: Die Bedingungen sprechen von der Kassenärztlichen Vereinigung. Lass dir schriftlich bestätigen, dass Verfahren der KZV gemeint sind. Mehr zur KZV steht auf der Seite [Rechtsschutz bei Streit mit der KZV](/ratgeber/rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen).
+Nicht jeder Vertrag hat eine solche Regel. Und: Die Bedingungen sprechen von der Kassenärztlichen Vereinigung. Lass dir schriftlich bestätigen, dass Verfahren der KZV gemeint sind. Was beim Streit mit der KZV gilt, erklären wir bei [Rechtsschutz bei Streit mit der KZV](/ratgeber/rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen).
 
-Fiktives Beispiel: Ein Zahnarzt gibt seine Praxis zum Jahresende ab. Im Sommer danach kommt ein Regress aus seiner aktiven Zeit. Ob sein Rechtsschutz das noch trägt, hängt davon ab, wann der Rechtsschutzfall liegt, ob sein Vertrag eine Nachhaftung hat und ob sie Verfahren der KZV erfasst.
+*Fiktives Beispiel.* Ein Zahnarzt gibt seine Praxis zum Jahresende ab. Im Sommer danach kommt ein Regress aus seiner aktiven Zeit, also eine Rückforderung der KZV. Ob sein Rechtsschutz das noch trägt, hängt davon ab, wann der Rechtsschutzfall liegt, ob sein Vertrag eine Nachhaftung hat und ob sie Verfahren der KZV erfasst.
 
 ## Wie funktioniert die Selbstbeteiligung?
 
-Die vereinbarte Selbstbeteiligung wird in der Regel je Versicherungsfall von den Kosten abgezogen. Ihre Höhe steht in der Regel in deinem Versicherungsschein, für einzelne Bausteine auch in den Bedingungen. Hängen mehrere Fälle zeitlich und ursächlich zusammen, wird sie nach den Musterbedingungen und je nach Vertrag nur einmal abgezogen. Es gibt Verträge, die keine Selbstbeteiligung abziehen, wenn der Fall zum Beispiel durch eine Erstberatung oder Mediation erledigt ist.
+Die Selbstbeteiligung ist der Teil der Kosten, den du selbst trägst. Sie wird in der Regel je Versicherungsfall von den Kosten abgezogen. Ihre Höhe steht in der Regel in deinem Versicherungsschein, für einzelne Bausteine auch in den Bedingungen. Hängen mehrere Fälle zeitlich und ursächlich zusammen, wird sie nach den Musterbedingungen und je nach Vertrag nur einmal abgezogen. Es gibt Verträge, die keine Selbstbeteiligung abziehen, wenn der Fall zum Beispiel durch eine Erstberatung oder Mediation erledigt ist.
 
 ## Worauf du achten kannst
 
@@ -138,4 +138,4 @@ Aus unserer Sicht ist der Zeitpunkt beim Rechtsschutz fast so wichtig wie der Um
 
 Schau in deinen Versicherungsschein, ab wann der Vertrag läuft, und in die Bedingungen, welche Wartezeiten gelten und ob es eine Nachhaftung gibt. Planst du einen Wechsel, kündige den alten Vertrag erst, wenn der neue nahtlos anschließt. Ein Gespräch ist sinnvoll, bevor du gründest, den Versicherer wechselst oder deine Praxis abgibst.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 17.11.2026. Grundlagen sind Verbandsmuster und Versicherungsbedingungen (siehe Quellen mit dem jeweiligen Stand, älteste Fassung 01.10.2023). Verträge unterscheiden sich, maßgeblich sind deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 17.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*
