@@ -318,3 +318,17 @@ test('Weitere Kalender: Variable STAFF_<ID>_EXTRA_CALENDARS wird gelesen', async
   assert.deepEqual(staff.find((s) => s.id === 'patrick').extraCalendars, ['a@example.com', 'b@example.com']);
   assert.deepEqual(staff.find((s) => s.id === 'aileen').extraCalendars, []);
 });
+
+test('Nicht lesbarer Kalender: Person wird übersprungen, die anderen bleiben buchbar', async () => {
+  const { deps } = await setup();
+  const orig = deps.calendar.freeBusy;
+  deps.calendar.freeBusy = async (s, a, b) => {
+    if (s.id === 'aileen') throw new Error('freebusy_failed_aileen_extra: notFound');
+    return orig(s, a, b);
+  };
+  const r = await listSlots(deps, { typeId: 'kurzberatung', staffId: 'any', fromDate: '2026-11-17', days: 1, now: NOW });
+  const ids = new Set(r.days.flatMap((d) => d.slots.flatMap((s) => s.staffIds)));
+  assert.deepEqual([...ids], ['patrick']);
+  const einzeln = await listSlots(deps, { typeId: 'kurzberatung', staffId: 'aileen', fromDate: '2026-11-17', days: 1, now: NOW });
+  assert.equal(einzeln.days.length, 0);
+});

@@ -28,7 +28,14 @@ export async function computeSlots({ typeId, staffId = 'any', fromDate, days = 1
 
   for (const s of candidates) {
     const dur = minutesFor(typeId, s) * 60e3;
-    let busy = await getBusy(s, rangeStart - buf, rangeEnd + buf);
+    let busy;
+    try {
+      busy = await getBusy(s, rangeStart - buf, rangeEnd + buf);
+    } catch (e) {
+      // Kalender nicht lesbar (z. B. Freigabe fehlt): diese Person wird nicht angeboten, die anderen bleiben buchbar
+      console.error('Kalender nicht lesbar, Person wird übersprungen:', s.id, e.message);
+      continue;
+    }
     if (ignore && ignore.staffId === s.id) busy = busy.filter((b) => !(b.start === ignore.start && b.end === ignore.end));
     for (let i = 0; i < days; i++) {
       const date = addDays(fromDate, i);
