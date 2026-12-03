@@ -337,7 +337,7 @@ export const grafiken = {
       ['Worum es geht', 'Streit aus dem Arbeitsverhältnis, etwa mit der Praxis oder dem MVZ', 'Praxismiete, Kaufvertrag; Wartezeiten beachten', 'Team, Verträge der Praxis, Sozialgericht, berufsrechtliche Verfahren, Strafverfahren'],
       ['Gut zu wissen', 'Es gibt Verträge, die angestellte Zahnärzt*innen ausdrücklich nennen', 'Privat- und Berufs-Rechtsschutz decken in den Musterbedingungen nichts zur geplanten Selbstständigkeit', 'Spezial-Straf-Rechtsschutz je nach Vertrag als eigener Baustein'],
     ],
-    fuss: 'Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-oder-berufshaftpflicht-zahnaerzt-innen': [
@@ -346,10 +346,10 @@ export const grafiken = {
     titel: 'Ein Behandlungsfehlervorwurf, drei Zuständigkeiten',
     karten: [
       { kopf: 'Schadenersatz und Schmerzensgeld', punkte: ['Zuständig: Berufshaftpflicht', 'Prüft, wehrt unberechtigte Ansprüche ab, zahlt berechtigte', 'Rechtsschutz: Abwehr in der Regel ausgeschlossen, Ausnahme Vertragsverletzung, einige Verträge regeln den Vorrang der Berufshaftpflicht'] },
-      { kopf: 'Strafanzeige', punkte: ['Fahrlässigkeit vorgeworfen: Straf-Rechtsschutz', 'Vorsatz vorgeworfen: Details auf der Seite zu Strafverfahren, je nach Vertrag erweiterter oder Spezial-Straf-Rechtsschutz'] },
+      { kopf: 'Strafanzeige', punkte: ['Fahrlässigkeit vorgeworfen: Straf-Rechtsschutz', 'Vorsatz vorgeworfen: je nach Vertrag erweiterter oder Spezial-Straf-Rechtsschutz'] },
       { kopf: 'Offene Rechnung', punkte: ['Vertrags-Rechtsschutz der Praxis, wenn vereinbart', 'In der Regel nur vor Gericht'] },
     ],
-    fuss: 'Fiktives Beispiel. Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-strafverfahren-zahnaerzt-innen': [
@@ -358,14 +358,14 @@ export const grafiken = {
     titel: 'Straf-Rechtsschutz und Spezial-Straf-Rechtsschutz im Vergleich',
     spalten: ['', 'Normaler Straf-Rechtsschutz', 'Spezial-Straf-Rechtsschutz'],
     zeilen: [
-      ['Vorwurf eines fahrlässigen Vergehens (z. B. fahrlässige Körperverletzung, § 229 StGB)', 'Versichert', 'Versichert'],
-      ['Vorwurf eines nur vorsätzlich begehbaren Vergehens (z. B. Betrug, § 263 StGB)', 'Nicht versichert, auch nicht bei Freispruch', 'Versichert, Rückzahlung bei rechtskräftiger Verurteilung wegen Vorsatz'],
-      ['Verbrechen (z. B. gewerbsmäßiger Bandenbetrug, § 263 Abs. 5 StGB)', 'Nicht versichert', 'Je nach Vertrag: ausgeschlossen, teilweise oder mitversichert'],
+      ['Vorwurf eines fahrlässigen Vergehens (z. B. fahrlässige Körperverletzung)', 'Versichert', 'Versichert'],
+      ['Vorwurf eines nur vorsätzlich begehbaren Vergehens (z. B. Betrug)', 'Nicht versichert, auch nicht bei Freispruch', 'Versichert, Rückzahlung bei rechtskräftiger Verurteilung wegen Vorsatz'],
+      ['Verbrechen (z. B. gewerbsmäßiger Bandenbetrug)', 'Nicht versichert', 'Je nach Vertrag: ausgeschlossen, teilweise oder mitversichert'],
       ['Versicherungsfall', 'Zeitpunkt der vorgeworfenen Tat', 'Einleitung des Ermittlungsverfahrens'],
       ['Zeugenbeistand, Firmenstellungnahme', 'Im normalen Baustein nicht vorgesehen', 'Versichert, Zeugenbeistand bei Gefahr der Selbstbelastung'],
       ['Anwaltshonorar', 'Gesetzliche Vergütung', 'Angemessenes vereinbartes Honorar, je nach Vertrag mit Höchstbeträgen'],
     ],
-    fuss: 'Vereinfachte Übersicht. Zwischenstufe in einzelnen Verträgen: erweiterter Straf-Rechtsschutz, auch für nur vorsätzlich begehbare Vergehen, keine Verbrechen. Stand: 17.11.2026, nach Gesetz, Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Zwischenstufe in einzelnen Verträgen: erweiterter Straf-Rechtsschutz, auch für nur vorsätzlich begehbare Vergehen, aber nicht für Verbrechen.',
   },
 ],
   'rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen': [
@@ -374,10 +374,10 @@ export const grafiken = {
     titel: 'Wirtschaftlichkeitsprüfung: Wo Rechtsschutzverträge ansetzen',
     schritte: [
       { titel: 'Prüfungsstelle', text: 'Stellungnahme oder persönliches Erscheinen, danach Bescheid. In den verglichenen Bedingungen nicht ausdrücklich geregelt: vorher klären.' },
-      { titel: 'Beschwerdeausschuss', text: 'Widerspruch mit aufschiebender Wirkung, gilt als Vorverfahren (§ 106c Abs. 3 SGB V). Versichert nur, wenn dein Vertrag Widerspruchs- oder Vorverfahren einschließt.' },
-      { titel: 'Sozialgericht', text: 'Klage ohne aufschiebende Wirkung. Ab hier greift der Sozial-Rechtsschutz in der Regel, im Verbandsmuster erst ab dieser Stufe.' },
+      { titel: 'Beschwerdeausschuss', text: 'Widerspruch mit aufschiebender Wirkung, gilt als Vorverfahren vor der Klage. Versichert nur, wenn dein Vertrag Widerspruchs- oder Vorverfahren einschließt.' },
+      { titel: 'Sozialgericht', text: 'Klage ohne aufschiebende Wirkung. Ab hier greift der Sozial-Rechtsschutz in der Regel, in den Musterbedingungen erst ab dieser Stufe.' },
     ],
-    fuss: 'Stand: 17.11.2026, nach SGB V, Veröffentlichungen der KZV Land Brandenburg und Versicherungsbedingungen (siehe Quellen). Prüfpunkt: Die Bedingungen nennen die Kassenärztliche Vereinigung, nicht die KZV. Dein Vertrag kann abweichen.',
+    fuss: 'Prüfpunkt: Die Bedingungen nennen die Kassenärztliche Vereinigung, nicht die KZV.',
   },
 ],
   'rechtsschutz-zahnarztpraxis-team-vermieter-vertraege': [
@@ -389,7 +389,6 @@ export const grafiken = {
       { kopf: 'Praxisräume', punkte: ['Wohnungs- und Grundstücks-Rechtsschutz', 'Je nach Vertrag alle selbst genutzten Gewerbeeinheiten, nur das Objekt im Versicherungsschein oder ein eigener Baustein', 'Umbau mit Genehmigungs- oder Anzeigepflicht ausgeschlossen'] },
       { kopf: 'Labor, Depot, Lieferanten', punkte: ['Hilfsgeschäfte rund um Räume und Einrichtung: in Verträgen für Selbstständige und Heilberufe in der Regel versichert', 'Verträge der Berufsausübung: je nach Vertrag gar nicht oder nur vor Gericht'] },
     ],
-    fuss: 'Stand: 17.11.2026, nach Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
   },
   {
     typ: 'tabelle', nach: 'Was gilt bei Streit mit Labor, Dentaldepot oder Lieferanten?',
@@ -402,7 +401,7 @@ export const grafiken = {
       ['Vertrag 4', 'Nur vor Gericht, ab 100 Euro Streitwert'],
       ['Vertrag 5', 'Gerichtsverfahren und außergerichtlicher Vergleich'],
     ],
-    fuss: 'Stand: 17.11.2026, nach Versicherungsbedingungen von fünf Versicherern (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-praxisgruendung-uebernahme-bag-zahnaerzt-innen': [
