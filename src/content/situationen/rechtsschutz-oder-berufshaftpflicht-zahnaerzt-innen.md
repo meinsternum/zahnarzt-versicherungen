@@ -26,7 +26,7 @@ faq:
   - frage: "Eine Patientin zahlt die Rechnung für ihren Zahnersatz nicht. Wer zahlt den Anwalt?"
     antwort: "Das ist ein Streit aus dem Behandlungsvertrag und damit ein Fall für den Vertrags-Rechtsschutz der Praxis. Den haben nicht alle Verträge. Wo er enthalten ist, gilt er in der Regel nur für das Gerichtsverfahren."
   - frage: "Ich habe Rechtsschutz und Berufshaftpflicht. Welcher Vertrag geht vor?"
-    antwort: "Für Schadenersatzforderungen die Berufshaftpflicht. Es gibt Rechtsschutzverträge für Heilberufe, die ausdrücklich regeln, dass kein Rechtsschutz besteht, soweit die Berufshaftpflicht eintrittspflichtig ist. Melde einen Vorwurf deshalb beiden Versicherern."
+    antwort: "Für Schadenersatzforderungen die Berufshaftpflicht. Es gibt Rechtsschutzverträge für Heilberufe, die ausdrücklich regeln, dass kein Rechtsschutz besteht, soweit die Berufshaftpflicht für den Fall zahlen muss. Melde einen Vorwurf deshalb beiden Versicherern."
   - frage: "Zahlt die Berufshaftpflicht auch einen Strafverteidiger?"
     antwort: "Es gibt Berufshaftpflichtverträge für Zahnarztpraxen, die die Kosten eines Verteidigers übernehmen, wenn der Haftpflichtversicherer ihn wünscht oder genehmigt und das Strafverfahren ein versichertes Schadenereignis betrifft. Ob dein Vertrag das vorsieht, steht in deinen Bedingungen."
 verwandt:
@@ -48,34 +48,34 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-Wirft dir eine Patientin einen Behandlungsfehler vor, liegt der Gedanke an die Rechtsschutzversicherung nahe. Für die Forderung selbst ist sie aber in der Regel nicht da. Ein Behandlungsfehlervorwurf in der Zahnarztpraxis kann aber mehrere Verfahren auslösen: eine Schadenersatzforderung, eine Strafanzeige und einen Streit ums Honorar. Für jedes davon ist ein anderer Vertrag zuständig.
+„Eine Patientin wirft mir einen Behandlungsfehler vor, dafür habe ich doch meinen Rechtsschutz.“ Für die Geldforderung der Patientin ist er in der Regel gerade nicht da. Ein solcher Vorwurf kann aber mehrere Verfahren auslösen: eine Schadenersatzforderung, eine Strafanzeige und einen Streit ums Honorar. Für jedes davon ist ein anderer Vertrag zuständig. Hier erklären wir, welcher.
 
 ## Wer zahlt, wenn eine Patientin Schadenersatz verlangt?
 
-Die Berufshaftpflicht. Ein Vertrag für Zahnarztpraxen beschreibt ihre Aufgabe so: Sie prüft die Haftpflichtfrage, wehrt unberechtigte Schadenersatzansprüche ab und stellt dich von berechtigten frei. Kommt es zum Prozess, führt ihn der Haftpflichtversicherer auf eigene Kosten in deinem Namen.
+Die Berufshaftpflicht. Ein Vertrag für Zahnarztpraxen beschreibt ihre Aufgabe zum Beispiel so: Sie prüft, ob du überhaupt haftest, wehrt unberechtigte Schadenersatzansprüche ab und stellt dich von berechtigten frei, zahlt sie also für dich. Kommt es zum Prozess, führt ihn der Haftpflichtversicherer auf eigene Kosten in deinem Namen.
 
-Konkret heißt das: Auch eine Forderung, die du für völlig unberechtigt hältst, meldest du der Haftpflicht. In diesem Vertrag gehört die Abwehr ausdrücklich zur Leistung. Ob deine Praxis überhaupt eine Berufshaftpflicht haben muss und welche Summe gilt, steht auf der Seite [Berufshaftpflicht für Zahnärzt\*innen: Pflicht und Summe](/ratgeber/berufshaftpflicht-pflicht-mindestsumme-zahnaerzt-innen).
+Konkret heißt das: Auch eine Forderung, die du für völlig unberechtigt hältst, meldest du der Haftpflicht. In diesem Vertrag gehört die Abwehr ausdrücklich zur Leistung. Ob deine Praxis überhaupt eine Berufshaftpflicht haben muss und welche Summe gilt, erklären wir bei [Berufshaftpflicht für Zahnärzt\*innen: Pflicht und Summe](/ratgeber/berufshaftpflicht-pflicht-mindestsumme-zahnaerzt-innen).
 
 ## Warum zahlt die Rechtsschutzversicherung hier nicht?
 
-Weil die Bedingungen die Abwehr von Schadenersatzansprüchen in der Regel ausschließen. Mehrere Bedingungswerke sagen ausdrücklich dazu, dass das nicht über die Rechtsschutz-, sondern über die Haftpflichtversicherung versichert ist.
+Weil die Bedingungen die Abwehr von Schadenersatzansprüchen in der Regel ausschließen. Mehrere Versicherungsbedingungen sagen ausdrücklich dazu, dass das nicht über die Rechtsschutz-, sondern über die Haftpflichtversicherung versichert ist.
 
-Eine Ausnahme machen die Bedingungen für Ansprüche, die auf einer Vertragsverletzung beruhen. Diese Ausnahme hilft aber nur, wenn du Vertrags-Rechtsschutz für die Praxis hast. Außerdem gibt es Verträge für Heilberufe, die ausdrücklich regeln, dass kein Rechtsschutz besteht, soweit die Berufshaftpflicht eintrittspflichtig ist. Ein Vertrag formuliert es so: Der Schutz aus der Berufshaftpflicht geht dem aus der Rechtsschutzversicherung vor.
+Eine Ausnahme machen die Bedingungen für Ansprüche, die auf einer Vertragsverletzung beruhen, also darauf, dass ein Vertrag nicht richtig erfüllt wurde. Diese Ausnahme hilft aber nur, wenn du Vertrags-Rechtsschutz für die Praxis hast. Außerdem gibt es Verträge für Heilberufe, die ausdrücklich regeln, dass kein Rechtsschutz besteht, soweit die Berufshaftpflicht für den Fall zahlen muss. Ein Vertrag formuliert es zum Beispiel so: Der Schutz aus der Berufshaftpflicht geht dem aus der Rechtsschutzversicherung vor.
 
 ## Was gilt, wenn gegen dich strafrechtlich ermittelt wird?
 
-Dann ist der Straf-Rechtsschutz zuständig, solange dir Fahrlässigkeit vorgeworfen wird. Er gilt in der Regel für Vergehen, die vorsätzlich und fahrlässig strafbar sind. Ein Vertrag für Zahnarztpraxen nennt die einfache Körperverletzung ausdrücklich als Beispiel. Was bei einem Vorsatzvorwurf gilt und wann ein erweiterter oder ein Spezial-Straf-Rechtsschutz zahlt, steht auf der Seite [Strafverfahren gegen Zahnärzt\*innen](/ratgeber/rechtsschutz-strafverfahren-zahnaerzt-innen).
+Dann ist der Straf-Rechtsschutz zuständig, solange dir Fahrlässigkeit vorgeworfen wird, also Unachtsamkeit und kein bewusstes Handeln. Er gilt in der Regel für Vergehen, also die weniger schweren Straftaten, die vorsätzlich und fahrlässig strafbar sind. Ein Vertrag für Zahnarztpraxen nennt beispielsweise die einfache Körperverletzung ausdrücklich. Was bei einem Vorsatzvorwurf gilt und wann ein erweiterter oder ein Spezial-Straf-Rechtsschutz zahlt, erklären wir bei [Strafverfahren gegen Zahnärzt\*innen](/ratgeber/rechtsschutz-strafverfahren-zahnaerzt-innen).
 
 Zwei Punkte, an denen sich Haftpflicht und Rechtsschutz berühren:
 
 - Es gibt Berufshaftpflichtverträge für Zahnarztpraxen, die die Kosten eines Verteidigers tragen, wenn der Haftpflichtversicherer ihn wünscht oder genehmigt und das Strafverfahren ein versichertes Schadenereignis betrifft.
-- Macht die Patientin ihre Forderung im Strafverfahren selbst geltend (Adhäsionsverfahren), kann je nach Vertrag der Spezial-Straf-Rechtsschutz die Abwehr übernehmen. Ein Vertrag regelt dabei ausdrücklich, dass eine Haftpflichtversicherung vorrangig ist.
+- Die Patientin kann ihre Forderung auch direkt im Strafverfahren geltend machen, im sogenannten Adhäsionsverfahren. Dann kann je nach Vertrag der Spezial-Straf-Rechtsschutz die Abwehr übernehmen. Ein Vertrag regelt dabei zum Beispiel ausdrücklich, dass eine Haftpflichtversicherung vorrangig ist.
 
 ## Wer zahlt beim Streit ums Honorar, etwa für Zahnersatz?
 
-Der Vertrags-Rechtsschutz der Praxis, wenn du ihn hast. Zahlt eine Patientin ihre Rechnung nicht und du willst dein Honorar durchsetzen, ist das ein Streit aus einem Vertrag.
+Der Vertrags-Rechtsschutz der Praxis, wenn du ihn hast. Zahlt eine Patientin ihre Rechnung nicht und du willst dein Honorar durchsetzen, ist das ein Streit aus einem Vertrag, dem Behandlungsvertrag.
 
-Den Vertrags-Rechtsschutz für die Praxis haben nicht alle Verträge. Die Musterbedingungen des Versicherungsverbands sehen ihn im Rechtsschutz für Selbstständige nicht vor. Verträge für Heilberufe enthalten ihn teils, in den Bedingungen, die wir vergleichen, aber in der Regel nur für das Gerichtsverfahren. Die außergerichtliche Auseinandersetzung ist dann nicht versichert. Ein Vertrag für Zahnarztpraxen versichert zusätzlich einen außergerichtlichen Vergleich. Mehr zu Verträgen der Praxis steht auf der Seite [Rechtsschutz für die Zahnarztpraxis](/ratgeber/rechtsschutz-zahnarztpraxis-team-vermieter-vertraege).
+Den Vertrags-Rechtsschutz für die Praxis haben nicht alle Verträge. Die Musterbedingungen des Versicherungsverbands, eine unverbindliche Vorlage für die Versicherer, sehen ihn im Rechtsschutz für Selbstständige nicht vor. Verträge für Heilberufe enthalten ihn teils, in den Bedingungen, die wir vergleichen, aber in der Regel nur für das Gerichtsverfahren. Die Auseinandersetzung vor einer Klage ist dann nicht versichert. Ein Vertrag für Zahnarztpraxen versichert zum Beispiel zusätzlich einen außergerichtlichen Vergleich, also eine Einigung ohne Gericht. Wie Verträge der Praxis sonst abgesichert sind, erklären wir bei [Rechtsschutz für die Zahnarztpraxis](/ratgeber/rechtsschutz-zahnarztpraxis-team-vermieter-vertraege).
 
 ## Fiktives Beispiel: ein Vorwurf, drei Verfahren
 
@@ -89,7 +89,7 @@ Aus unserer Sicht zeigt das Beispiel, warum er beide Versicherer früh informier
 
 ## Was gilt bei einem Verfahren vor der Kammer?
 
-Dafür ist der Disziplinar- und Standes-Rechtsschutz da. Die Musterbedingungen nennen Ärzte ausdrücklich als Beispiel für freie Berufe mit Standesrecht. Was für Zahnärzt\*innen gilt, steht auf der Seite [Kammer, Berufsgericht, Approbation](/ratgeber/rechtsschutz-kammer-berufsrecht-approbation-zahnaerzt-innen).
+Dafür ist der Disziplinar- und Standes-Rechtsschutz da, der deine Verteidigung in berufsrechtlichen Verfahren übernimmt. Die Musterbedingungen nennen Ärzte ausdrücklich als Beispiel für freie Berufe mit Standesrecht. Was für Zahnärzt\*innen gilt, erklären wir bei [Kammer, Berufsgericht, Approbation](/ratgeber/rechtsschutz-kammer-berufsrecht-approbation-zahnaerzt-innen).
 
 ## Worauf du achten kannst
 
@@ -107,4 +107,4 @@ Aus unserer Sicht sind Berufshaftpflicht und Rechtsschutz bei einem Behandlungsf
 
 Leg deine Berufshaftpflicht und deinen Rechtsschutz nebeneinander und prüfe, wer bei Schadenersatz, Strafanzeige und Honorarstreit zahlt. Fehlt eine der drei Antworten, hast du eine Lücke gefunden. Ein Gespräch ist sinnvoll, wenn du die beiden Verträge abstimmen willst oder schon ein Vorwurf im Raum steht und du wissen willst, wem du ihn melden musst.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 17.11.2026. Grundlagen sind Verbandsmuster und Versicherungsbedingungen (siehe Quellen mit dem jeweiligen Stand, älteste Fassung 01.10.2023). Verträge unterscheiden sich, maßgeblich sind deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 17.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*
