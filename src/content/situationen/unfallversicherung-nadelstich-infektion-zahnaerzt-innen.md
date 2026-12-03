@@ -50,22 +50,22 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-Der Stich mit der benutzten Kanüle, der Spritzer ins Auge beim Präparieren: Mit beidem rechnet man in der Zahnarztpraxis. Naheliegend wäre, dass die Unfallversicherung so etwas abdeckt. Ohne eine passende Klausel ist das nicht so.
+„Ein Nadelstich ist doch ein Unfall, das zahlt meine Unfallversicherung.“ Der Stich selbst kann tatsächlich ein Unfall sein. Ob die Infektion danach versichert ist, hängt aber an einer Klausel, die nicht in jedem Vertrag steht. Mit dem Stich an der benutzten Kanüle oder dem Spritzer ins Auge beim Präparieren rechnet man in der Zahnarztpraxis. Hier erklären wir, wann die Unfallversicherung dafür zahlt und was eine Infektionsklausel für Heilberufe ändert.
 
 ## Ist eine Infektion durch einen Nadelstich versichert?
 
-Nach den Musterbedingungen nur, wenn eine Ausnahme greift. Infektionen sind dort grundsätzlich ausgeschlossen. Es gibt Ausnahmen, etwa Tollwut, Wundstarrkrampf und Infektionen über eine nicht nur geringfügige Unfallverletzung. Geringfügig ist eine Verletzung, die ohne die Infektion und ihre Folgen keine ärztliche Behandlung bräuchte.
+Nach den Musterbedingungen nur, wenn eine Ausnahme greift. Musterbedingungen sind unverbindliche Vorlagen des Gesamtverbands der Versicherungswirtschaft (GDV), von denen dein Vertrag abweichen kann. Infektionen sind dort grundsätzlich ausgeschlossen. Ausnahmen gibt es etwa für Tollwut, Wundstarrkrampf und Infektionen über eine nicht nur geringfügige Unfallverletzung. Geringfügig ist eine Verletzung, die ohne die Infektion und ihre Folgen keine ärztliche Behandlung bräuchte.
 
-Ein kleiner Nadelstich, der ohne die Infektion keine ärztliche Behandlung bräuchte, ist nach dieser Definition geringfügig. Die Infektion, die daraus entsteht, wäre dann nicht versichert, auch wenn sie dich dauerhaft beeinträchtigt. Es gibt allerdings Verträge, die auch Infektionen durch geringfügige Haut- oder Schleimhautverletzungen einschließen, wenn du das auslösende Ereignis innerhalb von vier Wochen meldest.
+Ein kleiner Nadelstich, der ohne die Infektion keine ärztliche Behandlung bräuchte, ist nach dieser Definition geringfügig. Die Infektion, die daraus entsteht, wäre dann nicht versichert, auch wenn sie dich dauerhaft beeinträchtigt. Es gibt allerdings Verträge, die auch Infektionen durch geringfügige Verletzungen der Haut oder Schleimhaut einschließen, wenn du das auslösende Ereignis innerhalb von vier Wochen meldest.
 
 ## Was regelt eine Infektionsklausel für Heilberufe?
 
-Für Heilberufe gibt es eigene Bedingungen, die Infektionen bei der Berufsausübung einschließen. Die Musterbedingungen des Gesamtverbands der Versicherungswirtschaft nennen ausdrücklich Zahnärzt\*innen, Zahntechniker\*innen und Studierende der Zahnmedizin.
+Eine Infektionsklausel ist eine Zusatzregel im Vertrag, die Infektionen ganz oder teilweise in den Schutz einschließt. Für Heilberufe gibt es eigene Bedingungen, die Infektionen bei der Berufsausübung einschließen. Die Musterbedingungen des GDV dafür nennen ausdrücklich Zahnärzt\*innen, Zahntechniker\*innen und Studierende der Zahnmedizin.
 
 Versichert ist danach eine Infektion, wenn
 
 - du dich bei der Ausübung deiner im Vertrag genannten beruflichen Tätigkeit infiziert hast und
-- die Erreger durch eine Beschädigung der Haut in den Körper gelangt sind, wobei mindestens die äußere Hautschicht durchtrennt sein muss, oder durch plötzliches Eindringen infektiöser Substanzen in Auge, Mund oder Nase.
+- die Erreger durch eine Verletzung der Haut in den Körper gelangt sind, bei der mindestens die äußere Hautschicht durchtrennt ist, oder infektiöses Material plötzlich in Auge, Mund oder Nase gelangt ist.
 
 Anhauchen, Anniesen oder Anhusten reichen nicht aus. Ausnahmen gelten für Diphtherie und Tuberkulose.
 
@@ -77,14 +77,16 @@ Ja, und sie sind erheblich. Unter dem Namen „Infektionsklausel“ stehen in Ve
 
 - Es gibt Klauseln für Heilberufe wie die oben beschriebene, die Infektionen bei der Berufsausübung allgemein einschließen.
 - Es gibt Klauseln, die nur eine Liste bestimmter Krankheiten einschließen, etwa durch Zecken übertragene Krankheiten, Masern oder Diphtherie, dazu Wundinfektionen nach einem Unfall. Ob eine Krankheit, die über Blut übertragen wird, dort erfasst ist, steht nur in der Liste.
-- Es gibt Verträge, die Infektionen durch geringfügige Haut- oder Schleimhautverletzungen allgemein einschließen, also ohne Bezug zum Beruf, wenn du das Ereignis innerhalb von vier Wochen meldest.
-- Es gibt Verträge mit einer Wartezeit für Infektionen, zum Beispiel ein Monat oder drei Monate.
+- Es gibt Verträge, die Infektionen durch geringfügige Verletzungen der Haut oder Schleimhaut allgemein einschließen, also ohne Bezug zum Beruf, wenn du das Ereignis innerhalb von vier Wochen meldest.
+- Es gibt Verträge mit einer Wartezeit für Infektionen, zum Beispiel einem Monat oder drei Monaten. In dieser Zeit nach Vertragsbeginn sind Infektionen noch nicht versichert.
 
 Lies deshalb nicht nur, ob dein Vertrag eine Infektionsklausel hat, sondern auch, was genau sie einschließt.
 
 ## Was zahlt die BGW bei einer Infektion?
 
-Die BGW ist für Arbeitsunfälle und Berufskrankheiten zuständig. Für dein angestelltes Team bedeutet das: Eine Infektion bei der Arbeit kann ein Fall für die BGW sein. Als Inhaberin oder Inhaber der Zahnarztpraxis bist du dort nur versichert, wenn du dich freiwillig angemeldet hast. Berufskrankheiten, deren medizinische Voraussetzungen schon vor Beginn der freiwilligen Versicherung vorlagen, sind ausgeschlossen. Wie die freiwillige Versicherung funktioniert, steht auf [BGW für Zahnärzt\*innen mit Praxis: freiwillig versichern](/ratgeber/unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen).
+Die Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege (BGW) ist die gesetzliche Unfallversicherung für Zahnarztpraxen. Sie ist für Arbeitsunfälle und Berufskrankheiten zuständig, also für Erkrankungen, die als Folge der Arbeit anerkannt sind. Für dein angestelltes Team bedeutet das: Eine Infektion bei der Arbeit kann ein Fall für die BGW sein.
+
+Als Inhaberin oder Inhaber der Zahnarztpraxis bist du dort nur versichert, wenn du dich freiwillig angemeldet hast. Berufskrankheiten, deren medizinische Voraussetzungen schon vor Beginn der freiwilligen Versicherung vorlagen, sind ausgeschlossen. Wie die freiwillige Versicherung funktioniert, erklären wir bei [BGW für Zahnärzt\*innen mit Praxis: freiwillig versichern](/ratgeber/unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen).
 
 Die private Unfallversicherung mit Infektionsklausel und die BGW sind zwei getrennte Absicherungen mit eigenen Voraussetzungen.
 
@@ -92,13 +94,13 @@ Die private Unfallversicherung mit Infektionsklausel und die BGW sind zwei getre
 
 Die medizinischen Sofortmaßnahmen kennst du aus deiner Praxis. Für die Versicherung sind drei Dinge wichtig:
 
-- Dokumentiere den Vorfall: wann, womit, bei welcher Behandlung. Melde ihn früh deinem Versicherer; es gibt Verträge, die eine Infektion nach einer geringfügigen Verletzung nur versichern, wenn du das Ereignis innerhalb von vier Wochen meldest.
-- Lass dich ärztlich untersuchen. Nach einem Unfall, der voraussichtlich zu einer Leistung führt, musst du nach den Musterbedingungen unverzüglich einen Arzt hinzuziehen und den Versicherer unterrichten.
-- Achte auf die Fristen. Nach den allgemeinen Musterbedingungen gelten für die Invalidität 15 Monate. Nach den Musterbedingungen für Heilberufe muss die Invalidität durch die Infektion innerhalb von 39 Monaten eingetreten, ärztlich festgestellt und beim Versicherer geltend gemacht sein. Es gibt Verträge, in denen die Fristen erst mit der ersten ärztlichen Diagnose der Infektion beginnen und du den Versicherer nach dieser Diagnose unverzüglich informieren musst.
+- **Dokumentieren und melden:** Halte fest, wann, womit und bei welcher Behandlung es passiert ist. Melde den Vorfall früh deinem Versicherer. Es gibt Verträge, die eine Infektion nach einer geringfügigen Verletzung nur versichern, wenn du das Ereignis innerhalb von vier Wochen meldest.
+- **Ärztlich untersuchen lassen:** Nach einem Unfall, der voraussichtlich zu einer Leistung führt, musst du nach den Musterbedingungen unverzüglich eine Ärztin oder einen Arzt hinzuziehen und den Versicherer unterrichten.
+- **Fristen im Blick behalten:** Damit die Versicherung für eine dauerhafte Beeinträchtigung zahlt, die Invalidität, gelten feste Fristen. Nach den allgemeinen Musterbedingungen sind es 15 Monate. Nach den Musterbedingungen für Heilberufe muss die Invalidität durch die Infektion innerhalb von 39 Monaten eingetreten, ärztlich festgestellt und beim Versicherer geltend gemacht, also gemeldet, sein. Es gibt Verträge, in denen die Fristen erst mit der ersten ärztlichen Diagnose der Infektion beginnen und du den Versicherer nach dieser Diagnose unverzüglich informieren musst.
 
-Mehr zu den Fristen steht auf [Unfall passiert: Welche Fristen gelten?](/ratgeber/unfallversicherung-fristen-invaliditaet-zahnaerzt-innen).
+Wie die Fristen im Einzelnen laufen, erklären wir bei [Unfall passiert: Welche Fristen gelten?](/ratgeber/unfallversicherung-fristen-invaliditaet-zahnaerzt-innen).
 
-Ist nach einer Infektion nicht mehr die Einschränkung des Körpers das Problem, sondern ob du überhaupt noch behandeln darfst, ist das eine Frage der Berufsunfähigkeit. Was das Versorgungswerk dann zahlt, steht auf [Berufsunfähigkeit: Reicht das Versorgungswerk?](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen).
+Ist nach einer Infektion nicht mehr die Einschränkung des Körpers das Problem, sondern ob du überhaupt noch behandeln darfst, ist das eine Frage der Berufsunfähigkeit. Was das Versorgungswerk dann zahlt, erklären wir bei [Berufsunfähigkeit: Reicht das Versorgungswerk?](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen).
 
 ## Worauf du in deinem Vertrag achten kannst
 
@@ -118,4 +120,4 @@ Für Zahnärzt\*innen, die selbst behandeln, gehört aus unserer Sicht eine Infe
 
 Eine Infektion nach einem kleinen Nadelstich ist nach den Musterbedingungen nicht versichert, wenn der Stich ohne die Infektion keine ärztliche Behandlung gebraucht hätte. Mit einer Infektionsklausel für Heilberufe kann sie es sein, wenn die Haut verletzt wurde oder infektiöses Material in Auge, Mund oder Nase gelangt ist. Ein Gespräch ist sinnvoll, wenn du nicht weißt, welche Infektionsklausel in deinem Vertrag steht, oder wenn du die BGW-Versicherung prüfen willst.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 25.11.2026. Grundlagen sind Satzung der BGW und Versicherungsbedingungen (siehe Quellen, älteste Fassung 20.11.2015). Verträge unterscheiden sich, maßgeblich sind deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 25.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*
