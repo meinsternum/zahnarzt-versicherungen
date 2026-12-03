@@ -30,7 +30,7 @@ faq:
   - frage: "Ist eine Quarantäne oder Pandemie versichert?"
     antwort: "Je nach Vertrag. Eine behördliche Quarantäne kann versichert sein, je nach Vertrag aber nur als Anordnung im Einzelfall und nicht bei einer Epidemie oder Pandemie. Davon zu trennen ist die eigene Erkrankung: Ob du versichert bist, wenn dich die Infektion selbst arbeitsunfähig macht, regeln Verträge unterschiedlich. Es gibt Tarife, die das ausdrücklich einschließen."
   - frage: "Muss ich als Zahnärztin oder Zahnarzt ganz ausfallen, damit gezahlt wird?"
-    antwort: "In der Regel ja. Arbeitsunfähig bist du nach den üblichen Definitionen, wenn du deine Tätigkeit vorübergehend in keiner Weise ausüben kannst und auch nicht ausübst. Manche Tarife sehen zusätzlich eine befristete Wiedereingliederung bei teilweiser Arbeitsfähigkeit vor."
+    antwort: "In der Regel ja. Arbeitsunfähig bist du nach den üblichen Definitionen, wenn du deine Tätigkeit vorübergehend in keiner Weise ausüben kannst und auch nicht ausübst. Manche Tarife sehen zusätzlich eine befristete Wiedereingliederung vor, also eine schrittweise Rückkehr in die Arbeit, wenn du teilweise wieder arbeiten kannst."
 verwandt:
   - praxisausfall-oder-krankentagegeld-zahnaerzt-innen
   - praxisausfall-tagessatz-fixkosten-zahnaerzt-innen
@@ -51,61 +51,69 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Wenn ich ausfalle, läuft die Miete trotzdem weiter.“ Das ist der Gedanke hinter der Praxisausfallversicherung. Ob sie im Ernstfall hält, was du dir davon versprichst, entscheidet sich an drei Stellen: am Auslöser, an der Karenzzeit und an der Haftzeit. Und an dem, was ausgeschlossen ist.
+„Wenn ich ausfalle, läuft die Miete trotzdem weiter.“ Für genau diesen Fall gibt es die Praxisausfallversicherung. Ob sie im Ernstfall hält, was du dir davon versprichst, entscheidet sich an vier Stellen: am Auslöser, an der Karenzzeit, an der Haftzeit und an dem, was ausgeschlossen ist. Hier erklären wir alle vier.
 
 ## Wann zahlt die Praxisausfallversicherung?
 
-Sie zahlt, wenn du als Inhaberin oder Inhaber der Zahnarztpraxis arbeitsunfähig bist, also wegen Krankheit oder Unfall vorübergehend gar nicht behandeln kannst. Ein Arzt oder eine Ärztin muss das feststellen. Wer noch stundenweise arbeitet, gilt in der Regel nicht als arbeitsunfähig.
+Wenn du als Inhaberin oder Inhaber der Zahnarztpraxis arbeitsunfähig bist, also wegen Krankheit oder Unfall vorübergehend gar nicht behandeln kannst. Eine Ärztin oder ein Arzt muss das feststellen. Wer noch stundenweise arbeitet, gilt in der Regel nicht als arbeitsunfähig.
 
-Je nach Vertrag kommt ein zweiter Auslöser dazu: die behördlich angeordnete Quarantäne, die sich gegen dich oder gegen deine Praxis richtet.
+Je nach Vertrag kommt ein zweiter Auslöser dazu: die Quarantäne, die eine Behörde gegen dich oder gegen deine Praxis anordnet.
 
 ## Was bedeutet Karenzzeit?
 
-Die Karenzzeit ist die Zeit zu Beginn des Ausfalls, für die noch nicht gezahlt wird. Sie läuft ab dem ersten Tag der Arbeitsunfähigkeit, und in dieser Zeit trägt deine Praxis die Kosten selbst. Wie lang sie ist, vereinbarst du.
+Die Karenzzeit ist eine Wartezeit zu Beginn des Ausfalls: Für diese ersten Tage oder Wochen zahlt die Versicherung noch nicht. Sie läuft ab dem ersten Tag der Arbeitsunfähigkeit, und in dieser Zeit trägt deine Praxis die Kosten selbst. Wie lang sie ist, vereinbarst du beim Abschluss.
 
 Zwei Dinge sind wichtig:
 
-- Die Karenzzeit beginnt mit jedem neuen Ausfall von vorn. Bei einem Rückfall wegen derselben Erkrankung kann es Erleichterungen geben, etwa die Anrechnung früherer Ausfallzeiten.
-- Es gibt Verträge, die auf die Karenzzeit verzichten, wenn ein Unfall einen Krankenhausaufenthalt von mindestens 72 Stunden nötig macht.
+- Die Karenzzeit beginnt mit jedem neuen Ausfall von vorn. Bei einem Rückfall wegen derselben Erkrankung kann es Erleichterungen geben. Es gibt Verträge, die frühere Ausfallzeiten wegen derselben Erkrankung auf die Karenzzeit anrechnen, wenn der Rückfall innerhalb von sechs Monaten nach dem Ende des ersten Ausfalls kommt.
+- Es gibt Verträge, die ganz auf die Karenzzeit verzichten, wenn ein Unfall einen Krankenhausaufenthalt von mindestens 72 Stunden nötig macht.
 
 Aus unserer Sicht solltest du die Karenzzeit nicht nach dem Beitrag wählen, sondern danach, wie viele Wochen deine Praxis die Kosten aus Rücklagen tragen kann.
 
 ## Was bedeutet Haftzeit oder Leistungsdauer?
 
-Die Haftzeit ist der Zeitraum, bis zu dessen Ende der Versicherer längstens leistet. Angeboten werden zum Beispiel 12 oder 24 Monate. Achte auf den Beginn: Läuft die Haftzeit schon ab dem ersten Krankheitstag, zählt die Karenzzeit mit. Die tatsächliche Leistungsdauer ist dann kürzer als die Haftzeit.
+Die Haftzeit ist der Zeitraum, bis zu dessen Ende der Versicherer längstens zahlt. Angeboten werden zum Beispiel 12 oder 24 Monate.
 
-Mehrere Ausfälle wegen derselben Ursache können zusammengerechnet werden. Fällst du nach einer Operation wegen derselben Sache noch einmal aus, läuft dann keine neue Haftzeit an. Die bisherigen Ausfalltage zählen mit.
+Achte auf den Beginn. Läuft die Haftzeit schon ab dem ersten Krankheitstag, zählt die Karenzzeit mit. Die Zeit, in der tatsächlich Geld fließt, die Leistungsdauer, ist dann kürzer als die Haftzeit.
+
+Mehrere Ausfälle wegen derselben Ursache können zusammengerechnet werden. Fällst du zum Beispiel nach einer Operation wegen derselben Sache noch einmal aus, läuft dann keine neue Haftzeit an. Die bisherigen Ausfalltage zählen mit.
 
 ## Wann zahlt die Praxisausfallversicherung nicht?
 
 Hier unterscheiden sich Verträge deutlich. Diese Punkte solltest du in deinen Bedingungen nachlesen:
 
-- Schwangerschaft und Entbindung: in manchen Verträgen allein kein Leistungsfall, in anderen sind schwangerschaftsbedingte Erkrankungen eingeschlossen.
-- Kur und Reha: in manchen Verträgen ausgeschlossen, außer die Reha steht in unmittelbarem Zusammenhang mit einem versicherten Ausfall.
-- Psychische Erkrankungen: teils zeitlich begrenzt versichert.
-- Quarantäne: je nach Vertrag nur als behördliche Anordnung im Einzelfall, nicht bei einer Epidemie oder Pandemie. Ob die eigene Erkrankung durch die Infektion versichert ist, steht gesondert in den Bedingungen.
-- Aufenthalt außerhalb des Wohnsitzes: Für Zeiten, in denen du während der Arbeitsunfähigkeit nicht an deinem Wohnsitz in Deutschland bist, kann die Leistung entfallen, mit Ausnahmen etwa bei stationärer Behandlung.
+- **Schwangerschaft und Entbindung:** in manchen Verträgen allein kein Leistungsfall, in anderen sind Erkrankungen, die durch die Schwangerschaft entstehen, eingeschlossen.
+- **Kur und Reha:** in manchen Verträgen ausgeschlossen, außer die Reha steht in unmittelbarem Zusammenhang mit einem versicherten Ausfall.
+- **Psychische Erkrankungen:** teils nur für eine begrenzte Zeit versichert.
+- **Quarantäne:** je nach Vertrag nur, wenn eine Behörde sie im Einzelfall anordnet, nicht bei einer Epidemie oder Pandemie. Ob es versichert ist, wenn dich die Infektion selbst krank macht, steht gesondert in den Bedingungen.
+- **Aufenthalt außerhalb des Wohnsitzes:** Bist du während der Arbeitsunfähigkeit nicht an deinem Wohnsitz in Deutschland, kann die Leistung für diese Zeit entfallen. Ausnahmen gibt es etwa bei einer Behandlung im Krankenhaus.
 
 ## Wann endet die Leistung?
 
 Sie endet, wenn du wieder arbeiten kannst, spätestens mit dem Ablauf der Haftzeit. Und sie endet in der Regel, wenn aus dem vorübergehenden Ausfall eine Berufsunfähigkeit wird. Ein Vertrag zieht diese Grenze zum Beispiel dort, wo du voraussichtlich länger als zwei Jahre außerstande bist, deine Tätigkeit zu 50 Prozent oder mehr auszuüben.
 
-Gibst du die Praxis nach einer Erkrankung auf, kann der Vertrag noch einen Teil der Auflösungskosten und für begrenzte Zeit die laufenden Kosten übernehmen. Auch das ist Vertragssache.
+Gibst du die Praxis nach einer Erkrankung auf, kann der Vertrag noch einen Teil der Kosten für die Auflösung der Praxis und für begrenzte Zeit die laufenden Kosten übernehmen. Auch das ist Vertragssache.
 
 ## Welche Pflichten hast du im Schadenfall?
 
-Melde den Ausfall ohne Verzögerung. Das Gesetz verlangt die unverzügliche Anzeige (§ 30 VVG), Auskunft und Belege auf Verlangen (§ 31 VVG) und dass du den Schaden so gering wie möglich hältst (§ 82 VVG). Je nach Vertrag kann der Versicherer Geschäftszahlen sehen wollen, auch aus den Vorjahren, und eine ärztliche Untersuchung verlangen.
+Die wichtigsten Pflichten liegen bei dir:
 
-Für Vertragszahnärzt\*innen kommt eine Pflicht außerhalb des Versicherungsvertrags dazu: Lässt du dich länger als eine Woche vertreten, musst du das der Kassenzahnärztlichen Vereinigung mitteilen (§ 32 Abs. 1 Zahnärzte-ZV).
+- **Melden:** Zeig den Ausfall dem Versicherer ohne Verzögerung an.
+- **Auskunft geben:** Wenn der Versicherer fragt, musst du antworten und Belege liefern.
+- **Schaden gering halten:** Du musst tun, was dir möglich ist, damit der Schaden nicht größer wird als nötig.
+
+Das verlangt das Gesetz. Je nach Vertrag kann der Versicherer außerdem Geschäftszahlen sehen wollen, auch aus den Vorjahren, und eine ärztliche Untersuchung verlangen.
+
+Mit Kassenzulassung kommt eine Pflicht außerhalb des Versicherungsvertrags dazu: Lässt du dich länger als eine Woche vertreten, musst du das der Kassenzahnärztlichen Vereinigung mitteilen.
 
 ## Worauf du in deinem Vertrag achten kannst
 
 - Wie lang ist die Karenzzeit, und passt sie zu deinen Rücklagen?
 - Ab wann läuft die Haftzeit, und wie lang ist sie?
 - Wie sind Schwangerschaft, psychische Erkrankungen, Reha und Quarantäne geregelt?
-- Was gilt bei teilweiser Arbeitsfähigkeit und beim Übergang in die Berufsunfähigkeit?
+- Was gilt, wenn du teilweise wieder arbeiten kannst, und was beim Übergang in die Berufsunfähigkeit?
 
-Wie die Praxisausfallversicherung zum Krankentagegeld steht, erklärt die Seite [Praxisausfall oder Krankentagegeld in der Zahnarztpraxis](/ratgeber/praxisausfall-oder-krankentagegeld-zahnaerzt-innen). Den Rechenweg zur Höhe zeigt [Praxisausfall: Tagessatz der Zahnarztpraxis berechnen](/ratgeber/praxisausfall-tagessatz-fixkosten-zahnaerzt-innen).
+Wie die Praxisausfallversicherung zum Krankentagegeld steht, erklären wir bei [Praxisausfall oder Krankentagegeld in der Zahnarztpraxis](/ratgeber/praxisausfall-oder-krankentagegeld-zahnaerzt-innen). Wie du die Höhe festlegst, zeigen wir bei [Praxisausfall: Tagessatz der Zahnarztpraxis berechnen](/ratgeber/praxisausfall-tagessatz-fixkosten-zahnaerzt-innen).
 
 ## Unsere Einschätzung
 
@@ -115,4 +123,4 @@ Wir empfehlen, die Karenzzeit an der Rücklage deiner Praxis auszurichten: so la
 
 Karenzzeit und Haftzeit legst du selbst fest. Die Ausschlüsse stehen in den Bedingungen, und dort lohnt sich das genaue Lesen. Ein Gespräch ist sinnvoll, bevor du Karenzzeit und Haftzeit festlegst oder wenn du einen bestehenden Vertrag an diesen Punkten prüfen willst.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 16.11.2026. Grundlagen sind Gesetz und Versicherungsbedingungen (siehe Quellen, älteste Fassung 01.08.2020). Verträge unterscheiden sich, maßgeblich sind deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 16.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*

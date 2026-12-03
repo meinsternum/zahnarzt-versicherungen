@@ -277,10 +277,10 @@ export const grafiken = {
       typ: 'karten', nach: 'Benannte Gefahren oder Allgefahren: Was ist der Unterschied?',
       titel: 'Zwei Bauweisen der Praxisinhaltsversicherung',
       karten: [
-        { kopf: 'Benannte Gefahren', punkte: ['Versichert ist nur, was vereinbart ist', 'Typisch: Feuer, Einbruchdiebstahl, Leitungswasser, Sturm und Hagel, Glasbruch', 'Passt der Schaden in keinen Baustein, gibt es nichts'] },
-        { kopf: 'Allgefahren', punkte: ['Versichert sind alle unvorhergesehenen Schäden', 'Der Ausschluss muss im Vertrag stehen, den Schaden belegst du weiter', 'Aus unserer Sicht der robustere Schutz für viel Technik'] },
+        { kopf: 'Benannte Gefahren', punkte: ['Versichert ist nur, was im Vertrag steht', 'Typisch: Feuer, Einbruchdiebstahl, Leitungswasser, Sturm und Hagel, Glasbruch', 'Passt der Schaden in keinen Baustein, gibt es nichts'] },
+        { kopf: 'Allgefahren', punkte: ['Versichert sind alle unvorhergesehenen Schäden', 'Nicht versichert ist nur, was ausdrücklich ausgeschlossen ist', 'Den Schaden selbst belegst du weiterhin', 'Aus unserer Sicht der robustere Schutz für viel Technik'] },
       ],
-      fuss: 'Stand: 16.11.2026, nach Verbandsmustern und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
   ],
   'praxisinhalt-versicherungssumme-unterversicherung-zahnaerzt-innen': [
@@ -289,10 +289,10 @@ export const grafiken = {
       titel: 'Drei Wege, wie Verträge mit Unterversicherung umgehen',
       karten: [
         { kopf: 'Summe ohne Verzicht', punkte: ['Gekürzt wird bei jedem Schaden im Verhältnis Summe zu Wert', 'Summe muss regelmäßig angepasst werden'] },
-        { kopf: 'Summe mit Verzichtsklausel', punkte: ['Keine Kürzung bis zu vereinbarten Grenzen', 'Darüber wird der ganze Schaden im Verhältnis gekürzt'] },
-        { kopf: 'Höchstgrenze statt Summe', punkte: ['Keine Unterversicherung im Vertrag', 'Beitrag zum Beispiel nach Behandlungsstühlen', 'Angaben, etwa eine Jahresmeldung, müssen stimmen'] },
+        { kopf: 'Summe mit Verzicht auf Kürzung', punkte: ['Keine Kürzung bis zu vereinbarten Grenzen', 'Darüber wird der ganze Schaden im Verhältnis gekürzt'] },
+        { kopf: 'Höchstgrenze statt Summe', punkte: ['Keine Unterversicherung im Vertrag', 'Beitrag zum Beispiel nach Behandlungsstühlen', 'Deine Angaben, etwa in einer Jahresmeldung, müssen stimmen'] },
       ],
-      fuss: 'Stand: 16.11.2026, nach Gesetz, Verbandsmustern und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
   ],
   'praxisausfall-wann-zahlt-karenzzeit-leistungsdauer-zahnaerzt-innen': [
@@ -300,21 +300,21 @@ export const grafiken = {
       typ: 'ablauf', nach: 'Was bedeutet Haftzeit oder Leistungsdauer?',
       titel: 'So laufen Karenzzeit und Haftzeit',
       schritte: [
-        { titel: 'Schadenereignis', text: 'Du bist ärztlich festgestellt arbeitsunfähig. Die Karenzzeit beginnt, je nach Vertrag auch schon die Haftzeit.' },
-        { titel: 'Karenzzeit', text: 'Noch keine Leistung, die Praxis trägt die Kosten selbst.' },
+        { titel: 'Erster Tag der Arbeitsunfähigkeit', text: 'Eine Ärztin oder ein Arzt stellt fest, dass du nicht behandeln kannst. Die Karenzzeit beginnt, je nach Vertrag auch schon die Haftzeit.' },
+        { titel: 'Karenzzeit', text: 'Wartezeit ohne Leistung, die Praxis trägt die Kosten selbst.' },
         { titel: 'Leistung', text: 'Nach Ablauf der Karenzzeit, längstens bis zum Ende der vereinbarten Haftzeit.' },
       ],
-      fuss: 'Stand: 16.11.2026, nach Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
     {
       typ: 'karten', nach: 'Welche Pflichten hast du im Schadenfall?',
       titel: 'Deine Pflichten nach dem Versicherungsfall',
       karten: [
-        { kopf: 'Anzeigen', punkte: ['Unverzüglich (§ 30 Abs. 1 VVG)'] },
-        { kopf: 'Auskunft geben', punkte: ['Auf Verlangen, Belege soweit zumutbar (§ 31 VVG)'] },
-        { kopf: 'Schaden mindern', punkte: ['Nach Möglichkeit (§ 82 Abs. 1 VVG)'] },
+        { kopf: 'Melden', punkte: ['Den Ausfall ohne Verzögerung anzeigen'] },
+        { kopf: 'Auskunft geben', punkte: ['Wenn der Versicherer fragt, Belege soweit zumutbar'] },
+        { kopf: 'Schaden gering halten', punkte: ['Soweit es dir möglich ist'] },
       ],
-      fuss: 'Stand: VVG abgerufen am 16.11.2026. Weitere Pflichten kann dein Vertrag nennen.',
+      fuss: 'Weitere Pflichten kann dein Vertrag nennen.',
     },
   ],
   'praxisausfall-tagessatz-fixkosten-zahnaerzt-innen': [
@@ -325,7 +325,6 @@ export const grafiken = {
         { kopf: 'Im Beispiel enthalten', punkte: ['Personal', 'Raumkosten', 'Leasing, Zinsen, Abschreibungen', 'Übrige laufende Kosten'] },
         { kopf: 'Im Beispiel nicht enthalten', punkte: ['Material', 'Fremdlabor', 'Hängen an der Behandlung (unsere Einschätzung)'] },
       ],
-      fuss: 'Kostenarten des fiktiven Beispiels, angelehnt an KZBV Jahrbuch 2025, Tab. 5.3. Stand: 16.11.2026.',
     },
   ],
   'praxisausfall-oder-krankentagegeld-zahnaerzt-innen': [
