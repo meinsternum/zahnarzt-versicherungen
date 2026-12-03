@@ -803,7 +803,7 @@ export function grafikHtml(g) {
   } else if (g.typ === 'ablauf') {
     innen = `<ol class="grafik-ablauf">${g.schritte.map((s) => `<li><p class="grafik-schritt-titel">${esc(s.titel)}</p><p>${esc(s.text)}</p></li>`).join('')}</ol>`;
   }
-  return `<figure class="grafik grafik--${g.typ}"><figcaption class="grafik-titel">${esc(g.titel)}</figcaption>${innen}<p class="grafik-fuss">${esc(g.fuss)}</p></figure>`;
+  return `<figure class="grafik grafik--${g.typ}"><figcaption class="grafik-titel">${esc(g.titel)}</figcaption>${innen}${g.fuss ? `<p class="grafik-fuss">${esc(g.fuss)}</p>` : ''}</figure>`;
 }
 
 // Remark-Plugin: setzt die Grafiken einer Seite ans Ende des genannten Abschnitts.
