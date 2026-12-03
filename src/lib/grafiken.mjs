@@ -415,17 +415,17 @@ export const grafiken = {
       { titel: 'Erster Verstoß', text: 'Maßgeblich ist in der Regel, wann zum ersten Mal gegen eine Pflicht verstoßen wird oder verstoßen worden sein soll. Je nach Vertrag können eine Erklärung oder ein Behördenantrag vor Vertragsbeginn den Schutz ausschließen' },
       { titel: 'Unsere Folgerung', text: 'Praxis-Rechtsschutz so früh, dass die Wartezeit abgelaufen ist, bevor die Verträge der neuen Praxis laufen' },
     ],
-    fuss: 'Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
   {
     typ: 'karten', nach: 'Gibt es Schutz schon in der Vorbereitungszeit?',
     titel: 'Drei Regeln für die Zeit vor der Eröffnung, je nach Vertrag',
     karten: [
-      { kopf: 'Vorbereitungszeit', punkte: ['Ein Vertrag für angestellte Ärzt*innen und Zahnärzt*innen: bis zu 24 Monate, einschließlich Praxiskauf (nur vor Gericht)', 'Scheitert die Niederlassung endgültig: nur gerichtlich, nach Mediationsversuch, bis 10.000 Euro je Niederlassungsversuch', 'Prüfpunkt: Wortlaut „als Arzt“, zahnärztliche Niederlassung bestätigen lassen'] },
-      { kopf: 'Vorbereitende Tätigkeiten', punkte: ['Ein Vertrag in seiner höchsten Privatvariante: Anmietung der Räume, erste Anschaffung der Einrichtung', 'Nur, wenn die neue Tätigkeit ab Beginn beim selben Versicherer versichert wird'] },
+      { kopf: 'Vorbereitungszeit', punkte: ['Zum Beispiel ein Vertrag für angestellte Ärzt*innen und Zahnärzt*innen: bis zu 24 Monate, einschließlich Praxiskauf (nur vor Gericht)', 'Scheitert die Niederlassung endgültig: nur gerichtlich, nach Mediationsversuch, bis 10.000 Euro je Niederlassungsversuch', 'Prüfpunkt: Wortlaut „als Arzt“, zahnärztliche Niederlassung bestätigen lassen'] },
+      { kopf: 'Vorbereitende Tätigkeiten', punkte: ['Zum Beispiel ein Vertrag in seiner höchsten Privatvariante: Anmietung der Räume, erste Anschaffung der Einrichtung', 'Nur, wenn die neue Tätigkeit ab Beginn beim selben Versicherer versichert wird'] },
       { kopf: 'Vorsorgeversicherung', punkte: ['Neue selbstständige Tätigkeit ohne Wartezeit mitversichert', 'Meldefrist zwischen drei und zwölf Monaten'] },
     ],
-    fuss: 'Stand: 17.11.2026, nach Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-angestellte-zahnaerzt-innen': [
@@ -435,20 +435,20 @@ export const grafiken = {
     spalten: ['', 'Praxisvertrag des Arbeitgebers', 'Eigener Berufs-Rechtsschutz'],
     zeilen: [
       ['Wann du versichert bist', 'Nur bei der Tätigkeit im versicherten Betrieb und in Ausübung dieser Tätigkeit', 'Für deine nichtselbstständige Tätigkeit'],
-      ['Streit mit dem Arbeitgeber', 'Ausgeschlossen (Mitversicherte gegen Versicherungsnehmer)', 'Arbeits-Rechtsschutz, nach drei bis sechs Monaten Wartezeit'],
+      ['Streit mit dem Arbeitgeber', 'Ausgeschlossen, du bist nur mitversichert', 'Arbeits-Rechtsschutz, nach drei bis sechs Monaten Wartezeit'],
       ['Mitsprache des Arbeitgebers', 'Je nach Vertrag kann er einer Leistung für dich widersprechen', '–'],
       ['Standes-Rechtsschutz', 'Nur bei der Tätigkeit im versicherten Betrieb, Arbeitgeber kann je nach Vertrag widersprechen', 'In der Regel enthalten'],
     ],
-    fuss: 'Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
   {
     typ: 'karten', nach: 'Ist eine selbstständige Nebentätigkeit mitversichert?',
     titel: 'Nebentätigkeit auf Honorarbasis',
     karten: [
       { kopf: 'Grundregel', punkte: ['Berufs-Bausteine für Angestellte schließen selbstständige Tätigkeiten aus', 'Selbstständig ist, was kein Lohn, Gehalt oder Rente ist'] },
-      { kopf: 'Ausnahme in einem Vertrag', punkte: ['Gelegentliche Nebentätigkeiten, etwa nicht operative Praxisvertretungen oder Gutachten', 'Gutachten an höchstens 60, übrige Tätigkeiten an höchstens 90 Tagen im Jahr', 'Prüfpunkt: Wortlaut „als Arzt“, zahnärztliche Tätigkeit schriftlich bestätigen lassen'] },
+      { kopf: 'Ausnahme, zum Beispiel in einem Vertrag', punkte: ['Gelegentliche Nebentätigkeiten, etwa nicht operative Praxisvertretungen oder Gutachten', 'Gutachten an höchstens 60, übrige Tätigkeiten an höchstens 90 Tagen im Jahr', 'Prüfpunkt: Wortlaut „als Arzt“, zahnärztliche Tätigkeit schriftlich bestätigen lassen'] },
     ],
-    fuss: 'Stand: 17.11.2026, nach Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-kammer-berufsrecht-approbation-zahnaerzt-innen': [
@@ -457,10 +457,10 @@ export const grafiken = {
     titel: 'Drei Verfahren, drei Bausteine',
     karten: [
       { kopf: 'Strafverfahren', punkte: ['Verteidigung über Straf- oder Spezial-Straf-Rechtsschutz', 'Ergebnis kann Berufsgericht und Approbation berühren'] },
-      { kopf: 'Zahnärztekammer und Berufsgericht', punkte: ['Rüge der Kammer oder berufsgerichtliches Verfahren (Beispiel NRW, §§ 58e, 60 HeilBerG)', 'Bei erhobener öffentlicher Klage ausgesetzt (§ 76 HeilBerG NRW)', 'Verteidigung über Disziplinar- und Standes-Rechtsschutz, in der Regel enthalten'] },
-      { kopf: 'Approbation', punkte: ['Ruhen schon während eines Strafverfahrens möglich, Widerruf bei Unwürdigkeit oder Unzuverlässigkeit (§§ 4, 5 ZHG)', 'Kein Standesverfahren: je nach Vertrag beruflicher Verwaltungs-Rechtsschutz, vorher schriftlich klären'] },
+      { kopf: 'Zahnärztekammer und Berufsgericht', punkte: ['Rüge der Kammer oder Verfahren vor dem Berufsgericht (Beispiel Nordrhein-Westfalen)', 'Ausgesetzt, sobald im Strafverfahren Anklage erhoben ist', 'Verteidigung über Disziplinar- und Standes-Rechtsschutz, in der Regel enthalten'] },
+      { kopf: 'Approbation', punkte: ['Ruhen schon während eines Strafverfahrens möglich, Widerruf bei Unwürdigkeit oder Unzuverlässigkeit', 'Kein Standesverfahren: je nach Vertrag beruflicher Verwaltungs-Rechtsschutz, vorher schriftlich klären'] },
     ],
-    fuss: 'Stand: 17.11.2026, nach ZHG, Heilberufsgesetz NRW als Beispiel und Versicherungsbedingungen (siehe Quellen). Dein Landesrecht und dein Vertrag können abweichen.',
+    fuss: 'Dein Landesrecht und dein Vertrag können abweichen.',
   },
 ],
   'rechtsschutz-wartezeit-wechsel-nachhaftung-zahnaerzt-innen': [
@@ -471,9 +471,9 @@ export const grafiken = {
       { titel: 'Vor Vertragsbeginn', text: 'Kein Schutz, wenn der erste Verstoß hier liegt. Verstöße, die länger als ein Jahr vor Beginn liegen, bleiben in der Regel außer Betracht.' },
       { titel: 'Wartezeit', text: 'In den Bedingungen, die wir vergleichen, drei bis sechs Monate je nach Leistungsart, im Straf-Rechtsschutz in der Regel keine. Bei lückenlosem Wechsel nur angerechnet oder entfallen, wenn der Vertrag das vorsieht.' },
       { titel: 'Laufzeit', text: 'Versichert sind Rechtsschutzfälle, deren erster Verstoß in diese Zeit fällt. Melden kannst du sie in der Regel bis drei Jahre nach Vertragsende.' },
-      { titel: 'Nach Praxisabgabe', text: 'Endet der Vertrag durch Berufsaufgabe: Nachhaftung je nach Vertrag ein bis drei Jahre für neue Fälle aus der versicherten Tätigkeit, in einem Vertrag vier Jahre nur für KV-Verfahren. Nicht jeder Vertrag hat eine.' },
+      { titel: 'Nach Praxisabgabe', text: 'Endet der Vertrag durch Berufsaufgabe: Nachhaftung je nach Vertrag ein bis drei Jahre für neue Fälle aus der versicherten Tätigkeit, in einem Vertrag zum Beispiel vier Jahre nur für Verfahren mit der Kassenärztlichen Vereinigung. Nicht jeder Vertrag hat eine.' },
     ],
-    fuss: 'Vereinfachte Übersicht. Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   // Cyber (18.11.2026, freigegeben 19.11.2026)
