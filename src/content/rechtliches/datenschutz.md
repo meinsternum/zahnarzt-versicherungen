@@ -64,7 +64,6 @@ Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irla
 
 Rechtsgrundlage ist deine Einwilligung durch den Klick auf das Vorschaubild (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG). Die Einwilligung ist freiwillig. Ohne Klick kannst du die Seite vollständig nutzen. Die Einwilligung gilt nur für den einen Seitenaufruf, wir speichern sie nicht. Du kannst sie widerrufen, indem du die Seite neu lädst oder schließt. Bereits bei YouTube gespeicherte Daten kannst du in den Einstellungen deines Google-Kontos und deines Browsers verwalten.
 
-<!-- Zur Prüfung durch Patrick bzw. Rechtsberatung vor Freigabe (kein Rechtsrat): Wortlaut orientiert an gängigen Mustern (eRecht24, IT-Recht-Kanzlei, Händlerbund). Zu prüfen: Google-Anschrift und DPF-Status von Google LLC (Stand dataprivacyframework.gov), Hinweis auf Einwilligungsbanner. Diesen Abschnitt zusammen mit dem ersten Video live schalten. Beim Einbau eines Cookie-Banners (CookieYes) Abschnitt 5 und 8 anpassen. -->
 
 ## 9. Deine Rechte
 
