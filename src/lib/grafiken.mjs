@@ -11,22 +11,21 @@ export const grafiken = {
       typ: 'karten', nach: 'Was bedeutet „Praxis aufgeben“ für die Rente?',
       titel: 'Was „Praxis aufgeben“ in zwei Satzungen bedeutet',
       karten: [
-        { kopf: 'Westfalen-Lippe', punkte: ['Rente bei dauerhafter Berufsunfähigkeit und aufgegebener Tätigkeit (§ 41 Abs. 1), befristet auch bei vorübergehender nach 26 Wochen und eingestellter Tätigkeit (§ 42)', 'Kein Anspruch, solange eine Vertretung oder Assistenz die Praxis weiterführt (§ 41 Abs. 3)'] },
-        { kopf: 'Niedersachsen', punkte: ['Bei dauerhafter Berufsunfähigkeit: Aufgabe nachweisen, jedes Jahr bis 31. März erklären, sonst entfällt die Rente ab Mai (§ 17a); bei vorübergehender befristete Rente (§ 17b)', 'Gutachten durch nicht behandelnde Fachärzt*innen, Kosten trägst du, Nachuntersuchungen möglich (§ 17 Abs. 5 bis 8)'] },
+        { kopf: 'Beispiel Westfalen-Lippe', punkte: ['Rente bei dauerhafter Berufsunfähigkeit und aufgegebenem Beruf, befristet auch bei vorübergehender nach 26 Wochen und eingestellter Tätigkeit', 'Kein Anspruch, solange eine Vertretung oder Assistenz die Praxis weiterführt'] },
+        { kopf: 'Beispiel Niedersachsen', punkte: ['Bei dauerhafter Berufsunfähigkeit: Aufgabe nachweisen und jedes Jahr bis 31. März erklären, sonst entfällt die Rente ab Mai; bei vorübergehender eine befristete Rente', 'Gutachten durch nicht behandelnde Fachärzt*innen, die Kosten trägst du, Nachuntersuchungen möglich'] },
       ],
-      fuss: 'Stand: 16.11.2026, Beispiele aus den Satzungen Westfalen-Lippe und Niedersachsen (siehe Quellen). Deine Satzung kann anders regeln.',
+      fuss: 'Deine Satzung kann anders regeln.',
     },
     {
       typ: 'tabelle', nach: 'Was regelt die private Berufsunfähigkeitsversicherung anders?',
       titel: 'Zwei Maßstäbe im Vergleich',
-      spalten: ['', 'Versorgungswerk (zwei Beispiele)', 'Private BU (§ 172 VVG)'],
+      spalten: ['', 'Versorgungswerk (zwei Beispiele)', 'Private BU'],
       zeilen: [
         ['Maßstab', 'Zahnärztliche Tätigkeit insgesamt', 'Zuletzt ausgeübter Beruf, ganz oder teilweise'],
-        ['Andere Tätigkeit', 'Westfalen-Lippe: auch Nutzung außerhalb der Praxis zählt (§ 41 Abs. 2)', 'Verweisung nur, wenn der Vertrag sie vorsieht (§ 172 Abs. 3)'],
-        ['Teilweise Berufsunfähigkeit', 'Keine Teilrente in den beiden Beispielen', 'Möglich, Schwelle steht in den Bedingungen'],
-        ['Gesundheitsprüfung beim Eintritt', 'In beiden Regelwerken keine vorgesehen', 'Anzeigepflicht nach § 19 Abs. 1 VVG'],
+        ['Andere Tätigkeit', 'Westfalen-Lippe: auch Nutzung außerhalb der Praxis zählt', 'Verweisung nur, wenn der Vertrag sie vorsieht'],
+        ['Teilweise Berufsunfähigkeit', 'Keine Teilrente in den beiden Beispielen', 'Möglich, die Schwelle steht in den Bedingungen'],
+        ['Gesundheitsprüfung beim Eintritt', 'In beiden Satzungen keine vorgesehen', 'Gesundheitsfragen im Antrag, die du vollständig beantworten musst'],
       ],
-      fuss: 'Stand: 16.11.2026, nach Gesetz und Satzungen (siehe Quellen). Maßgeblich sind deine Satzung und dein Vertrag.',
     },
   ],
   'berufsunfaehigkeit-zahnaerztin-berufsstart': [
@@ -34,25 +33,23 @@ export const grafiken = {
       typ: 'karten', nach: 'start',
       titel: 'Drei Dinge, die über den Zeitpunkt entscheiden',
       karten: [
-        { kopf: 'Vertragsbeginn', punkte: ['Der Versicherer leistet für eine Berufsunfähigkeit, die nach Beginn der Versicherung eintritt (§ 172 Abs. 1 VVG)'] },
-        { kopf: 'Gesundheitsfragen', punkte: ['Anzugeben ist, was dir bis zur Vertragserklärung bekannt ist und wonach in Textform gefragt wird (§ 19 Abs. 1 VVG)'] },
-        { kopf: 'Bedingungen', punkte: ['Wechsel in den Beruf, Startphase, Nachversicherung: steht im Vertrag', 'Bedingungen bekommst du vor der Vertragserklärung in Textform (§ 7 Abs. 1 VVG)'] },
+        { kopf: 'Vertragsbeginn', punkte: ['Der Versicherer leistet für eine Berufsunfähigkeit, die nach Beginn der Versicherung eintritt'] },
+        { kopf: 'Gesundheitsfragen', punkte: ['Anzugeben ist, was dir bis zum Antrag bekannt ist und wonach der Versicherer in Textform fragt'] },
+        { kopf: 'Bedingungen', punkte: ['Wechsel in den Beruf, Startphase, Nachversicherung: steht im Vertrag', 'Die Bedingungen bekommst du vor dem Antrag zum Nachlesen'] },
       ],
-      fuss: 'Stand: 16.11.2026, nach VVG (siehe Quellen).',
     },
     {
       typ: 'tabelle', nach: 'Warum sind die Gesundheitsfragen so wichtig?',
       titel: 'Falsche Angaben: Was der Versicherer tun kann',
-      spalten: ['Situation', 'Folge nach dem Gesetz', 'Fundstelle'],
+      spalten: ['Situation', 'Folge nach dem Gesetz'],
       zeilen: [
-        ['Pflicht vorsätzlich oder grob fahrlässig verletzt', 'Rücktritt möglich', '§ 19 Abs. 2 VVG'],
-        ['Weder vorsätzlich noch grob fahrlässig', 'Kein Rücktritt, Kündigung mit Monatsfrist möglich', '§ 19 Abs. 3 VVG'],
-        ['Versicherer hätte zu anderen Bedingungen geschlossen', 'Kein Rücktritt wegen grober Fahrlässigkeit, keine Kündigung, andere Bedingungen auf Verlangen des Versicherers', '§ 19 Abs. 4 VVG'],
-        ['Keine gesonderte Belehrung in Textform', 'Rechte nach § 19 Abs. 2 bis 4 bestehen nicht', '§ 19 Abs. 5 VVG'],
-        ['Frist für den Versicherer', 'Ein Monat ab Kenntnis, schriftlich', '§ 21 Abs. 1 VVG'],
-        ['Erlöschen der Rechte', 'Fünf Jahre nach Vertragsschluss, bei Vorsatz oder Arglist zehn Jahre; nicht für Leistungsfälle, die vorher eingetreten sind', '§ 21 Abs. 3 VVG'],
+        ['Anzeigepflicht vorsätzlich oder grob fahrlässig verletzt', 'Rücktritt möglich'],
+        ['Weder vorsätzlich noch grob fahrlässig', 'Kein Rücktritt, Kündigung mit einem Monat Frist möglich'],
+        ['Versicherer hätte zu anderen Bedingungen geschlossen', 'Kein Rücktritt wegen grober Fahrlässigkeit, keine Kündigung, andere Bedingungen auf Verlangen des Versicherers'],
+        ['Keine gesonderte Belehrung in Textform', 'Diese Rechte hat der Versicherer nicht'],
+        ['Frist für den Versicherer', 'Ein Monat ab Kenntnis, schriftlich'],
+        ['Erlöschen der Rechte', 'Fünf Jahre nach Vertragsschluss, bei Vorsatz oder Arglist zehn Jahre; nicht für Leistungsfälle, die vorher eingetreten sind'],
       ],
-      fuss: 'Vereinfachte Übersicht. Stand: 16.11.2026, nach VVG (siehe Quellen).',
     },
   ],
   'berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen': [
@@ -65,7 +62,6 @@ export const grafiken = {
         { titel: '− Leistung des Versorgungswerks', text: 'Nur soweit sie dir im Leistungsfall tatsächlich zusteht' },
         { titel: '= Lücke', text: 'Rechengröße vor Steuern, einmal mit und einmal ohne Versorgungswerk' },
       ],
-      fuss: 'So rechnen wir in der Beratung, keine Vorgabe aus Gesetz oder Satzung.',
     },
     {
       typ: 'tabelle', nach: 'Wie sieht das in Zahlen aus?',
@@ -76,19 +72,18 @@ export const grafiken = {
         ['Leistung Versorgungswerk', '− 1.700 €', '− 0 €'],
         ['Lücke pro Monat, vor Steuern', '2.300 €', '4.000 €'],
       ],
-      fuss: 'Fiktives Beispiel mit erfundenen Zahlen, kein Richtwert und keine Empfehlung.',
     },
   ],
   'berufsunfaehigkeit-teilweise-zahnaerzt-innen': [
     {
       typ: 'tabelle', nach: 'Was verlangt das Versorgungswerk?',
       titel: 'Teilweise berufsunfähig: drei Regelwerke im Vergleich',
-      spalten: ['', 'Private BU (§ 172 VVG)', 'Versorgungswerk Westfalen-Lippe', 'Versorgungswerk Niedersachsen'],
+      spalten: ['', 'Private BU', 'Beispiel Westfalen-Lippe', 'Beispiel Niedersachsen'],
       zeilen: [
-        ['Maßstab', 'Zuletzt ausgeübter Beruf, ganz oder teilweise', 'Fähigkeiten auch außerhalb der Praxis in irgendeiner Weise nicht mehr wirtschaftlich nutzbar, Beruf aufgegeben', '„Völlig berufsunfähig“'],
-        ['Schwelle', 'Nicht im Gesetz, steht in den Bedingungen', 'Keine Teilrente vorgesehen (§§ 41, 42)', 'Keine Teilrente vorgesehen (§§ 17 bis 17b)'],
+        ['Maßstab', 'Zuletzt ausgeübter Beruf, ganz oder teilweise', 'Fähigkeiten auch außerhalb der Praxis in keiner Weise mehr wirtschaftlich nutzbar, Beruf aufgegeben', '„Völlig berufsunfähig“'],
+        ['Schwelle', 'Nicht im Gesetz, steht in den Bedingungen; in denen, die wir in der Beratung sehen, meist 50 Prozent', 'Keine Teilrente vorgesehen', 'Keine Teilrente vorgesehen'],
       ],
-      fuss: 'Stand: 16.11.2026, nach Gesetz und Satzungen (siehe Quellen). In den Bedingungen, die wir in der Beratung sehen, liegt die Schwelle meist bei 50 Prozent.',
+      fuss: 'Dein Vertrag und deine Satzung können abweichen.',
     },
   ],
   'altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen': [
@@ -98,13 +93,12 @@ export const grafiken = {
       karten: [
         { kopf: 'Dein Bedarf', punkte: ['Lebensstil, Verpflichtungen, Wohnsituation', 'Eine allgemeine Zahl gibt es nicht'] },
         { kopf: 'Die Beitragsgrenze', punkte: ['Beitragsbemessungsgrenze 2026: 101.400 € im Jahr', 'Beitragssatz 2026: 18,6 Prozent', 'Darüber wächst der Pflichtbeitrag nicht mit'] },
-        { kopf: 'Die Preisentwicklung', punkte: ['Inflationsrate 2025: 2,2 Prozent', 'Oktober 2026: 2,8 Prozent', 'Messwerte, keine Prognose'] },
+        { kopf: 'Die Preisentwicklung', punkte: ['Inflationsrate 2025: 2,2 Prozent', 'Oktober 2026: 2,8 Prozent', 'Gemessene Werte der Vergangenheit'] },
       ],
-      fuss: 'Quellen: SVBezGrV 2026, Bekanntmachung Beitragssätze 2026, Statistisches Bundesamt (16.01.2026 und 11.11.2026).',
     },
     {
       typ: 'tabelle', nach: 'Wie sieht das in Zahlen aus?',
-      titel: 'Fiktives Beispiel: Kaufkraft nach 30 Jahren',
+      titel: 'Fiktives Beispiel: Kaufkraft nach 30 Jahren bei 2 Prozent Preissteigerung im Jahr',
       spalten: ['', 'Fall A: keine Anpassung', 'Fall B: Anpassung wie die Preise'],
       zeilen: [
         ['Rente in Euro bei Rentenbeginn', '2.000 €', 'rund 3.623 €'],
@@ -112,31 +106,117 @@ export const grafiken = {
         ['Bedarf in heutigen Preisen', '4.000 €', '4.000 €'],
         ['Lücke pro Monat, vor Steuern', '2.896 €', '2.000 €'],
       ],
-      fuss: 'Fiktives Beispiel mit erfundenen Zahlen und angenommenen 2 Prozent Preisentwicklung pro Jahr, keine Prognose.',
+    },
+  ],
+  'altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen': [
+    {
+      typ: 'tabelle', nach: 'Was ändert sich ab 2027 beim Altersvorsorgedepot?',
+      titel: 'Altersvorsorgedepot ab 2027 auf einen Blick',
+      spalten: ['Frage', 'Kurzantwort', 'Mehr dazu im Beitrag'],
+      zeilen: [
+        ['Wer wird gefördert?', 'Unter 67: mit eigener Praxis über Einkünfte aus selbständiger Arbeit und Steuererklärung, angestellt über Versorgungsabgabe und Einwilligung beim Versorgungswerk', 'Altersvorsorgedepot: Förderung für Zahnärzt*innen'],
+        ['Wie hoch ist die Zulage?', 'Grundzulage höchstens 540 € im Jahr, einmalig 200 € mehr bei Beginn des Beitragsjahres vor dem 25. Geburtstag, Kinderzulage bis 300 € je Kind, Mindesteigenbeitrag 120 €', 'Altersvorsorgedepot: Förderung für Zahnärzt*innen'],
+        ['Was ist mit dem Versorgungswerk?', 'Es bleibt. Beiträge dorthin kommen in den Regeln zur Zulage nach dem Gesetzestext nicht vor', 'Depot neben dem Versorgungswerk: Was begrenzt die Satzung?'],
+        ['Wie wird ausgezahlt?', 'Monatlich: lebenslange Leibrente, Leibrente aus 80 % mit lebenslang veränderlichem Rest oder Auszahlungsplan bis mindestens 85. Beginn nicht vor 65 und spätestens mit 70, früher nur ab einer vor 65 beginnenden Leistung aus einem gesetzlichen Alterssicherungssystem', 'Altersvorsorgedepot: Auszahlungsplan oder lebenslange Rente?'],
+        ['Was gilt im Todesfall?', 'Auszahlung kann Zulagen kosten. Bei Verträgen ab 2027 ausgenommen unter anderem Leistungen an Hinterbliebene und die Übertragung auf einen Vertrag des Ehepartners, für ältere Verträge gelten die bisherigen Regeln', 'Altersvorsorge im Todesfall bei Zahnärzt*innen'],
+        ['Reicht das Versorgungswerk im Alter?', 'Das rechnest du mit deinem Bedarf und der Renteninformation deines Versorgungswerks nach', 'Reicht das Versorgungswerk im Alter für Zahnärzt*innen?'],
+      ],
+    },
+  ],
+  'altersvorsorgedepot-foerderung-zahnaerzt-innen': [
+    {
+      typ: 'tabelle', nach: 'Wer bekommt die Förderung beim Altersvorsorgedepot ab 2027?',
+      titel: 'Zwei Wege zur Förderung ab 2027',
+      spalten: ['', 'Angestellt mit Versorgungswerk', 'Mit eigener Praxis (selbstständig)'],
+      zeilen: [
+        ['Einkünfte', 'Gehalt aus der Anstellung', 'Einkünfte aus der eigenen Praxis'],
+        ['Voraussetzung', 'Pflichtbeitrag ans Versorgungswerk und Einwilligung', 'Steuererklärung für das Jahr'],
+        ['Was du tun musst', 'Einmal einwilligen beim Versorgungswerk, spätestens bis 31.12. des Jahres', 'Steuererklärung abgeben'],
+        ['Alter', 'Bis zum 67. Geburtstag', 'Bis zum 67. Geburtstag'],
+      ],
+    },
+    {
+      typ: 'tabelle', nach: 'Wie hoch ist die Zulage?',
+      titel: 'Fiktives Beispiel: Grundzulage je Jahresbeitrag',
+      spalten: ['Dein Beitrag', 'Rechnung', 'Grundzulage'],
+      zeilen: [
+        ['10 € im Monat (120 € im Jahr)', 'Hälfte von 120 €', '60 €'],
+        ['50 € im Monat (600 € im Jahr)', 'Hälfte von 360 € plus ein Viertel von 240 €', '240 €'],
+        ['150 € im Monat (1.800 € im Jahr)', 'Hälfte von 360 € plus ein Viertel von 1.440 €', '540 €'],
+      ],
+      fuss: 'Fiktives Beispiel ohne Kinderzulage, älter als 25. Über 1.800 € im Jahr steigt die Zulage nicht weiter.',
+    },
+  ],
+  'altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen': [
+    {
+      typ: 'tabelle', nach: 'Ab wann zahlen Versorgungswerk und Altersvorsorgedepot?',
+      titel: 'Versorgungswerk und Altersvorsorgedepot: zwei Regelwerke',
+      spalten: ['', 'Versorgungswerk (Beispiel Sachsen-Anhalt)', 'Altersvorsorgedepot (ab 2027)'],
+      zeilen: [
+        ['Wer regelt', 'Satzung der Kammer', 'Gesetz und dein Vertrag'],
+        ['Zusätzlich einzahlen', 'Bis zum 1,5-Fachen des Regelbeitrags im Jahr, ab 57 nur halbe Punkte', 'Höchstens 6.840 € im Jahr pro Vertrag, höchstens zwei geförderte Verträge ab 2027'],
+        ['Altersgrenze', 'Pflichtmitglied, wer bei Eintritt in die Kammer jünger als 67 ist', 'Förderung bis zum 67. Geburtstag'],
+        ['Beginn der Rente', 'Ab 67, bis zu fünf Jahre früher mit 4 % Abzug je Jahr, bis 72 später mit 4,5 % Plus je Jahr', 'Frühestens ab 65, spätestens ab 70'],
+        ['Was ausgezahlt wird', 'Nur Renten: Alters-, BU-, Witwen- oder Witwer- und Waisenrente', 'Lebenslange Rente oder Auszahlungsplan bis mindestens 85, bis 30 % auf einmal'],
+      ],
+      fuss: 'Die Satzung deines Versorgungswerks kann abweichen.',
+    },
+    {
+      typ: 'karten', nach: 'Was steht nicht in der Satzung?',
+      titel: 'Was die Satzung begrenzt und was nicht',
+      karten: [
+        { kopf: 'Begrenzt die Satzung', punkte: ['Deinen Pflichtbeitrag', 'Freiwillige Zahlungen ins Versorgungswerk', 'Beginn und Art der Renten'] },
+        { kopf: 'Regelt die Satzung nicht', punkte: ['Private Vorsorgeverträge und das Altersvorsorgedepot', 'Anrechnung oder Meldepflicht', 'Wie die Einwilligung zur Förderung abläuft'] },
+        { kopf: 'Regelt das Gesetz', punkte: ['Wer gefördert wird und bis zu welchem Alter', 'Zulage und Mindesteigenbeitrag von 120 €', 'Grenzen und Auszahlung des Altersvorsorgedepots'] },
+      ],
+    },
+  ],
+  'altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen': [
+    {
+      typ: 'tabelle', nach: 'Was ist der Unterschied zwischen Leibrente und Auszahlungsplan?',
+      titel: 'Leibrente und Auszahlungsplan im Vergleich',
+      spalten: ['', 'Lebenslange Leibrente', 'Leibrente aus 80 % mit Rest', 'Auszahlungsplan'],
+      zeilen: [
+        ['Laufzeit', 'Lebenslang', 'Lebenslang, beide Teile', 'Endet frühestens mit dem 85. Geburtstag'],
+        ['Monatliche Höhe', 'Bleibt gleich oder steigt', '80-%-Teil bleibt gleich oder steigt, Rest in veränderlicher Höhe', 'Mindestens 80 % des verbleibenden Kapitals geteilt durch die restlichen Monate, neu festgelegt alle bis zu drei Jahre'],
+        ['Restkapital', 'Ganzes Kapital wird in die Rente umgewandelt', 'Rest bleibt angelegt, auf deine Rechnung und dein Risiko', 'Wird am Ende mit der letzten Auszahlung ausgezahlt'],
+        ['Rentengarantiezeit', '10 oder 20 Jahre vereinbar', 'Im Gesetz für eine lebenslange Leibrente genannt, für diese Mischform nicht gesondert geregelt', 'Im Gesetz nicht vorgesehen'],
+      ],
+    },
+    {
+      typ: 'tabelle', nach: 'Was gilt beim Auszahlungsplan bis 85 und danach?',
+      titel: 'Fiktives Beispiel: So rechnet der Auszahlungsplan',
+      spalten: ['Zeitpunkt', 'Kapital', 'Rechnung mit 80 %', 'Monatliche Auszahlung'],
+      zeilen: [
+        ['Beginn mit 65, Ende mit 85, ohne Teilauszahlung', '100.000 €', '80.000 € geteilt durch 240 Monate', '333,33 €'],
+        ['Stichtag nach drei Jahren, Fall A, ohne Teilauszahlung', '90.000 €', '72.000 € geteilt durch 204 Monate', '352,94 €'],
+        ['Stichtag nach drei Jahren, Fall B, ohne Teilauszahlung', '70.000 €', '56.000 € geteilt durch 204 Monate', '274,51 €'],
+        ['Beginn mit 65, 30 % gesondert ausgezahlt (von 100.000 €)', '70.000 €', '56.000 € geteilt durch 240 Monate', '233,33 €'],
+      ],
+      fuss: 'Anrechnung der Teilauszahlung nach unserem Verständnis des Gesetzes.',
     },
   ],
   'altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen': [
     {
       typ: 'tabelle', nach: 'Was bekommen Hinterbliebene aus dem Versorgungswerk?',
-      titel: 'Hinterbliebenenrenten in zwei Satzungen',
-      spalten: ['', 'Westfalen-Lippe (Stand Juli 2026)', 'Niedersachsen (Stand 01.02.2024)'],
+      titel: 'Hinterbliebenenrenten: zwei Beispiele',
+      spalten: ['', 'Beispiel Westfalen-Lippe', 'Beispiel Niedersachsen'],
       zeilen: [
-        ['Witwen- oder Witwerrente', '60 Prozent der Berechnungsgrundlage, bei größerem Altersabstand weniger, nicht bei Ehen vor 01.01.2010 (§ 54 Abs. 4, § 69 Abs. 4)', '60 Prozent, bei älteren Ehen und Mitgliedschaften zwei Drittel (§ 18 Abs. 1, 1a)'],
-        ['Waisenrente', '15 Prozent, bei Vollwaisen 30 Prozent (§ 54 Abs. 4)', 'Ein Sechstel, bei Vollwaisen ein Drittel (§ 19 Abs. 1)'],
-        ['Waisenrente bis', '18, bei Ausbildung längstens 27 (§ 46)', '18, bei Ausbildung auf Antrag 25 (§ 19 Abs. 2)'],
-        ['Späte Ehe', 'Ehe nach BU-Antrag oder bei möglichem Altersrentenbezug: mindestens drei Jahre (§ 49 Abs. 2)', 'Kein Anspruch bei Ehe später als 36 Monate vor Tod oder Rentenbeginn, außer bei Unfalltod (§ 18 Abs. 1b)'],
+        ['Witwen- oder Witwerrente', '60 Prozent deiner Rente, bei großem Altersabstand weniger (nicht bei Ehen vor 2010)', '60 Prozent, bei älteren Ehen und Mitgliedschaften zwei Drittel'],
+        ['Waisenrente', '15 Prozent, Vollwaisen 30 Prozent', 'Ein Sechstel, Vollwaisen ein Drittel'],
+        ['Waisenrente bis', '18, in Ausbildung längstens 27', '18, in Ausbildung auf Antrag 25'],
+        ['Späte Ehe', 'Heirat nach BU-Antrag oder ab möglichem Rentenbeginn: Ehe muss drei Jahre bestehen', 'Heirat weniger als 36 Monate vor Tod oder Rentenbeginn: keine Rente, außer bei Unfalltod'],
       ],
-      fuss: 'Stand: 28.11.2026, nach Satzungen (siehe Quellen). Die Satzung deines Versorgungswerks kann abweichen.',
+      fuss: 'Die Satzung deines Versorgungswerks kann abweichen.',
     },
     {
       typ: 'karten', nach: 'Was passiert beim Altersvorsorgedepot im Todesfall?',
       titel: 'Altersvorsorgedepot: Was im Todesfall zählt',
       karten: [
-        { kopf: 'Grundregel', punkte: ['Auszahlung im Todesfall ist schädliche Verwendung', 'Zulagen und gesondert festgestellte Beträge sind zurückzuzahlen (§ 93 Abs. 1 Satz 1 und 2)'] },
-        { kopf: 'Ausnahmen', punkte: ['Unter anderem: Leistungen an Hinterbliebene, etwa aus der Rentengarantiezeit', 'Übertragung auf einen Vertrag des Ehegatten (nicht dauernd getrennt, EU oder EWR)', '§ 93 Abs. 1 Satz 4 Buchst. a bis c, Fassung ab 01.01.2027'] },
-        { kopf: 'Absicherung', punkte: ['Ab 2027 nur Rentengarantiezeit von zehn oder zwanzig Jahren als Zusatz', 'Gilt auch für das Depot'] },
+        { kopf: 'Grundregel', punkte: ['Wird das Geld nach dem Tod einfach ausgezahlt, gehen die Zulagen verloren', 'Ein zusätzlicher Steuervorteil ebenso'] },
+        { kopf: 'Ausnahmen', punkte: ['Leistungen an Hinterbliebene, etwa aus der Rentengarantiezeit', 'Übertragung auf einen Vertrag des Ehepartners (nicht dauerhaft getrennt, EU oder EWR)'] },
+        { kopf: 'Absicherung', punkte: ['Als Zusatz nur eine Rentengarantiezeit von zehn oder zwanzig Jahren', 'Gilt auch für das Altersvorsorgedepot'] },
       ],
-      fuss: 'Stand: 28.11.2026, nach § 93 EStG und Altersvorsorgereformgesetz, Änderungen ab 01.01.2027 (siehe Quellen).',
     },
   ],
   'berufshaftpflicht-pflicht-mindestsumme-zahnaerzt-innen': [
@@ -144,21 +224,20 @@ export const grafiken = {
       typ: 'karten', nach: 'start',
       titel: 'Woher die Pflicht kommt',
       karten: [
-        { kopf: 'Berufsordnung der Kammer', punkte: ['In den drei Beispielen jeweils in § 4', 'Westfalen-Lippe, Sachsen: keine Summe genannt', 'Bayern: Mindestsummen nach § 114 Abs. 1 VVG (250.000 € je Fall, 1 Mio. € im Jahr)'] },
-        { kopf: '§ 95e SGB V', punkte: ['Für Vertragszahnärzt*innen über § 72 Abs. 1 Satz 2 SGB V', '3 Mio. € je Versicherungsfall', 'Mit angestellten Zahnärzt*innen oder im MVZ: 5 Mio. €'] },
+        { kopf: 'Berufsordnung der Kammer', punkte: ['Gilt für alle Zahnärzt*innen, jede Kammer hat ihre eigene', 'Beispiele Westfalen-Lippe und Sachsen: keine Summe genannt', 'Beispiel Bayern: gesetzliche Mindestsummen, 250.000 € je Fall und 1 Mio. € im Jahr'] },
+        { kopf: 'Mit Kassenzulassung', punkte: ['Zusätzlich gesetzliche Pflicht aus dem Sozialgesetzbuch', '3 Mio. € je Versicherungsfall', 'Mit angestellten Zahnärzt*innen oder im MVZ: 5 Mio. €'] },
       ],
-      fuss: 'Stand: 16.11.2026, nach Gesetz und Berufsordnungen (siehe Quellen).',
     },
     {
       typ: 'ablauf', nach: 'Was passiert, wenn der Nachweis fehlt?',
       titel: 'Nachweis beim Zulassungsausschuss',
       schritte: [
-        { titel: 'Antrag', text: 'Versicherungsbescheinigung mit dem Antrag und auf Verlangen (§ 95e Abs. 3)' },
-        { titel: 'Fehlender Schutz', text: 'Ausschuss fordert unverzüglich zur Vorlage auf (§ 95e Abs. 4 Satz 1)' },
-        { titel: 'Keine Vorlage', text: 'Ruhen der Zulassung mit sofortiger Wirkung (Satz 2)' },
-        { titel: 'Nach zwei Jahren', text: 'Endet das Ruhen nicht, wird die Zulassung entzogen (Satz 7)' },
+        { titel: 'Antrag', text: 'Du legst die Versicherungsbescheinigung mit dem Antrag vor, später auf Verlangen' },
+        { titel: 'Fehlender Schutz', text: 'Der Ausschuss fordert dich auf, den Nachweis vorzulegen' },
+        { titel: 'Keine Vorlage', text: 'Legst du ihn nicht unverzüglich vor, ruht die Zulassung mit sofortiger Wirkung' },
+        { titel: 'Nach zwei Jahren', text: 'Endet das Ruhen nicht, wird die Zulassung entzogen' },
       ],
-      fuss: 'Gilt mit Kassenzulassung. Stand: 16.11.2026, nach SGB V (siehe Quellen).',
+      fuss: 'Gilt mit Kassenzulassung.',
     },
   ],
   'krankengeld-luecke-zahnaerzt-innen': [
@@ -166,21 +245,20 @@ export const grafiken = {
       typ: 'ablauf', nach: 'Was leistet das gesetzliche Krankengeld?',
       titel: 'Zeitachse bei Krankheit (angestellt, gesetzlich versichert)',
       schritte: [
-        { titel: 'Woche 1 bis 6', text: 'Arbeitgeber zahlt das Gehalt weiter (§ 3 Abs. 1 EntgFG)' },
-        { titel: 'Ab Woche 7', text: 'Krankengeld: 70 Prozent des Regelentgelts, höchstens 90 Prozent netto, 2026 höchstens 4.068,75 € im Monat (§ 47 SGB V)' },
-        { titel: 'Längstens 78 Wochen', text: 'Für dieselbe Krankheit innerhalb von drei Jahren, Entgeltfortzahlung zählt mit (§ 48 SGB V, BMG)' },
+        { titel: 'Woche 1 bis 6', text: 'Dein Arbeitgeber zahlt das Gehalt weiter' },
+        { titel: 'Ab Woche 7', text: 'Krankengeld: 70 Prozent des Bruttos, höchstens 90 Prozent des Nettos, 2026 höchstens 4.068,75 € im Monat' },
+        { titel: 'Längstens 78 Wochen', text: 'Für dieselbe Krankheit innerhalb von drei Jahren, die Entgeltfortzahlung zählt mit' },
       ],
-      fuss: 'Stand: 16.11.2026, nach SGB V, EntgFG und BMG (siehe Quellen).',
     },
     {
       typ: 'tabelle', nach: 'Wo entsteht bei gutem Gehalt die Lücke?',
       titel: 'Fiktives Beispiel: Gehalt und Krankengeld',
-      spalten: ['Brutto im Monat', '70 Prozent, max. Beitragsbemessungsgrenze (vor Netto-Grenze)', 'Abstand zum Brutto (vor Netto-Grenze)'],
+      spalten: ['Brutto im Monat', 'Krankengeld höchstens', 'Abstand zum Brutto'],
       zeilen: [
         ['7.000 €', '4.068,75 €', '2.931,25 €'],
         ['5.000 €', '3.500 €', '1.500 €'],
       ],
-      fuss: 'Fiktives Beispiel, Stand 2026, ohne Steuern und Beitragsabzüge; die 90-Prozent-Netto-Grenze ist nicht gerechnet.',
+      fuss: 'Ohne Steuern und Abzüge. Die Grenze von 90 Prozent des Nettos kann das Krankengeld weiter senken.',
     },
   ],
   'praxisinhalt-was-gehoert-hinein-zahnaerzt-innen': [
@@ -188,10 +266,10 @@ export const grafiken = {
       typ: 'karten', nach: 'Benannte Gefahren oder Allgefahren: Was ist der Unterschied?',
       titel: 'Zwei Bauweisen der Praxisinhaltsversicherung',
       karten: [
-        { kopf: 'Benannte Gefahren', punkte: ['Versichert ist nur, was vereinbart ist', 'Typisch: Feuer, Einbruchdiebstahl, Leitungswasser, Sturm und Hagel, Glasbruch', 'Passt der Schaden in keinen Baustein, gibt es nichts'] },
-        { kopf: 'Allgefahren', punkte: ['Versichert sind alle unvorhergesehenen Schäden', 'Der Ausschluss muss im Vertrag stehen, den Schaden belegst du weiter', 'Aus unserer Sicht der robustere Schutz für viel Technik'] },
+        { kopf: 'Benannte Gefahren', punkte: ['Versichert ist nur, was im Vertrag steht', 'Typisch: Feuer, Einbruchdiebstahl, Leitungswasser, Sturm und Hagel, Glasbruch', 'Passt der Schaden in keinen Baustein, gibt es nichts'] },
+        { kopf: 'Allgefahren', punkte: ['Versichert sind alle unvorhergesehenen Schäden', 'Nicht versichert ist nur, was ausdrücklich ausgeschlossen ist', 'Den Schaden selbst belegst du weiterhin', 'Aus unserer Sicht der robustere Schutz für viel Technik'] },
       ],
-      fuss: 'Stand: 16.11.2026, nach Verbandsmustern und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
   ],
   'praxisinhalt-versicherungssumme-unterversicherung-zahnaerzt-innen': [
@@ -200,10 +278,10 @@ export const grafiken = {
       titel: 'Drei Wege, wie Verträge mit Unterversicherung umgehen',
       karten: [
         { kopf: 'Summe ohne Verzicht', punkte: ['Gekürzt wird bei jedem Schaden im Verhältnis Summe zu Wert', 'Summe muss regelmäßig angepasst werden'] },
-        { kopf: 'Summe mit Verzichtsklausel', punkte: ['Keine Kürzung bis zu vereinbarten Grenzen', 'Darüber wird der ganze Schaden im Verhältnis gekürzt'] },
-        { kopf: 'Höchstgrenze statt Summe', punkte: ['Keine Unterversicherung im Vertrag', 'Beitrag zum Beispiel nach Behandlungsstühlen', 'Angaben, etwa eine Jahresmeldung, müssen stimmen'] },
+        { kopf: 'Summe mit Verzicht auf Kürzung', punkte: ['Keine Kürzung bis zu vereinbarten Grenzen', 'Darüber wird der ganze Schaden im Verhältnis gekürzt'] },
+        { kopf: 'Höchstgrenze statt Summe', punkte: ['Keine Unterversicherung im Vertrag', 'Beitrag zum Beispiel nach Behandlungsstühlen', 'Deine Angaben, etwa in einer Jahresmeldung, müssen stimmen'] },
       ],
-      fuss: 'Stand: 16.11.2026, nach Gesetz, Verbandsmustern und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
   ],
   'praxisausfall-wann-zahlt-karenzzeit-leistungsdauer-zahnaerzt-innen': [
@@ -211,21 +289,21 @@ export const grafiken = {
       typ: 'ablauf', nach: 'Was bedeutet Haftzeit oder Leistungsdauer?',
       titel: 'So laufen Karenzzeit und Haftzeit',
       schritte: [
-        { titel: 'Schadenereignis', text: 'Du bist ärztlich festgestellt arbeitsunfähig. Die Karenzzeit beginnt, je nach Vertrag auch schon die Haftzeit.' },
-        { titel: 'Karenzzeit', text: 'Noch keine Leistung, die Praxis trägt die Kosten selbst.' },
+        { titel: 'Erster Tag der Arbeitsunfähigkeit', text: 'Eine Ärztin oder ein Arzt stellt fest, dass du nicht behandeln kannst. Die Karenzzeit beginnt, je nach Vertrag auch schon die Haftzeit.' },
+        { titel: 'Karenzzeit', text: 'Wartezeit ohne Leistung, die Praxis trägt die Kosten selbst.' },
         { titel: 'Leistung', text: 'Nach Ablauf der Karenzzeit, längstens bis zum Ende der vereinbarten Haftzeit.' },
       ],
-      fuss: 'Stand: 16.11.2026, nach Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
     {
       typ: 'karten', nach: 'Welche Pflichten hast du im Schadenfall?',
       titel: 'Deine Pflichten nach dem Versicherungsfall',
       karten: [
-        { kopf: 'Anzeigen', punkte: ['Unverzüglich (§ 30 Abs. 1 VVG)'] },
-        { kopf: 'Auskunft geben', punkte: ['Auf Verlangen, Belege soweit zumutbar (§ 31 VVG)'] },
-        { kopf: 'Schaden mindern', punkte: ['Nach Möglichkeit (§ 82 Abs. 1 VVG)'] },
+        { kopf: 'Melden', punkte: ['Den Ausfall ohne Verzögerung anzeigen'] },
+        { kopf: 'Auskunft geben', punkte: ['Wenn der Versicherer fragt, Belege soweit zumutbar'] },
+        { kopf: 'Schaden gering halten', punkte: ['Soweit es dir möglich ist'] },
       ],
-      fuss: 'Stand: VVG abgerufen am 16.11.2026. Weitere Pflichten kann dein Vertrag nennen.',
+      fuss: 'Weitere Pflichten kann dein Vertrag nennen.',
     },
   ],
   'praxisausfall-tagessatz-fixkosten-zahnaerzt-innen': [
@@ -236,7 +314,6 @@ export const grafiken = {
         { kopf: 'Im Beispiel enthalten', punkte: ['Personal', 'Raumkosten', 'Leasing, Zinsen, Abschreibungen', 'Übrige laufende Kosten'] },
         { kopf: 'Im Beispiel nicht enthalten', punkte: ['Material', 'Fremdlabor', 'Hängen an der Behandlung (unsere Einschätzung)'] },
       ],
-      fuss: 'Kostenarten des fiktiven Beispiels, angelehnt an KZBV Jahrbuch 2025, Tab. 5.3. Stand: 16.11.2026.',
     },
   ],
   'praxisausfall-oder-krankentagegeld-zahnaerzt-innen': [
@@ -244,10 +321,9 @@ export const grafiken = {
       typ: 'karten', nach: 'start',
       titel: 'Zwei Fragen, zwei Absicherungen',
       karten: [
-        { kopf: 'Was fehlt mir persönlich?', punkte: ['Krankentagegeld: ersetzt deinen Verdienstausfall', 'Grenze: in der Regel dein Nettoeinkommen'] },
-        { kopf: 'Was fehlt der Praxis?', punkte: ['Praxisausfallversicherung: laufende Kosten, je nach Vereinbarung auch entgehender Gewinn', 'Auslöser: deine Arbeitsunfähigkeit als Inhaberin oder Inhaber'] },
+        { kopf: 'Was fehlt mir persönlich?', punkte: ['Krankentagegeld: ersetzt dein Einkommen', 'Höchstens so viel, wie du netto verdienst'] },
+        { kopf: 'Was fehlt der Praxis?', punkte: ['Praxisausfallversicherung: laufende Kosten, je nach Vertrag auch der entgehende Gewinn', 'Zahlt, wenn du als Inhaberin oder Inhaber krank bist'] },
       ],
-      fuss: 'Stand: 16.11.2026, nach Gesetz und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
     },
   ],
   // Rechtsschutz (17.11.2026, Entwurf, Prüfung siehe quellen/rechtsschutz-bedingungswerke.md)
@@ -261,7 +337,7 @@ export const grafiken = {
       ['Worum es geht', 'Streit aus dem Arbeitsverhältnis, etwa mit der Praxis oder dem MVZ', 'Praxismiete, Kaufvertrag; Wartezeiten beachten', 'Team, Verträge der Praxis, Sozialgericht, berufsrechtliche Verfahren, Strafverfahren'],
       ['Gut zu wissen', 'Es gibt Verträge, die angestellte Zahnärzt*innen ausdrücklich nennen', 'Privat- und Berufs-Rechtsschutz decken in den Musterbedingungen nichts zur geplanten Selbstständigkeit', 'Spezial-Straf-Rechtsschutz je nach Vertrag als eigener Baustein'],
     ],
-    fuss: 'Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-oder-berufshaftpflicht-zahnaerzt-innen': [
@@ -270,10 +346,10 @@ export const grafiken = {
     titel: 'Ein Behandlungsfehlervorwurf, drei Zuständigkeiten',
     karten: [
       { kopf: 'Schadenersatz und Schmerzensgeld', punkte: ['Zuständig: Berufshaftpflicht', 'Prüft, wehrt unberechtigte Ansprüche ab, zahlt berechtigte', 'Rechtsschutz: Abwehr in der Regel ausgeschlossen, Ausnahme Vertragsverletzung, einige Verträge regeln den Vorrang der Berufshaftpflicht'] },
-      { kopf: 'Strafanzeige', punkte: ['Fahrlässigkeit vorgeworfen: Straf-Rechtsschutz', 'Vorsatz vorgeworfen: Details auf der Seite zu Strafverfahren, je nach Vertrag erweiterter oder Spezial-Straf-Rechtsschutz'] },
+      { kopf: 'Strafanzeige', punkte: ['Fahrlässigkeit vorgeworfen: Straf-Rechtsschutz', 'Vorsatz vorgeworfen: je nach Vertrag erweiterter oder Spezial-Straf-Rechtsschutz'] },
       { kopf: 'Offene Rechnung', punkte: ['Vertrags-Rechtsschutz der Praxis, wenn vereinbart', 'In der Regel nur vor Gericht'] },
     ],
-    fuss: 'Fiktives Beispiel. Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-strafverfahren-zahnaerzt-innen': [
@@ -282,14 +358,14 @@ export const grafiken = {
     titel: 'Straf-Rechtsschutz und Spezial-Straf-Rechtsschutz im Vergleich',
     spalten: ['', 'Normaler Straf-Rechtsschutz', 'Spezial-Straf-Rechtsschutz'],
     zeilen: [
-      ['Vorwurf eines fahrlässigen Vergehens (z. B. fahrlässige Körperverletzung, § 229 StGB)', 'Versichert', 'Versichert'],
-      ['Vorwurf eines nur vorsätzlich begehbaren Vergehens (z. B. Betrug, § 263 StGB)', 'Nicht versichert, auch nicht bei Freispruch', 'Versichert, Rückzahlung bei rechtskräftiger Verurteilung wegen Vorsatz'],
-      ['Verbrechen (z. B. gewerbsmäßiger Bandenbetrug, § 263 Abs. 5 StGB)', 'Nicht versichert', 'Je nach Vertrag: ausgeschlossen, teilweise oder mitversichert'],
+      ['Vorwurf eines fahrlässigen Vergehens (z. B. fahrlässige Körperverletzung)', 'Versichert', 'Versichert'],
+      ['Vorwurf eines nur vorsätzlich begehbaren Vergehens (z. B. Betrug)', 'Nicht versichert, auch nicht bei Freispruch', 'Versichert, Rückzahlung bei rechtskräftiger Verurteilung wegen Vorsatz'],
+      ['Verbrechen (z. B. gewerbsmäßiger Bandenbetrug)', 'Nicht versichert', 'Je nach Vertrag: ausgeschlossen, teilweise oder mitversichert'],
       ['Versicherungsfall', 'Zeitpunkt der vorgeworfenen Tat', 'Einleitung des Ermittlungsverfahrens'],
       ['Zeugenbeistand, Firmenstellungnahme', 'Im normalen Baustein nicht vorgesehen', 'Versichert, Zeugenbeistand bei Gefahr der Selbstbelastung'],
       ['Anwaltshonorar', 'Gesetzliche Vergütung', 'Angemessenes vereinbartes Honorar, je nach Vertrag mit Höchstbeträgen'],
     ],
-    fuss: 'Vereinfachte Übersicht. Zwischenstufe in einzelnen Verträgen: erweiterter Straf-Rechtsschutz, auch für nur vorsätzlich begehbare Vergehen, keine Verbrechen. Stand: 17.11.2026, nach Gesetz, Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Zwischenstufe in einzelnen Verträgen: erweiterter Straf-Rechtsschutz, auch für nur vorsätzlich begehbare Vergehen, aber nicht für Verbrechen.',
   },
 ],
   'rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen': [
@@ -298,10 +374,10 @@ export const grafiken = {
     titel: 'Wirtschaftlichkeitsprüfung: Wo Rechtsschutzverträge ansetzen',
     schritte: [
       { titel: 'Prüfungsstelle', text: 'Stellungnahme oder persönliches Erscheinen, danach Bescheid. In den verglichenen Bedingungen nicht ausdrücklich geregelt: vorher klären.' },
-      { titel: 'Beschwerdeausschuss', text: 'Widerspruch mit aufschiebender Wirkung, gilt als Vorverfahren (§ 106c Abs. 3 SGB V). Versichert nur, wenn dein Vertrag Widerspruchs- oder Vorverfahren einschließt.' },
-      { titel: 'Sozialgericht', text: 'Klage ohne aufschiebende Wirkung. Ab hier greift der Sozial-Rechtsschutz in der Regel, im Verbandsmuster erst ab dieser Stufe.' },
+      { titel: 'Beschwerdeausschuss', text: 'Widerspruch mit aufschiebender Wirkung, gilt als Vorverfahren vor der Klage. Versichert nur, wenn dein Vertrag Widerspruchs- oder Vorverfahren einschließt.' },
+      { titel: 'Sozialgericht', text: 'Klage ohne aufschiebende Wirkung. Ab hier greift der Sozial-Rechtsschutz in der Regel, in den Musterbedingungen erst ab dieser Stufe.' },
     ],
-    fuss: 'Stand: 17.11.2026, nach SGB V, Veröffentlichungen der KZV Land Brandenburg und Versicherungsbedingungen (siehe Quellen). Prüfpunkt: Die Bedingungen nennen die Kassenärztliche Vereinigung, nicht die KZV. Dein Vertrag kann abweichen.',
+    fuss: 'Prüfpunkt: Die Bedingungen nennen die Kassenärztliche Vereinigung, nicht die KZV.',
   },
 ],
   'rechtsschutz-zahnarztpraxis-team-vermieter-vertraege': [
@@ -313,7 +389,6 @@ export const grafiken = {
       { kopf: 'Praxisräume', punkte: ['Wohnungs- und Grundstücks-Rechtsschutz', 'Je nach Vertrag alle selbst genutzten Gewerbeeinheiten, nur das Objekt im Versicherungsschein oder ein eigener Baustein', 'Umbau mit Genehmigungs- oder Anzeigepflicht ausgeschlossen'] },
       { kopf: 'Labor, Depot, Lieferanten', punkte: ['Hilfsgeschäfte rund um Räume und Einrichtung: in Verträgen für Selbstständige und Heilberufe in der Regel versichert', 'Verträge der Berufsausübung: je nach Vertrag gar nicht oder nur vor Gericht'] },
     ],
-    fuss: 'Stand: 17.11.2026, nach Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
   },
   {
     typ: 'tabelle', nach: 'Was gilt bei Streit mit Labor, Dentaldepot oder Lieferanten?',
@@ -326,7 +401,7 @@ export const grafiken = {
       ['Vertrag 4', 'Nur vor Gericht, ab 100 Euro Streitwert'],
       ['Vertrag 5', 'Gerichtsverfahren und außergerichtlicher Vergleich'],
     ],
-    fuss: 'Stand: 17.11.2026, nach Versicherungsbedingungen von fünf Versicherern (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-praxisgruendung-uebernahme-bag-zahnaerzt-innen': [
@@ -339,17 +414,17 @@ export const grafiken = {
       { titel: 'Erster Verstoß', text: 'Maßgeblich ist in der Regel, wann zum ersten Mal gegen eine Pflicht verstoßen wird oder verstoßen worden sein soll. Je nach Vertrag können eine Erklärung oder ein Behördenantrag vor Vertragsbeginn den Schutz ausschließen' },
       { titel: 'Unsere Folgerung', text: 'Praxis-Rechtsschutz so früh, dass die Wartezeit abgelaufen ist, bevor die Verträge der neuen Praxis laufen' },
     ],
-    fuss: 'Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
   {
     typ: 'karten', nach: 'Gibt es Schutz schon in der Vorbereitungszeit?',
     titel: 'Drei Regeln für die Zeit vor der Eröffnung, je nach Vertrag',
     karten: [
-      { kopf: 'Vorbereitungszeit', punkte: ['Ein Vertrag für angestellte Ärzt*innen und Zahnärzt*innen: bis zu 24 Monate, einschließlich Praxiskauf (nur vor Gericht)', 'Scheitert die Niederlassung endgültig: nur gerichtlich, nach Mediationsversuch, bis 10.000 Euro je Niederlassungsversuch', 'Prüfpunkt: Wortlaut „als Arzt“, zahnärztliche Niederlassung bestätigen lassen'] },
-      { kopf: 'Vorbereitende Tätigkeiten', punkte: ['Ein Vertrag in seiner höchsten Privatvariante: Anmietung der Räume, erste Anschaffung der Einrichtung', 'Nur, wenn die neue Tätigkeit ab Beginn beim selben Versicherer versichert wird'] },
+      { kopf: 'Vorbereitungszeit', punkte: ['Zum Beispiel ein Vertrag für angestellte Ärzt*innen und Zahnärzt*innen: bis zu 24 Monate, einschließlich Praxiskauf (nur vor Gericht)', 'Scheitert die Niederlassung endgültig: nur gerichtlich, nach Mediationsversuch, bis 10.000 Euro je Niederlassungsversuch', 'Prüfpunkt: Wortlaut „als Arzt“, zahnärztliche Niederlassung bestätigen lassen'] },
+      { kopf: 'Vorbereitende Tätigkeiten', punkte: ['Zum Beispiel ein Vertrag in seiner höchsten Privatvariante: Anmietung der Räume, erste Anschaffung der Einrichtung', 'Nur, wenn die neue Tätigkeit ab Beginn beim selben Versicherer versichert wird'] },
       { kopf: 'Vorsorgeversicherung', punkte: ['Neue selbstständige Tätigkeit ohne Wartezeit mitversichert', 'Meldefrist zwischen drei und zwölf Monaten'] },
     ],
-    fuss: 'Stand: 17.11.2026, nach Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-angestellte-zahnaerzt-innen': [
@@ -359,20 +434,20 @@ export const grafiken = {
     spalten: ['', 'Praxisvertrag des Arbeitgebers', 'Eigener Berufs-Rechtsschutz'],
     zeilen: [
       ['Wann du versichert bist', 'Nur bei der Tätigkeit im versicherten Betrieb und in Ausübung dieser Tätigkeit', 'Für deine nichtselbstständige Tätigkeit'],
-      ['Streit mit dem Arbeitgeber', 'Ausgeschlossen (Mitversicherte gegen Versicherungsnehmer)', 'Arbeits-Rechtsschutz, nach drei bis sechs Monaten Wartezeit'],
+      ['Streit mit dem Arbeitgeber', 'Ausgeschlossen, du bist nur mitversichert', 'Arbeits-Rechtsschutz, nach drei bis sechs Monaten Wartezeit'],
       ['Mitsprache des Arbeitgebers', 'Je nach Vertrag kann er einer Leistung für dich widersprechen', '–'],
       ['Standes-Rechtsschutz', 'Nur bei der Tätigkeit im versicherten Betrieb, Arbeitgeber kann je nach Vertrag widersprechen', 'In der Regel enthalten'],
     ],
-    fuss: 'Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
   {
     typ: 'karten', nach: 'Ist eine selbstständige Nebentätigkeit mitversichert?',
     titel: 'Nebentätigkeit auf Honorarbasis',
     karten: [
       { kopf: 'Grundregel', punkte: ['Berufs-Bausteine für Angestellte schließen selbstständige Tätigkeiten aus', 'Selbstständig ist, was kein Lohn, Gehalt oder Rente ist'] },
-      { kopf: 'Ausnahme in einem Vertrag', punkte: ['Gelegentliche Nebentätigkeiten, etwa nicht operative Praxisvertretungen oder Gutachten', 'Gutachten an höchstens 60, übrige Tätigkeiten an höchstens 90 Tagen im Jahr', 'Prüfpunkt: Wortlaut „als Arzt“, zahnärztliche Tätigkeit schriftlich bestätigen lassen'] },
+      { kopf: 'Ausnahme, zum Beispiel in einem Vertrag', punkte: ['Gelegentliche Nebentätigkeiten, etwa nicht operative Praxisvertretungen oder Gutachten', 'Gutachten an höchstens 60, übrige Tätigkeiten an höchstens 90 Tagen im Jahr', 'Prüfpunkt: Wortlaut „als Arzt“, zahnärztliche Tätigkeit schriftlich bestätigen lassen'] },
     ],
-    fuss: 'Stand: 17.11.2026, nach Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   'rechtsschutz-kammer-berufsrecht-approbation-zahnaerzt-innen': [
@@ -381,10 +456,10 @@ export const grafiken = {
     titel: 'Drei Verfahren, drei Bausteine',
     karten: [
       { kopf: 'Strafverfahren', punkte: ['Verteidigung über Straf- oder Spezial-Straf-Rechtsschutz', 'Ergebnis kann Berufsgericht und Approbation berühren'] },
-      { kopf: 'Zahnärztekammer und Berufsgericht', punkte: ['Rüge der Kammer oder berufsgerichtliches Verfahren (Beispiel NRW, §§ 58e, 60 HeilBerG)', 'Bei erhobener öffentlicher Klage ausgesetzt (§ 76 HeilBerG NRW)', 'Verteidigung über Disziplinar- und Standes-Rechtsschutz, in der Regel enthalten'] },
-      { kopf: 'Approbation', punkte: ['Ruhen schon während eines Strafverfahrens möglich, Widerruf bei Unwürdigkeit oder Unzuverlässigkeit (§§ 4, 5 ZHG)', 'Kein Standesverfahren: je nach Vertrag beruflicher Verwaltungs-Rechtsschutz, vorher schriftlich klären'] },
+      { kopf: 'Zahnärztekammer und Berufsgericht', punkte: ['Rüge der Kammer oder Verfahren vor dem Berufsgericht (Beispiel Nordrhein-Westfalen)', 'Ausgesetzt, sobald im Strafverfahren Anklage erhoben ist', 'Verteidigung über Disziplinar- und Standes-Rechtsschutz, in der Regel enthalten'] },
+      { kopf: 'Approbation', punkte: ['Ruhen schon während eines Strafverfahrens möglich, Widerruf bei Unwürdigkeit oder Unzuverlässigkeit', 'Kein Standesverfahren: je nach Vertrag beruflicher Verwaltungs-Rechtsschutz, vorher schriftlich klären'] },
     ],
-    fuss: 'Stand: 17.11.2026, nach ZHG, Heilberufsgesetz NRW als Beispiel und Versicherungsbedingungen (siehe Quellen). Dein Landesrecht und dein Vertrag können abweichen.',
+    fuss: 'Dein Landesrecht und dein Vertrag können abweichen.',
   },
 ],
   'rechtsschutz-wartezeit-wechsel-nachhaftung-zahnaerzt-innen': [
@@ -395,9 +470,9 @@ export const grafiken = {
       { titel: 'Vor Vertragsbeginn', text: 'Kein Schutz, wenn der erste Verstoß hier liegt. Verstöße, die länger als ein Jahr vor Beginn liegen, bleiben in der Regel außer Betracht.' },
       { titel: 'Wartezeit', text: 'In den Bedingungen, die wir vergleichen, drei bis sechs Monate je nach Leistungsart, im Straf-Rechtsschutz in der Regel keine. Bei lückenlosem Wechsel nur angerechnet oder entfallen, wenn der Vertrag das vorsieht.' },
       { titel: 'Laufzeit', text: 'Versichert sind Rechtsschutzfälle, deren erster Verstoß in diese Zeit fällt. Melden kannst du sie in der Regel bis drei Jahre nach Vertragsende.' },
-      { titel: 'Nach Praxisabgabe', text: 'Endet der Vertrag durch Berufsaufgabe: Nachhaftung je nach Vertrag ein bis drei Jahre für neue Fälle aus der versicherten Tätigkeit, in einem Vertrag vier Jahre nur für KV-Verfahren. Nicht jeder Vertrag hat eine.' },
+      { titel: 'Nach Praxisabgabe', text: 'Endet der Vertrag durch Berufsaufgabe: Nachhaftung je nach Vertrag ein bis drei Jahre für neue Fälle aus der versicherten Tätigkeit, in einem Vertrag zum Beispiel vier Jahre nur für Verfahren mit der Kassenärztlichen Vereinigung. Nicht jeder Vertrag hat eine.' },
     ],
-    fuss: 'Vereinfachte Übersicht. Stand: 17.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+    fuss: 'Dein Vertrag kann abweichen.',
   },
 ],
   // Cyber (18.11.2026, freigegeben 19.11.2026)
@@ -411,7 +486,7 @@ export const grafiken = {
         { titel: 'Haftzeit', text: 'Ertragsausfall oder Tagessatz. Je nach Vertrag beginnt sie mit der Unterbrechung oder erst nach dem Selbstbehalt.' },
         { titel: 'Ende', text: 'Wenn kein Ertragsausfall mehr entsteht, spätestens mit Ablauf der Haftzeit.' },
       ],
-      fuss: 'Stand: 19.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
     {
       typ: 'tabelle', nach: 'Springt der Ertragsausfall aus der Inhaltsversicherung ein?',
@@ -422,7 +497,6 @@ export const grafiken = {
         ['Praxisausfallversicherung', 'Deine Arbeitsunfähigkeit als Inhaberin oder Inhaber', 'Ein Angriff allein löst sie nicht aus'],
         ['Ertragsausfall zur Inhaltsversicherung', 'Sachschaden, etwa durch Brand oder Leitungswasser', 'Nicht für den Angriff allein, Daten sind keine Sachen'],
       ],
-      fuss: 'Stand: 19.11.2026, nach Verbandsmustern, Versicherungsbedingungen und den Seiten zu Praxisausfall und Inhalt (siehe Quellen). Dein Vertrag kann abweichen.',
     },
   ],
   'cyber-datenleck-haftung-patienten-zahnarztpraxis': [
@@ -434,7 +508,7 @@ export const grafiken = {
         { kopf: 'Berufshaftpflicht', punkte: ['Gesundheitsschäden von Patient*innen, etwa nach Behandlung mit veränderten Daten', 'Reiner Datenschutzverstoß: in den eigenen Bedingungen prüfen'] },
         { kopf: 'Je nach Vertrag', punkte: ['Kosten eines Verfahrens der Datenschutzaufsicht', 'Freistellung externer Datenverarbeiter'] },
       ],
-      fuss: 'Stand: 19.11.2026, nach DSGVO, Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
   ],
   'cyber-hackerangriff-zahnarztpraxis-erste-schritte-meldepflicht': [
@@ -448,7 +522,6 @@ export const grafiken = {
         { titel: 'Patient*innen informieren', text: 'Nur bei voraussichtlich hohem Risiko, dann unverzüglich.' },
         { titel: 'Dokumentieren', text: 'Jede Verletzung mit Fakten, Auswirkungen und Abhilfemaßnahmen festhalten.' },
       ],
-      fuss: 'Stand: 19.11.2026, nach DSGVO, Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
     },
     {
       typ: 'tabelle', nach: 'Wann musst du deine Patient*innen informieren?',
@@ -458,22 +531,19 @@ export const grafiken = {
         ['Wann?', 'Außer bei voraussichtlich keinem Risiko für die Betroffenen', 'Nur bei voraussichtlich hohem Risiko'],
         ['Frist', 'Unverzüglich, möglichst binnen 72 Stunden', 'Unverzüglich, ohne feste Stundenfrist'],
         ['Entfällt auch', '–', 'Daten vorher für Unbefugte unzugänglich gemacht, Risiko beseitigt oder unverhältnismäßiger Aufwand (dann öffentliche Bekanntmachung)'],
-        ['Grundlage', 'Art. 33 DSGVO', 'Art. 34 DSGVO'],
       ],
-      fuss: 'Stand: 19.11.2026, nach Art. 33 und 34 DSGVO (siehe Quellen).',
     },
   ],
   'cyber-obliegenheiten-it-sicherheitsrichtlinie-zahnarztpraxis': [
     {
       typ: 'karten', nach: 'Was verlangt die IT-Sicherheitsrichtlinie der KZBV?',
-      titel: 'Welche Anlagen der KZBV-Richtlinie gelten',
+      titel: 'Welche Teile der KZBV-Richtlinie gelten',
       karten: [
-        { kopf: 'Praxis: bis 5 Personen', punkte: ['Anlage 1 und 5'] },
-        { kopf: 'Mittlere Praxis: 6 bis 20', punkte: ['Anlage 1, 2 und 5'] },
-        { kopf: 'Großpraxis: über 20', punkte: ['Anlage 1, 2, 3 und 5', 'Auch bei Datenverarbeitung in erheblichem Umfang, zum Beispiel Groß-MVZ mit krankenhausähnlichen Strukturen'] },
-        { kopf: 'Medizinische Großgeräte', punkte: ['Zusätzlich Anlage 4, zum Beispiel bei einem Dental-MRT'] },
+        { kopf: 'Praxis: bis 5 Personen', punkte: ['Grundanforderungen', 'Anforderungen an die Telematikinfrastruktur'] },
+        { kopf: 'Mittlere Praxis: 6 bis 20', punkte: ['Wie bis 5 Personen', 'Zusätzlich Anforderungen für mittlere Praxen'] },
+        { kopf: 'Großpraxis: über 20', punkte: ['Wie mittlere Praxis', 'Zusätzlich Anforderungen für Großpraxen', 'Auch bei Datenverarbeitung in erheblichem Umfang, zum Beispiel Groß-MVZ mit krankenhausähnlichen Strukturen'] },
+        { kopf: 'Medizinische Großgeräte', punkte: ['Zusätzlich eigene Anforderungen, zum Beispiel bei einem Dental-MRT'] },
       ],
-      fuss: 'Stand: 19.11.2026, nach der KZBV-Richtlinie Version 1.1 (siehe Quellen).',
     },
     {
       typ: 'tabelle', nach: 'Wo unterscheiden sich Richtlinie und Versicherungsbedingungen?',
@@ -484,10 +554,10 @@ export const grafiken = {
         ['Test der Sicherung', 'Soll', 'Je nach Vertrag Pflicht'],
         ['Sicherheitsupdates', 'Zeitnah (muss)', 'Je nach Vertrag unverzüglich, zeitnah oder in 14 bzw. 30 Tagen'],
         ['Systeme ohne Updates', 'Ausmustern oder separieren (muss)', 'In der Regel nur mit Zusatzschutz oder abgeschottet'],
-        ['2-Faktor-Authentifizierung', 'In Anlage 1 nicht ausdrücklich gefordert', 'Je nach Vertrag Beispiel bei erhöhtem Risiko'],
-        ['Firewall', 'Am Internetübergang (muss)', 'Je nach Vertrag Beispiel oder Pflicht'],
+        ['2-Faktor-Authentifizierung', 'In den Grundanforderungen nicht ausdrücklich gefordert', 'Je nach Vertrag Beispiel bei erhöhtem Risiko'],
+        ['Firewall', 'Am Übergang ins Internet (muss)', 'Je nach Vertrag Beispiel oder Pflicht'],
       ],
-      fuss: 'Stand: 19.11.2026, nach der KZBV-Richtlinie Version 1.1 und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
   ],
   'cyber-was-zahlt-nicht-loesegeld-bussgeld-zahnarztpraxis': [
@@ -507,7 +577,7 @@ export const grafiken = {
         ['Bedienfehler', 'Je nach Vertrag'],
         ['Technische Störung ohne Angriff', 'Nur über Zusatzbausteine'],
       ],
-      fuss: 'Stand: 19.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
   ],
   'cyberversicherung-zahnarztpraxis-braucht-man-das': [
@@ -519,7 +589,7 @@ export const grafiken = {
         { kopf: 'Drittschäden', punkte: ['Schadenersatzansprüche anderer wegen eines Vermögensschadens, etwa von Patient*innen', 'Personenschäden in der Regel ausgeschlossen'] },
         { kopf: 'Service und Kosten', punkte: ['IT-Forensik', 'Meldepflichten prüfen, Betroffene benachrichtigen', 'Je nach Vertrag Notfallnummer, Krisendienstleister, Krisenkommunikation'] },
       ],
-      fuss: 'Stand: 19.11.2026, nach Verbandsmuster und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
     {
       typ: 'tabelle', nach: 'Zahlt nicht schon die Inhalts- oder Elektronikversicherung?',
@@ -530,7 +600,6 @@ export const grafiken = {
         ['Elektronikversicherung', 'Daten sind keine Sachen; Wiederherstellung nur nach einem versicherten Schaden am Datenträger oder an der Anlage'],
         ['Cyberversicherung', 'Kosten der Wiederherstellung in der Regel versichert'],
       ],
-      fuss: 'Stand: 19.11.2026, nach Verbandsmustern und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
     },
   ],
 
@@ -544,9 +613,8 @@ export const grafiken = {
         ['Angestellt, auch in der Vorbereitungsassistenz, Gehalt bis zur Grenze', 'Versicherungspflicht in der gesetzlichen Kasse'],
         ['Angestellt, regelmäßiges Jahresgehalt über der Grenze (2026: 77.400 Euro)', 'versicherungsfrei: freiwillig gesetzlich oder privat'],
         ['Eigene Zahnarztpraxis, hauptberuflich selbstständig', 'nicht versicherungspflichtig: privat oder, nach ausreichender Vorversicherung, freiwillig gesetzlich'],
-        ['Ab 55 eigentlich wieder versicherungspflichtig, vorher fünf Jahre nicht gesetzlich versichert', 'trotzdem versicherungsfrei unter den Voraussetzungen des § 6 Abs. 3a SGB V'],
+        ['Ab 55 eigentlich wieder versicherungspflichtig, vorher fünf Jahre nicht gesetzlich versichert', 'trotzdem versicherungsfrei, wenn du mindestens die Hälfte dieser Zeit versicherungsfrei, befreit oder selbstständig warst'],
       ],
-      fuss: 'Stand: 19.11.2026, nach SGB V und Sozialversicherungs-Rechengrößenverordnung 2026 (siehe Quellen).',
     },
     {
       typ: 'ablauf', nach: 'Wie läuft der Wechsel als angestellte Zahnärztin oder angestellter Zahnarzt?',
@@ -557,7 +625,7 @@ export const grafiken = {
         { titel: 'Hinweis der Kasse', text: 'Ohne Austritt binnen zwei Wochen geht es freiwillig gesetzlich weiter' },
         { titel: 'Ab 01.01.2027', text: 'Privat versichert, wenn der Austritt erklärt und die PKV nachgewiesen ist' },
       ],
-      fuss: 'Stand: 19.11.2026, nach §§ 6 und 188 SGB V (siehe Quellen). Annahme: Gehaltserhöhung in bestehender Stelle, festes Gehalt, zwölf Monatsgehälter.',
+      fuss: 'Annahme: Gehaltserhöhung in bestehender Stelle, festes Gehalt, zwölf Monatsgehälter.',
     },
   ],
 
@@ -569,10 +637,10 @@ export const grafiken = {
       spalten: ['Grundlage', 'Obergrenze für das Tagegeld'],
       zeilen: [
         ['Musterbedingungen des PKV-Verbands', 'Nettoeinkommen aus dem Beruf, Durchschnitt der letzten zwölf Monate, wenn der Tarif nichts anderes vorsieht'],
-        ['Ein Vertrag, niedergelassene Zahnärzt*innen', '80 Prozent des Praxisumsatzes, in der Berufsausübungsgemeinschaft dein Anteil'],
-        ['Ein anderer Vertrag, Freiberufler*innen', '75 Prozent der Praxiseinnahmen der letzten zwölf Monate'],
+        ['Beispiel: ein Vertrag für niedergelassene Zahnärzt*innen', '80 Prozent des Praxisumsatzes, in der Berufsausübungsgemeinschaft dein Anteil'],
+        ['Beispiel: ein anderer Vertrag für Freiberufler*innen', '75 Prozent der Praxiseinnahmen der letzten zwölf Monate'],
       ],
-      fuss: 'Stand: 20.11.2026, nach Musterbedingungen und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
     {
       typ: 'ablauf', nach: 'Ab welchem Tag sollte das Krankentagegeld zahlen?',
@@ -582,7 +650,7 @@ export const grafiken = {
         { titel: 'Beginn ab dem 22. Tag', text: '21 Tage selbst tragen: 21 × 200 Euro = 4.200 Euro' },
         { titel: 'Beginn ab dem 43. Tag', text: '42 Tage selbst tragen: 42 × 200 Euro = 8.400 Euro' },
       ],
-      fuss: 'Stand: 20.11.2026. Annahmen: privater Bedarf 6.000 Euro im Monat, Zahlung je Kalendertag einschließlich Wochenende, ohne Steuern.',
+      fuss: 'Zahlung an jedem Kalendertag, auch am Wochenende, ohne Steuern.',
     },
   ],
 
@@ -596,7 +664,7 @@ export const grafiken = {
         { kopf: 'Krankentagegeld endet', punkte: ['Mit dem Bezug von Altersrente, spätestens mit 65, wenn vereinbart', 'Sein Beitrag fällt weg'] },
         { kopf: 'Beitragsentlastungstarif', punkte: ['Vereinbarter Abzug vom Beitrag, in der Regel ab 67', 'Zusatzbeitrag läuft auch danach weiter'] },
       ],
-      fuss: 'Stand: 20.11.2026, nach Gesetz, Musterbedingungen und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
     {
       typ: 'tabelle', nach: 'Zahlt das Versorgungswerk einen Zuschuss zu meinem Beitrag?',
@@ -604,10 +672,10 @@ export const grafiken = {
       spalten: ['Rente', 'Zuschuss zur Krankenversicherung'],
       zeilen: [
         ['Gesetzliche Rente, privat versichert', 'Ja, die Hälfte von allgemeinem Beitragssatz und durchschnittlichem Zusatzbeitrag auf die Rente, höchstens die Hälfte des Beitrags'],
-        ['Rente aus dem Versorgungswerk Westfalen-Lippe', 'Nein, die Satzung (Stand Juli 2026) sieht keinen Zuschuss vor'],
+        ['Rente aus dem Versorgungswerk, zum Beispiel Westfalen-Lippe', 'Nein, die Satzung (Stand Juli 2026) sieht keinen Zuschuss vor'],
         ['Angestellt bis zum Ruhestand', 'Arbeitgeberzuschuss endet mit der Beschäftigung'],
       ],
-      fuss: 'Stand: 20.11.2026, nach SGB VI, SGB V und Satzung des Versorgungswerks der Zahnärztekammer Westfalen-Lippe, Stand Juli 2026 (siehe Quellen).',
+      fuss: 'Die Satzung deines Versorgungswerks kann abweichen.',
     },
   ],
   // Unfallversicherung (21.11.2026, Entwurf)
@@ -621,7 +689,7 @@ export const grafiken = {
         ['Maßstab', 'Invaliditätsgrad (Gliedertaxe oder Leistungsfähigkeit)', 'Nach Satzung und Gesetz', 'Berufsunfähigkeit nach dem Vertrag', 'Satzung, zum Beispiel Aufgabe der Tätigkeit'],
         ['Für dich mit eigener Praxis', 'Wenn abgeschlossen', 'Nur bei freiwilliger Versicherung', 'Wenn abgeschlossen', 'Nach der Satzung'],
       ],
-      fuss: 'Vereinfachte Übersicht. Stand: 25.11.2026, nach Gesetz, Satzung der BGW und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
   ],
   'unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen': [
@@ -630,10 +698,9 @@ export const grafiken = {
       titel: 'Wer in der Zahnarztpraxis bei der BGW versichert ist',
       karten: [
         { kopf: 'Angestelltes Team', punkte: ['Kraft Gesetzes versichert, auch angestellte Zahnärzt*innen'] },
-        { kopf: 'Inhaberin oder Inhaber', punkte: ['Versicherungsfrei nach § 4 Abs. 3 SGB VII', 'Freiwillige Versicherung auf Antrag möglich'] },
+        { kopf: 'Inhaberin oder Inhaber', punkte: ['Vom Gesetz nicht automatisch versichert', 'Freiwillige Versicherung auf Antrag möglich'] },
         { kopf: 'Mitarbeitende Ehe- oder eingetragene Lebenspartner*innen', punkte: ['Bei unentgeltlicher Mitarbeit freiwillige Versicherung möglich'] },
       ],
-      fuss: 'Stand: 25.11.2026, nach SGB VII und Satzung der BGW, Fassung gültig ab 01.01.2026 (siehe Quellen).',
     },
     {
       typ: 'ablauf', nach: 'Welche Versicherungssumme ist sinnvoll?',
@@ -643,7 +710,6 @@ export const grafiken = {
         { titel: 'Volle Rente', text: 'Zwei Drittel von 120.000 Euro ergeben 80.000 Euro im Jahr, rund 6.666,67 Euro im Monat' },
         { titel: 'Teilrente bei 30 Prozent Minderung', text: '30 Prozent der vollen Rente ergeben 24.000 Euro im Jahr, 2.000 Euro im Monat' },
       ],
-      fuss: 'Fiktives Beispiel. Stand: 25.11.2026, nach §§ 47 und 56 SGB VII und Satzung der BGW (siehe Quellen).',
     },
   ],
   'unfallversicherung-gliedertaxe-hand-finger-zahnaerzt-innen': [
@@ -657,7 +723,7 @@ export const grafiken = {
         ['Zeigefinger', '10 %', '15 %', '60 %'],
         ['Anderer Finger', '5 %', '10 %', '30 %'],
       ],
-      fuss: 'Stand: 25.11.2026, nach Musterbedingungen des GDV und Versicherungsbedingungen (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
     {
       typ: 'ablauf', nach: 'Wie viel macht eine Gliedertaxe für Heilberufe aus?',
@@ -667,7 +733,7 @@ export const grafiken = {
         { titel: 'Verbesserte Gliedertaxe', text: '15 Prozent von 200.000 Euro ergeben 30.000 Euro' },
         { titel: 'Gliedertaxe für Heilberufe', text: '60 Prozent von 200.000 Euro ergeben 120.000 Euro' },
       ],
-      fuss: 'Fiktives Beispiel: Zeigefinger vollständig funktionsunfähig, keine Vorschädigung, keine Mitwirkung, keine Progression. Stand: 25.11.2026 (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Annahme: Zeigefinger vollständig funktionsunfähig, ohne Vorschädigung, mitwirkende Krankheit oder Progression.',
     },
   ],
   'unfallversicherung-nadelstich-infektion-zahnaerzt-innen': [
@@ -680,7 +746,7 @@ export const grafiken = {
         ['Kleiner Stich', 'Geringfügig, wenn er ohne Infektion keine ärztliche Behandlung bräuchte', 'Reicht, wenn mindestens die äußere Hautschicht durchtrennt ist'],
         ['Fristen für die Invalidität', '15 Monate', '39 Monate'],
       ],
-      fuss: 'Stand: 25.11.2026, nach Musterbedingungen des GDV (siehe Quellen). Dein Vertrag kann abweichen.',
+      fuss: 'Dein Vertrag kann abweichen.',
     },
   ],
   'unfallversicherung-fristen-invaliditaet-zahnaerzt-innen': [
@@ -688,12 +754,12 @@ export const grafiken = {
       typ: 'ablauf', nach: 'Welche Fristen gelten für die Invaliditätsleistung?',
       titel: 'Nach dem Unfall: die Fristen der Musterbedingungen',
       schritte: [
-        { titel: 'Nach dem Unfall', text: 'Ärztin oder Arzt unverzüglich hinzuziehen, Versicherer unterrichten' },
+        { titel: 'Nach dem Unfall', text: 'Unverzüglich zur Ärztin oder zum Arzt, Versicherer unterrichten' },
         { titel: 'Bis 15 Monate', text: 'Invalidität eingetreten, schriftlich ärztlich festgestellt und beim Versicherer geltend gemacht' },
-        { titel: 'Nach Eingang der Nachweise', text: 'Versicherer erklärt sich bei Invaliditätsleistung innerhalb von drei Monaten, zahlt dann binnen zwei Wochen' },
-        { titel: 'Bis drei Jahre', text: 'Neubemessung des Invaliditätsgrads jährlich möglich' },
+        { titel: 'Nach Eingang der Nachweise', text: 'Versicherer erklärt bei der Invaliditätsleistung innerhalb von drei Monaten, ob und wie viel er zahlt, und zahlt dann binnen zwei Wochen' },
+        { titel: 'Bis drei Jahre', text: 'Invaliditätsgrad kann jährlich neu bemessen werden' },
       ],
-      fuss: 'Stand: 25.11.2026, nach Musterbedingungen des GDV (siehe Quellen). Dein Vertrag kann längere Fristen vorsehen.',
+      fuss: 'Dein Vertrag kann längere Fristen vorsehen.',
     },
   ],
 };
@@ -711,7 +777,7 @@ export function grafikHtml(g) {
   } else if (g.typ === 'ablauf') {
     innen = `<ol class="grafik-ablauf">${g.schritte.map((s) => `<li><p class="grafik-schritt-titel">${esc(s.titel)}</p><p>${esc(s.text)}</p></li>`).join('')}</ol>`;
   }
-  return `<figure class="grafik grafik--${g.typ}"><figcaption class="grafik-titel">${esc(g.titel)}</figcaption>${innen}<p class="grafik-fuss">${esc(g.fuss)}</p></figure>`;
+  return `<figure class="grafik grafik--${g.typ}"><figcaption class="grafik-titel">${esc(g.titel)}</figcaption>${innen}${g.fuss ? `<p class="grafik-fuss">${esc(g.fuss)}</p>` : ''}</figure>`;
 }
 
 // Remark-Plugin: setzt die Grafiken einer Seite ans Ende des genannten Abschnitts.

@@ -98,15 +98,24 @@ export type FotoKey = keyof typeof fotos;
 
 // Feste Zuordnung Ratgeberseite -> Foto (Vorschlag aus foto-pool.md; Entscheidung Patrick 13.11.2026:
 // Zuordnung hier statt im Frontmatter). Benachbarte Seiten (reihenfolge) haben unterschiedliche Fotos.
+// Entscheidung Patrick 01.12.2026: Auf Ratgeberseiten nur Fotos mit Blick in die Kamera (keine Schreibtisch-Motive).
 export const fotoJeSeite: Record<string, FotoKey> = {
   'berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen': 'patrick-01-hoch',
   'berufsunfaehigkeit-zahnaerztin-berufsstart': 'patrick-04-hoch',
-  'berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen': 'schreibtisch-01-hoch',
+  'berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen': 'patrick-06-hoch',
   'berufsunfaehigkeit-teilweise-zahnaerzt-innen': 'patrick-02-hoch',
+  // Altersvorsorgedepot Überblick (28.11.2026): Motiv, das auf 21 bis 25 nicht vorkommt, anders als Nachbarn 14 (patrick-02) und 21 (patrick-06).
+  'altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen': 'kollege-01-hoch',
   'altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen': 'patrick-06-hoch',
   // Altersvorsorge Todesfall (28.11.2026): anderes Motiv als Seite 21.
   'altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen': 'patrick-04-hoch',
-  'krankengeld-luecke-zahnaerzt-innen': 'schreibtisch-02-hoch',
+  // Altersvorsorgedepot Förderung (28.11.2026): anders als 21 (patrick-06) und 24 (patrick-04), geschlossener Mund.
+  'altersvorsorgedepot-foerderung-zahnaerzt-innen': 'patrick-03-hoch',
+  // Depot neben dem Versorgungswerk (28.11.2026): anders als 21 (patrick-06), 22 (patrick-03) und 24 (patrick-04), nicht patrick-05 (ähnlich 04).
+  'altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen': 'patrick-07-hoch',
+  // Depot Auszahlungsplan oder Rente (28.11.2026): anders als 21 (patrick-06), 22 (patrick-03), 23 (schreibtisch-02) und 24 (patrick-04).
+  'altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen': 'patrick-02-hoch',
+  'krankengeld-luecke-zahnaerzt-innen': 'patrick-05-hoch',
   'pkv-oder-gkv-wechsel-zahnaerzt-innen': 'patrick-03-hoch',
   'krankentagegeld-praxisinhaber-zahnaerzt-innen': 'patrick-06-hoch',
   'pkv-im-alter-beitraege-zahnaerzt-innen': 'kollege-01-hoch',
@@ -114,28 +123,28 @@ export const fotoJeSeite: Record<string, FotoKey> = {
   'praxisinhalt-was-gehoert-hinein-zahnaerzt-innen': 'patrick-05-hoch',
   'praxisinhalt-versicherungssumme-unterversicherung-zahnaerzt-innen': 'patrick-07-hoch',
   'praxisausfall-oder-krankentagegeld-zahnaerzt-innen': 'patrick-03-hoch',
-  'praxisausfall-wann-zahlt-karenzzeit-leistungsdauer-zahnaerzt-innen': 'schreibtisch-01-hoch',
+  'praxisausfall-wann-zahlt-karenzzeit-leistungsdauer-zahnaerzt-innen': 'patrick-07-hoch',
   'praxisausfall-tagessatz-fixkosten-zahnaerzt-innen': 'patrick-01-hoch',
   // Rechtsschutz (17.11.2026): acht verschiedene Fotos; 70 und 78 teilen patrick-03 (nur acht Motive ohne Doppel 04/05 und 01/07).
   'rechtsschutz-welche-bausteine-zahnaerzt-innen': 'patrick-03-hoch',
   'rechtsschutz-oder-berufshaftpflicht-zahnaerzt-innen': 'kollege-01-hoch',
   'rechtsschutz-strafverfahren-zahnaerzt-innen': 'patrick-06-hoch',
-  'rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen': 'schreibtisch-02-hoch',
+  'rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen': 'patrick-05-hoch',
   'rechtsschutz-zahnarztpraxis-team-vermieter-vertraege': 'patrick-02-hoch',
-  'rechtsschutz-praxisgruendung-uebernahme-bag-zahnaerzt-innen': 'schreibtisch-01-hoch',
+  'rechtsschutz-praxisgruendung-uebernahme-bag-zahnaerzt-innen': 'patrick-07-hoch',
   'rechtsschutz-angestellte-zahnaerzt-innen': 'patrick-04-hoch',
   'rechtsschutz-kammer-berufsrecht-approbation-zahnaerzt-innen': 'patrick-01-hoch',
   'rechtsschutz-wartezeit-wechsel-nachhaftung-zahnaerzt-innen': 'patrick-03-hoch',
   // Cyber (18.11.2026): sechs verschiedene Motive, kein patrick-03 auf 80 (78 hat es), 04/05 und 01/07 nicht gemeinsam.
   'cyberversicherung-zahnarztpraxis-braucht-man-das': 'kollege-01-hoch',
-  'cyber-hackerangriff-zahnarztpraxis-erste-schritte-meldepflicht': 'schreibtisch-02-hoch',
+  'cyber-hackerangriff-zahnarztpraxis-erste-schritte-meldepflicht': 'patrick-05-hoch',
   'cyber-obliegenheiten-it-sicherheitsrichtlinie-zahnarztpraxis': 'patrick-06-hoch',
   'cyber-was-zahlt-nicht-loesegeld-bussgeld-zahnarztpraxis': 'patrick-02-hoch',
   'cyber-datenleck-haftung-patienten-zahnarztpraxis': 'patrick-04-hoch',
-  'cyber-betriebsunterbrechung-zahnarztpraxis-praxisausfall': 'schreibtisch-01-hoch',
+  'cyber-betriebsunterbrechung-zahnarztpraxis-praxisausfall': 'patrick-07-hoch',
   // Unfallversicherung (21.11.2026): fünf verschiedene Motive, 90 nicht kollege-01/schreibtisch-01 (Nachbarn 80, 85).
   'unfallversicherung-zahnaerzt-innen-braucht-man-das': 'patrick-03-hoch',
-  'unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen': 'schreibtisch-02-hoch',
+  'unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen': 'patrick-07-hoch',
   'unfallversicherung-gliedertaxe-hand-finger-zahnaerzt-innen': 'patrick-06-hoch',
   'unfallversicherung-nadelstich-infektion-zahnaerzt-innen': 'patrick-02-hoch',
   'unfallversicherung-fristen-invaliditaet-zahnaerzt-innen': 'patrick-05-hoch',

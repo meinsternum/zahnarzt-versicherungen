@@ -21,13 +21,13 @@ faq:
   - frage: "Reicht als Zahnärztin oder Zahnarzt die Berufshaftpflicht, oder brauche ich zusätzlich Rechtsschutz?"
     antwort: "Die beiden decken Verschiedenes ab. Schadenersatzansprüche nach einem Behandlungsfehlervorwurf sind zuerst ein Fall für die Berufshaftpflicht, sie wehrt unberechtigte Forderungen ab. Die Rechtsschutzversicherung trägt Kosten, wenn du selbst Rechte durchsetzt oder dich verteidigst, zum Beispiel im Arbeitsrecht, vor dem Sozialgericht, im Strafverfahren oder vor der Kammer."
   - frage: "Bin ich mit meinem Privat-Rechtsschutz auch in der eigenen Praxis versichert?"
-    antwort: "Nein. In den Musterbedingungen des Versicherungsverbands ist der Privat-Rechtsschutz ausdrücklich nicht für eine freiberufliche oder sonstige selbstständige Tätigkeit gedacht. Für die Praxis brauchst du einen eigenen Rechtsschutz für Selbstständige."
+    antwort: "Nein. In den Musterbedingungen des Versicherungsverbands, einer unverbindlichen Vorlage für die Versicherer, ist der Privat-Rechtsschutz ausdrücklich nicht für eine freiberufliche oder sonstige selbstständige Tätigkeit gedacht. Für die Praxis brauchst du einen eigenen Rechtsschutz für Selbstständige."
   - frage: "Welche Leistungsarten sind für Zahnärzt*innen mit eigener Praxis wichtig?"
     antwort: "Aus unserer Sicht vor allem Arbeits-Rechtsschutz auf Arbeitgeberseite, Vertrags-Rechtsschutz für die Praxis, Sozial-Rechtsschutz, Disziplinar- und Standes-Rechtsschutz und Straf-Rechtsschutz. Ob ein Spezial-Straf-Rechtsschutz dazukommt, entscheidest du gesondert."
   - frage: "Ist Streit mit Labor, Depot oder Patient*innen über Rechnungen automatisch versichert?"
     antwort: "Nicht automatisch. Dafür brauchst du Vertrags-Rechtsschutz für die Praxis. Die Musterbedingungen sehen ihn im Rechtsschutz für Selbstständige nicht vor. Verträge für Heilberufe enthalten ihn teils, je nach Vertrag nur für das Gerichtsverfahren."
   - frage: "Kann ich meinen Anwalt selbst wählen?"
-    antwort: "Ja. Im Gerichts- und Verwaltungsverfahren darfst du den Rechtsanwalt frei wählen (§ 127 Abs. 1 VVG). Die Bedingungen, die wir vergleichen, sehen die freie Anwaltswahl ebenfalls vor."
+    antwort: "Ja. Im Gerichts- und Verwaltungsverfahren darfst du deine Anwältin oder deinen Anwalt frei wählen, das schreibt das Gesetz vor. Die Bedingungen, die wir vergleichen, sehen die freie Anwaltswahl ebenfalls vor."
   - frage: "Gibt es Rechtsschutz, der Praxis, Privatleben und Verkehr in einem Vertrag bündelt?"
     antwort: "Ja. Es gibt Kombinationen für Selbstständige, die die Praxis, den privaten Bereich, eine nichtselbstständige Tätigkeit und den Verkehr in einem Vertrag zusammenfassen. Welche Leistungsarten genau enthalten sind, steht in den Bedingungen und im Versicherungsschein."
 verwandt:
@@ -52,50 +52,48 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-Wer eine Berufshaftpflicht hat, fragt sich schnell, wozu es noch Rechtsschutz braucht. Die Antwort ist einfach: Die beiden Verträge decken verschiedene Dinge ab. Die Berufshaftpflicht springt ein, wenn jemand Schadenersatz von dir will. Die Rechtsschutzversicherung trägt Kosten, wenn du selbst dein Recht durchsetzt oder dich verteidigen musst. Welche Bausteine du dafür brauchst, hängt davon ab, wo du gerade stehst: in der Assistenzzeit, kurz vor der Gründung oder mit eigener Zahnarztpraxis.
+„Ich habe doch eine Berufshaftpflicht, wozu brauche ich dann noch Rechtsschutz?“ Weil die beiden Verträge für verschiedene Dinge zahlen. Die Berufshaftpflicht springt ein, wenn jemand Schadenersatz von dir will. Die Rechtsschutzversicherung trägt die Kosten, wenn du selbst dein Recht durchsetzt oder dich verteidigen musst. Hier erklären wir, aus welchen Bausteinen sich ein Rechtsschutz zusammensetzt und welche davon du brauchst: in der Assistenzzeit, kurz vor der Gründung oder mit eigener Zahnarztpraxis.
 
 ## Welche Bereiche kann eine Rechtsschutzversicherung abdecken?
 
-Eine Rechtsschutzversicherung ist in Bereiche aufgeteilt, die du einzeln versicherst. Die Musterbedingungen des Versicherungsverbands nennen unter anderem den Privat-Rechtsschutz, den Berufs-Rechtsschutz für eine nichtselbstständige Tätigkeit, den Rechtsschutz für Selbstständige oder Firmen, den Verkehrs-Rechtsschutz und den Wohnungs- und Grundstücks-Rechtsschutz.
+Eine Rechtsschutzversicherung ist in Bereiche aufgeteilt, die du einzeln versicherst. Als Orientierung dienen die Musterbedingungen des Versicherungsverbands, eine unverbindliche Vorlage, an der sich die Versicherer ausrichten. Dein Vertrag kann davon abweichen. Die Musterbedingungen nennen unter anderem diese Bereiche:
 
-Für Zahnärzt\*innen heißt das:
+- **Privat-Rechtsschutz:** Streit im privaten Alltag. Eine freiberufliche oder selbstständige Tätigkeit ist hier ausdrücklich nicht versichert.
+- **Berufs-Rechtsschutz für Angestellte:** Streit aus deinem Arbeitsverhältnis, etwa mit der Praxisinhaberin oder dem MVZ.
+- **Rechtsschutz für Selbstständige oder Firmen:** deine selbstständige Tätigkeit, also die eigene Zahnarztpraxis, so wie sie im Versicherungsschein bezeichnet ist. Der Versicherungsschein ist das Dokument, in dem steht, was du genau versichert hast.
+- **Verkehrs-Rechtsschutz:** wenn du ein Fahrzeug fährst, hältst oder besitzt.
+- **Wohnungs- und Grundstücks-Rechtsschutz:** Streit aus Miete oder Eigentum. In einem Vertrag für Zahnarztpraxen sind zum Beispiel selbst genutzte Räume versichert, wenn sie im Versicherungsschein bezeichnet sind.
 
-- **Privat:** Streit im privaten Alltag. Eine freiberufliche oder selbstständige Tätigkeit ist hier ausdrücklich nicht versichert.
-- **Beruf in Anstellung:** Streit aus deinem Arbeitsverhältnis, etwa mit der Praxisinhaberin oder dem MVZ.
-- **Praxis:** deine im Versicherungsschein bezeichnete selbstständige Tätigkeit, also die eigene Zahnarztpraxis.
-- **Verkehr:** wenn du ein Fahrzeug fährst, hältst oder besitzt.
-- **Immobilie:** Streit aus Miete oder Eigentum. In einem Vertrag für Zahnarztpraxen sind zum Beispiel selbst genutzte Räume versichert, wenn sie im Versicherungsschein bezeichnet sind.
-
-Wichtig ist an der Stelle: Der Privat-Rechtsschutz reicht nicht in die Praxis hinein. Wer niedergelassen ist, braucht dafür einen eigenen Baustein.
+Wichtig ist an der Stelle: Der Privat-Rechtsschutz reicht nicht in die Praxis hinein. Mit eigener Praxis brauchst du dafür einen eigenen Baustein.
 
 ## Welche Leistungsarten zählen für Zahnärzt\*innen?
 
-Innerhalb jedes Bereichs legen die Leistungsarten fest, für welche Rechtsgebiete gezahlt wird. Für Zahnärzt\*innen zählen vor allem diese:
+Innerhalb jedes Bereichs legen die Leistungsarten fest, für welche Art von Streit die Versicherung zahlt, zum Beispiel für Streit ums Arbeitsverhältnis oder für ein Strafverfahren. Für Zahnärzt\*innen zählen vor allem diese:
 
-- **Arbeits-Rechtsschutz:** Mit eigener Praxis streitest du mit deinem Team, etwa mit einer ZFA über eine Kündigung. In Anstellung streitest du mit deinem Arbeitgeber. Mehr dazu auf den Seiten [Rechtsschutz für die Zahnarztpraxis](/ratgeber/rechtsschutz-zahnarztpraxis-team-vermieter-vertraege) und [Rechtsschutz für angestellte Zahnärzt\*innen](/ratgeber/rechtsschutz-angestellte-zahnaerzt-innen).
+- **Arbeits-Rechtsschutz:** Mit eigener Praxis streitest du mit deinem Team, etwa mit einer ZFA über eine Kündigung. In Anstellung streitest du mit deinem Arbeitgeber. Beides erklären wir bei [Rechtsschutz für die Zahnarztpraxis](/ratgeber/rechtsschutz-zahnarztpraxis-team-vermieter-vertraege) und [Rechtsschutz für angestellte Zahnärzt\*innen](/ratgeber/rechtsschutz-angestellte-zahnaerzt-innen).
 - **Vertrags-Rechtsschutz für die Praxis:** Streit mit Labor, Depot, Lieferanten oder Patient\*innen über eine Rechnung. Die Musterbedingungen sehen ihn im Rechtsschutz für Selbstständige nicht vor. Verträge für Heilberufe enthalten ihn teils, je nach Vertrag nur für das Gerichtsverfahren.
-- **Sozial-Rechtsschutz:** Streit vor dem Sozialgericht, in den Musterbedingungen erst ab dem Gerichtsverfahren, je nach Vertrag auch im Widerspruchsverfahren davor. Bei Streit mit der KZV kommt am ehesten der Sozial-Rechtsschutz in Betracht. Einige Verträge regeln Regresse der „Kassenärztlichen Vereinigung“ ausdrücklich, die KZV nennt keiner der Verträge, die wir vergleichen. Was das bedeutet, steht auf der Seite [Rechtsschutz bei Streit mit der KZV](/ratgeber/rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen).
+- **Sozial-Rechtsschutz:** Streit vor dem Sozialgericht. In den Musterbedingungen gilt er erst ab dem Gerichtsverfahren, je nach Vertrag auch schon im Widerspruchsverfahren davor, wenn du dich also gegen einen Bescheid wehrst, bevor es vor Gericht geht. Bei Streit mit der KZV kommt am ehesten der Sozial-Rechtsschutz in Betracht. Einige Verträge regeln Regresse der „Kassenärztlichen Vereinigung“ ausdrücklich, also Rückforderungen. Die KZV nennt keiner der Verträge, die wir vergleichen. Was das bedeutet, erklären wir bei [Rechtsschutz bei Streit mit der KZV](/ratgeber/rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen).
 - **Verwaltungs-Rechtsschutz:** Streit mit Behörden. In den Musterbedingungen nur in Verkehrssachen, in Verträgen für Selbstständige je nach Vertrag auch für die berufliche Tätigkeit.
-- **Disziplinar- und Standes-Rechtsschutz:** Verteidigung in berufsrechtlichen Verfahren. Die Musterbedingungen nennen Ärzte ausdrücklich als Beispiel für freie Berufe mit Standesrecht. Was das für Zahnärzt\*innen bedeutet, steht auf der Seite [Kammer, Berufsgericht, Approbation](/ratgeber/rechtsschutz-kammer-berufsrecht-approbation-zahnaerzt-innen).
-- **Straf-Rechtsschutz:** Verteidigung gegen den Vorwurf eines Vergehens, das vorsätzlich und fahrlässig strafbar ist, wenn dir Fahrlässigkeit vorgeworfen wird. Wird dir Vorsatz vorgeworfen, zahlt der Grundschutz erst rückwirkend, wenn du nicht wegen Vorsatz verurteilt wirst. Für Vergehen, die nur vorsätzlich begangen werden können, brauchst du je nach Vertrag einen erweiterten Straf-Rechtsschutz oder den Spezial-Straf-Rechtsschutz als eigenen Baustein. Den Unterschied erklärt die Seite [Strafverfahren gegen Zahnärzt\*innen](/ratgeber/rechtsschutz-strafverfahren-zahnaerzt-innen).
+- **Disziplinar- und Standes-Rechtsschutz:** deine Verteidigung in berufsrechtlichen Verfahren. Die Musterbedingungen nennen Ärzte ausdrücklich als Beispiel für freie Berufe mit Standesrecht. Was das für Zahnärzt\*innen bedeutet, erklären wir bei [Kammer, Berufsgericht, Approbation](/ratgeber/rechtsschutz-kammer-berufsrecht-approbation-zahnaerzt-innen).
+- **Straf-Rechtsschutz:** deine Verteidigung, wenn dir ein Vergehen vorgeworfen wird, also eine der weniger schweren Straftaten. Der Grundschutz zahlt, wenn das Vergehen vorsätzlich und fahrlässig strafbar ist und dir Fahrlässigkeit vorgeworfen wird, also Unachtsamkeit. Wird dir Vorsatz vorgeworfen, also bewusstes Handeln, zahlt er erst rückwirkend, wenn du nicht wegen Vorsatz verurteilt wirst. Für Vergehen, die nur vorsätzlich begangen werden können, brauchst du je nach Vertrag einen erweiterten Straf-Rechtsschutz oder den Spezial-Straf-Rechtsschutz als eigenen Baustein. Den Unterschied erklären wir bei [Strafverfahren gegen Zahnärzt\*innen](/ratgeber/rechtsschutz-strafverfahren-zahnaerzt-innen).
 
-Was die Versicherung im Fall zahlt, ist in den Musterbedingungen beschrieben: unter anderem deinen Anwalt, die Gerichtskosten einschließlich der vom Gericht herangezogenen Zeugen und Sachverständigen und die Kosten der Gegenseite, wenn ein Gericht dich zur Erstattung verpflichtet. Den Anwalt darfst du im Gerichts- und Verwaltungsverfahren frei wählen (§ 127 Abs. 1 VVG).
+Was die Versicherung im Fall zahlt, beschreiben die Musterbedingungen: unter anderem deine Anwältin oder deinen Anwalt, die Gerichtskosten einschließlich der Zeugen und Sachverständigen, die das Gericht hinzuzieht, und die Kosten der Gegenseite, wenn ein Gericht dich zur Erstattung verpflichtet. Im Gerichts- und Verwaltungsverfahren darfst du deine Anwältin oder deinen Anwalt frei wählen, das schreibt das Gesetz vor.
 
 ## Welche Bausteine passen in welcher Berufsphase?
 
 Kurz gesagt: Der Bedarf wächst mit der Verantwortung. In der Assistenzzeit geht es um dein eigenes Arbeitsverhältnis, mit eigener Praxis um ein ganzes Unternehmen.
 
-**Assistenzzeit und Anstellung:** Hier passen Privat- und Berufs-Rechtsschutz. Es gibt Verträge, die angestellte Zahnärzt\*innen ausdrücklich als Zielgruppe nennen. Ein solcher Vertrag schließt zum Beispiel die Vorbereitung auf die eigene Niederlassung einschließlich eines Praxiskaufs für längstens 24 Monate ein. Der Wortlaut spricht dabei von einer Tätigkeit als Arzt, lass dir bestätigen, dass das für die zahnärztliche Niederlassung gilt.
+**Assistenzzeit und Anstellung:** Hier passen Privat- und Berufs-Rechtsschutz. Es gibt Verträge, die angestellte Zahnärzt\*innen ausdrücklich als Zielgruppe nennen. Ein solcher Vertrag schließt zum Beispiel die Vorbereitung auf die eigene Niederlassung einschließlich eines Praxiskaufs für längstens 24 Monate ein. Der Wortlaut spricht dabei von einer Tätigkeit als Arzt. Lass dir bestätigen, dass das auch für die zahnärztliche Niederlassung gilt.
 
-**Gründung und Übernahme:** In den Musterbedingungen ist im Privat- und Berufs-Rechtsschutz nichts versichert, was mit einer geplanten selbstständigen Tätigkeit zusammenhängt. Streit um Praxismiete oder Kaufvertrag fällt also nicht automatisch unter deinen bisherigen Vertrag. Dazu kommen Wartezeiten. Wann der Rechtsschutz deshalb stehen sollte, steht auf der Seite [Praxisgründung, Übernahme, BAG](/ratgeber/rechtsschutz-praxisgruendung-uebernahme-bag-zahnaerzt-innen).
+**Gründung und Übernahme:** In den Musterbedingungen ist im Privat- und Berufs-Rechtsschutz nichts versichert, was mit einer geplanten selbstständigen Tätigkeit zusammenhängt. Streit um Praxismiete oder Kaufvertrag fällt also nicht automatisch unter deinen bisherigen Vertrag. Dazu kommen Wartezeiten: eine Zeit nach Vertragsbeginn, in der ein neuer Streit noch nicht versichert ist. Wann der Rechtsschutz deshalb stehen sollte, erklären wir bei [Praxisgründung, Übernahme, BAG](/ratgeber/rechtsschutz-praxisgruendung-uebernahme-bag-zahnaerzt-innen).
 
-**Eigene Praxis:** Jetzt kommt der Rechtsschutz für Selbstständige dazu. Es gibt Kombinationen, die Praxis, Privatbereich, Arbeitnehmertätigkeit und Verkehr in einem Vertrag bündeln. In einem Vertrag für Zahnarztpraxen richtet sich der Beitrag auch für den Rechtsschutz nach der Zahl der Behandlungsstühle. Der Spezial-Straf-Rechtsschutz ist dort ein eigener Baustein, der nur gilt, wenn er im Versicherungsschein steht.
+**Eigene Praxis:** Jetzt kommt der Rechtsschutz für Selbstständige dazu. Es gibt Kombinationen, die Praxis, Privatbereich, Arbeitnehmertätigkeit und Verkehr in einem Vertrag bündeln. In einem Vertrag für Zahnarztpraxen richtet sich der Beitrag zum Beispiel auch für den Rechtsschutz nach der Zahl der Behandlungsstühle. Der Spezial-Straf-Rechtsschutz ist dort ein eigener Baustein, der nur gilt, wenn er im Versicherungsschein steht.
 
-Fiktives Beispiel: Eine Zahnärztin ist als Assistentin angestellt und hat Privat- und Berufs-Rechtsschutz. Sie plant, in einem Jahr eine Praxis zu übernehmen. Für Streit mit ihrem jetzigen Arbeitgeber ist sie versichert. Für Verhandlungen über Praxismiete und Kaufvertrag braucht sie rechtzeitig einen Baustein, der die geplante Selbstständigkeit einschließt.
+**Fiktives Beispiel:** Eine Zahnärztin ist als Assistentin angestellt und hat Privat- und Berufs-Rechtsschutz. Sie plant, in einem Jahr eine Praxis zu übernehmen. Für Streit mit ihrem jetzigen Arbeitgeber ist sie versichert. Für Verhandlungen über Praxismiete und Kaufvertrag braucht sie rechtzeitig einen Baustein, der die geplante Selbstständigkeit einschließt.
 
 ## Was deckt keine Rechtsschutzversicherung ab?
 
-Die wichtigste Grenze für Zahnärzt\*innen: Die Abwehr von Schadenersatzansprüchen ist in der Regel ausgeschlossen, außer der Anspruch beruht auf einer Vertragsverletzung. Mehrere Bedingungen verweisen dafür ausdrücklich auf die Haftpflichtversicherung, und einige Verträge für Heilberufe stellen klar, dass die Berufshaftpflicht vorgeht. Wirft dir eine Patientin einen Behandlungsfehler vor und verlangt Geld, ist das deshalb zuerst ein Fall für die Berufshaftpflicht. Die Abgrenzung im Einzelnen steht auf der Seite [Rechtsschutz oder Berufshaftpflicht](/ratgeber/rechtsschutz-oder-berufshaftpflicht-zahnaerzt-innen).
+Die wichtigste Grenze für Zahnärzt\*innen: Die Abwehr von Schadenersatzansprüchen ist in der Regel ausgeschlossen, außer der Anspruch beruht auf einer Vertragsverletzung. Mehrere Bedingungen verweisen dafür ausdrücklich auf die Haftpflichtversicherung, und einige Verträge für Heilberufe stellen klar, dass die Berufshaftpflicht vorgeht. Wirft dir eine Patientin einen Behandlungsfehler vor und verlangt Geld, ist das deshalb zuerst ein Fall für die Berufshaftpflicht. Die Abgrenzung im Einzelnen erklären wir bei [Rechtsschutz oder Berufshaftpflicht](/ratgeber/rechtsschutz-oder-berufshaftpflicht-zahnaerzt-innen).
 
 Außerdem schließen die Bedingungen, die wir vergleichen, in der Regel aus:
 
@@ -104,7 +102,7 @@ Außerdem schließen die Bedingungen, die wir vergleichen, in der Regel aus:
 - dein eigenes Insolvenzverfahren,
 - Fälle, die mit einer vorsätzlichen Straftat zusammenhängen. Wird das erst später bekannt, musst du nach den Musterbedingungen die Leistungen zurückzahlen.
 
-In der Regel ist auch Streit unter Personen ausgeschlossen, die im selben Vertrag versichert sind. Einige Verträge nennen ausdrücklich Partner\*innen einer Praxisgemeinschaft oder Gesellschaft, auch nach deren Ende. Und Fälle, die vor Vertragsbeginn oder in der Wartezeit eintreten, sind nicht versichert, siehe [Wartezeit, Wechsel, Nachhaftung](/ratgeber/rechtsschutz-wartezeit-wechsel-nachhaftung-zahnaerzt-innen).
+In der Regel ist auch Streit unter Personen ausgeschlossen, die im selben Vertrag versichert sind. Einige Verträge nennen ausdrücklich Partner\*innen einer Praxisgemeinschaft oder Gesellschaft, auch nach deren Ende. Und Fälle, die vor Vertragsbeginn oder in der Wartezeit eintreten, sind nicht versichert. Was daraus für einen Wechsel folgt, erklären wir bei [Wartezeit, Wechsel, Nachhaftung](/ratgeber/rechtsschutz-wartezeit-wechsel-nachhaftung-zahnaerzt-innen).
 
 ## Worauf du achten kannst
 
@@ -117,10 +115,10 @@ In der Regel ist auch Streit unter Personen ausgeschlossen, die im selben Vertra
 
 ## Unsere Einschätzung
 
-Aus unserer Sicht ist Rechtsschutz für Zahnärzt\*innen kein Ersatz für die Berufshaftpflicht, sondern die Ergänzung für alles, was die Haftpflicht nicht trägt. Wir empfehlen, den Vertrag an der Berufsphase auszurichten und vor einer Gründung rechtzeitig umzustellen, weil Wartezeiten und Vorvertraglichkeit sonst eine Lücke reißen können. Mit eigener Praxis sehen wir Arbeits-, Vertrags-, Sozial-, Standes- und Straf-Rechtsschutz als Kern, den Spezial-Straf-Rechtsschutz besprechen wir gesondert mit dir.
+Aus unserer Sicht ist Rechtsschutz für Zahnärzt\*innen kein Ersatz für die Berufshaftpflicht, sondern die Ergänzung für alles, was die Haftpflicht nicht trägt. Wir empfehlen, den Vertrag an der Berufsphase auszurichten und vor einer Gründung rechtzeitig umzustellen. Sonst können Wartezeiten und Fälle, deren Auslöser vor Vertragsbeginn liegt, eine Lücke reißen. Mit eigener Praxis sehen wir Arbeits-, Vertrags-, Sozial-, Standes- und Straf-Rechtsschutz als Kern. Den Spezial-Straf-Rechtsschutz besprechen wir gesondert mit dir.
 
 ## Was du mitnehmen kannst
 
 Nimm deinen Versicherungsschein und prüfe drei Dinge: welche Bereiche versichert sind, welche Leistungsarten darin stehen und ob die Praxis ausdrücklich genannt ist. Wenn du gerade angestellt bist und eine Niederlassung planst, schau zusätzlich, ab wann die Selbstständigkeit versichert ist. Ein Gespräch ist sinnvoll, wenn du vor einem Wechsel der Berufsphase stehst oder unsicher bist, ob dein Vertrag die Praxis überhaupt abdeckt.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 17.11.2026. Grundlagen sind Gesetz, Verbandsmuster und Versicherungsbedingungen (siehe Quellen mit dem jeweiligen Stand, älteste Fassung 01.05.2024). Verträge unterscheiden sich, maßgeblich sind deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 17.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*

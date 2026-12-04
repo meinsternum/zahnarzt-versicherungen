@@ -1,7 +1,7 @@
 ---
 frage: "Reicht das Versorgungswerk im Alter für Zahnärzt*innen?"
 titel: "Reicht das Versorgungswerk im Alter für Zahnärzt*innen?"
-kurzantwort: "Aus unserer Erfahrung für viele Zahnärzt*innen nicht ganz. In Westfalen-Lippe und Niedersachsen orientiert sich der Pflichtbeitrag am Höchstbeitrag der gesetzlichen Rentenversicherung. Wer mehr verdient, sichert dort nur einen Teil seines Einkommens ab. Ob eine Lücke entsteht, hängt von deinem Bedarf ab."
+kurzantwort: "Aus unserer Erfahrung für viele Zahnärzt*innen nicht ganz. Beispielsweise in Westfalen-Lippe und Niedersachsen orientiert sich der Pflichtbeitrag am Höchstbeitrag der gesetzlichen Rentenversicherung. Wer mehr verdient, sichert dort nur einen Teil seines Einkommens ab. Ob eine Lücke entsteht, hängt von deinem Bedarf ab."
 metaDescription: "Wie bei Zahnärzt*innen trotz Versorgungswerk eine Rentenlücke entsteht: Beitragsgrenze, Anpassung, Inflation. Mit Satzungsbeispielen und fiktiver Rechnung."
 status: freigegeben
 stand: "2026-11-16"
@@ -24,15 +24,15 @@ quellen:
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html"
 faq:
   - frage: "Wie hoch ist der Beitrag zum Versorgungswerk?"
-    antwort: "Das regelt deine Satzung. In Westfalen-Lippe entspricht die allgemeine Pflichtabgabe dem Höchstbeitrag zur gesetzlichen Rentenversicherung (§ 14), in Niedersachsen dem Beitrag eines Angestellten über der Beitragsbemessungsgrenze (§ 23 Abs. 2). 2026 sind das 18,6 Prozent von 101.400 Euro, also 18.860,40 Euro im Jahr."
+    antwort: "Das regelt deine Satzung. Beispielsweise in Westfalen-Lippe entspricht die allgemeine Pflichtabgabe dem Höchstbeitrag zur gesetzlichen Rentenversicherung, in Niedersachsen dem Beitrag für Angestellte mit Einkommen über der Beitragsbemessungsgrenze. 2026 sind das 18,6 Prozent von 101.400 Euro, also 18.860,40 Euro im Jahr."
   - frage: "Wann bekomme ich die Altersrente?"
-    antwort: "In Westfalen-Lippe ab dem Monat nach dem 67. Geburtstag, vorgezogen und dauerhaft gekürzt ab 62 (§§ 37, 38). Für ältere Mitglieder gelten Übergangsregeln. In Niedersachsen hängt das Rentenalter vom Jahrgang ab (§ 14)."
+    antwort: "Beispielsweise in Westfalen-Lippe ab dem Monat nach dem 67. Geburtstag, vorgezogen und dauerhaft gekürzt ab 62. Für ältere Mitglieder gelten Übergangsregeln. In Niedersachsen hängt das Rentenalter vom Jahrgang ab. Maßgeblich ist die Satzung deines Versorgungswerks."
   - frage: "Wird meine Rente aus dem Versorgungswerk an die Preise angepasst?"
-    antwort: "Nicht automatisch. In Westfalen-Lippe und Niedersachsen beschließt die Kammerversammlung über Anpassungen oder Verbesserungen, mit Genehmigung der Aufsicht. Einen festen Anspruch auf eine bestimmte Anpassung sehen die Regelungen dazu nicht vor."
+    antwort: "Nicht automatisch. Beispielsweise in Westfalen-Lippe und Niedersachsen beschließt die Kammerversammlung über Anpassungen oder Verbesserungen, und die Aufsicht muss sie genehmigen. Einen festen Anspruch auf eine bestimmte Anpassung sehen diese Regelungen nicht vor."
   - frage: "Kann ich mehr einzahlen als den Pflichtbeitrag?"
-    antwort: "Ja, mit Grenzen. In Westfalen-Lippe dürfen freiwillige und Pflichtbeiträge zusammen das 2,5-Fache der Pflichtabgabe nicht übersteigen (§ 18 Abs. 4, § 19 Abs. 3). In Niedersachsen sind Zuzahlungen bis zum 30-Fachen eines Monatsbeitrags im Jahr möglich (§ 22 Abs. 1)."
+    antwort: "Ja, mit Grenzen. Beispielsweise in Westfalen-Lippe dürfen freiwillige und Pflichtbeiträge zusammen das 2,5-Fache der Pflichtabgabe nicht übersteigen. In Niedersachsen sind Zuzahlungen bis zum 30-Fachen eines Monatsbeitrags im Jahr möglich."
   - frage: "Wie finde ich heraus, wie hoch meine Rente wird?"
-    antwort: "Frag dein Versorgungswerk nach der Rente, die dir nach heutigem Stand zu welchem Zeitpunkt zustünde, und ob dabei weitere Beiträge unterstellt sind. Aus der Satzung allein lässt sich kein Betrag ablesen."
+    antwort: "Frag dein Versorgungswerk, welche Rente dir nach heutigem Stand zu welchem Zeitpunkt zustünde und ob dabei weitere Beiträge unterstellt sind. Aus der Satzung allein lässt sich kein Betrag ablesen."
   - frage: "Wie groß ist meine Rentenlücke?"
     antwort: "Das ist deine eigene Rechnung: Bedarf im Ruhestand in heutigen Preisen minus die erwarteten Renten. Rechne zwei Fälle, mit und ohne Anpassung der Rente an die Preise."
 verwandt:
@@ -41,6 +41,8 @@ verwandt:
   - pkv-oder-gkv-wechsel-zahnaerzt-innen
   - pkv-im-alter-beitraege-zahnaerzt-innen
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen
+  - altersvorsorgedepot-foerderung-zahnaerzt-innen
+  - altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen
 hinweise:
   - nach: "Woran knüpft dein Beitrag an?"
     art: einschaetzen
@@ -55,25 +57,34 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Ich zahle doch den Höchstbeitrag ins Versorgungswerk, das wird schon reichen.“ Vielleicht. Als Zahnärztin oder Zahnarzt bist du in der Regel Pflichtmitglied deiner Kammer und damit im Versorgungswerk, das dir im Alter eine lebenslange Rente zahlt. Ob sie zu deinem Bedarf passt, steht in keiner Satzung. Diese Seite zeigt, woran Beitrag und Rente anknüpfen und wie du eine Lücke selbst nachrechnest.
+„Ich zahle doch den Höchstbeitrag ins Versorgungswerk, das wird schon reichen.“ Vielleicht. Als Zahnärztin oder Zahnarzt bist du in der Regel Pflichtmitglied deiner Kammer und damit im Versorgungswerk, das dir im Alter eine lebenslange Rente zahlt. Ob sie zu deinem Bedarf passt, steht in keiner Satzung. Hier erklären wir, woran Beitrag und Rente anknüpfen und wie du eine Lücke selbst nachrechnest. Als Beispiele nehmen wir die Satzungen aus Westfalen-Lippe und Niedersachsen.
 
 ## Was zahlt das Versorgungswerk im Alter?
 
-Eine lebenslange Altersrente, deren Höhe von deinen Beiträgen abhängt. Zwei Beispiele: In Westfalen-Lippe gibt es die Rente ab dem Monat nach dem 67. Geburtstag (Satzung § 37), für ältere Jahrgänge gelten andere Altersgrenzen (§ 69 Abs. 5). Vorgezogen geht es auf Antrag ab 62, dann dauerhaft gekürzt (§ 38), für Mitglieder seit vor 2012 schon ab 60 (§ 69 Abs. 2). Die Rente ergibt sich aus Anwartschaften, die du mit jedem Beitrag erwirbst. Die Rentenbemessungsgrundlage dafür legt die Kammerversammlung jährlich fest (§ 51 Abs. 5).
+Eine lebenslange Altersrente, deren Höhe von deinen Beiträgen abhängt. Wann sie beginnt und wie sie berechnet wird, steht in der Satzung deines Versorgungswerks.
 
-In Niedersachsen hängt das Rentenalter vom Jahrgang ab, vorgezogen frühestens ab 60, bei Mitgliedschaft ab 2012 frühestens ab 62 (ABH § 14). Für Beiträge ab 2019 rechnet die Satzung mit Beitragssumme, Rentenfaktor und Generationenfaktor (§ 15c).
+**Beispiel Westfalen-Lippe.** Die Rente gibt es ab dem Monat nach dem 67. Geburtstag, für ältere Jahrgänge gelten andere Altersgrenzen. Auf Antrag kannst du ab 62 in Rente gehen, dann wird sie dauerhaft gekürzt. Bist du schon vor 2012 Mitglied geworden, geht das bereits ab 60. Mit jedem Beitrag erwirbst du Anwartschaften, also Ansprüche auf einen Teil deiner späteren Rente. Aus ihnen ergibt sich die Rente. Den Rechenwert dafür, die Rentenbemessungsgrundlage, legt die Kammerversammlung jedes Jahr fest. Das ist die gewählte Vertretung der Mitglieder deiner Zahnärztekammer.
+
+**Beispiel Niedersachsen.** Das Rentenalter hängt von deinem Jahrgang ab. Vorgezogen geht es frühestens ab 60. Bist du ab 2012 Mitglied geworden, frühestens ab 62. Für Beiträge ab 2019 rechnet die Satzung mit einer eigenen Formel aus Beitragssumme, Rentenfaktor und Generationenfaktor.
 
 Einen Betrag in Euro kannst du der Satzung nicht entnehmen. Die verlässlichste Zahl bekommst du direkt von deinem Versorgungswerk.
 
 ## Woran knüpft dein Beitrag an?
 
-An die gesetzliche Rentenversicherung. In Westfalen-Lippe entspricht die Pflichtabgabe dem Höchstbeitrag zur gesetzlichen Rentenversicherung und ändert sich mit ihm (§ 14). Niedergelassene können auf Antrag ihre tatsächlichen Einkünfte zugrunde legen lassen, wenn sie darunter liegen (§ 15), Angestellte unter der Grenze zahlen den Betrag, der sonst an die Rentenversicherung ginge (§ 16). In Niedersachsen entspricht der Beitrag dem eines Angestellten mit Einkommen über der Beitragsbemessungsgrenze (§ 23 Abs. 2), Selbstständige mit geringeren Einkünften können eine Ermäßigung beantragen, dann sinkt auch die Rente (§ 26).
+An die gesetzliche Rentenversicherung, genauer an ihre Beitragsbemessungsgrenze. Das ist die Einkommensgrenze, bis zu der Rentenbeiträge berechnet werden. Für das Einkommen darüber fällt kein Beitrag mehr an.
 
 2026 liegt die Beitragsbemessungsgrenze bei 101.400 Euro im Jahr, der Beitragssatz bei 18,6 Prozent. Daraus ergibt sich ein Höchstbeitrag von 18.860,40 Euro im Jahr. Die Werte ändern sich jedes Jahr.
 
+**Beispiel Westfalen-Lippe.** Die Pflichtabgabe entspricht dem Höchstbeitrag zur gesetzlichen Rentenversicherung und ändert sich mit ihm. Mit eigener Praxis kannst du beantragen, dass deine tatsächlichen Einkünfte zugrunde gelegt werden, wenn sie darunter liegen. Bist du angestellt und verdienst weniger als die Grenze, zahlst du den Betrag, der sonst an die Rentenversicherung ginge.
+
+**Beispiel Niedersachsen.** Der Beitrag entspricht dem Beitrag für Angestellte mit Einkommen über der Beitragsbemessungsgrenze. Mit eigener Praxis und geringeren Einkünften kannst du eine Ermäßigung beantragen. Dann sinkt auch die Rente.
+
 Für die Praxis heißt das: Verdienst du mehr als die Beitragsbemessungsgrenze, steigt dein Pflichtbeitrag nicht mit, und damit auch nicht deine Rente. Je weiter dein Einkommen darüber liegt, desto kleiner ist der Teil, den das Versorgungswerk im Alter abbildet. Gerade bei niedergelassenen Zahnärzt\*innen ist das aus unserer Erfahrung der Kern der Rentenlücke.
 
-Freiwillige Zahlungen sind möglich, mit Grenzen: In Westfalen-Lippe dürfen Pflicht- und freiwillige Beiträge zusammen das 2,5-Fache der Pflichtabgabe nicht übersteigen, laufende Höherversicherung kannst du bis zum 62. Geburtstag beantragen, mit ärztlichem Gesundheitszeugnis auf eigene Kosten (§§ 18, 19). Einmalzahlungen gehen ohne Gesundheitsprüfung, bleiben aber unberücksichtigt, wenn du innerhalb von drei Jahren berufsunfähig wirst oder stirbst (§ 18 Abs. 2). In Niedersachsen sind im Jahr bis zum 30-Fachen eines Monatsbeitrags möglich, aus Zuzahlungen entsteht aber kein Anspruch bei Berufsunfähigkeit oder Tod innerhalb von 36 Monaten (§ 22).
+Freiwillig mehr einzahlen kannst du auch, aber mit Grenzen:
+
+- **Westfalen-Lippe:** Pflicht- und freiwillige Beiträge zusammen dürfen das 2,5-Fache der Pflichtabgabe nicht übersteigen. Eine laufende Höherversicherung, also regelmäßige Zusatzbeiträge, kannst du bis zum 62. Geburtstag beantragen. Dafür brauchst du ein ärztliches Gesundheitszeugnis, das du selbst bezahlst. Einmalzahlungen gehen ohne Gesundheitsprüfung, zählen aber nicht, wenn du innerhalb von drei Jahren berufsunfähig wirst oder stirbst.
+- **Niedersachsen:** Im Jahr sind Zuzahlungen bis zum 30-Fachen eines Monatsbeitrags möglich. Wirst du innerhalb von 36 Monaten berufsunfähig oder stirbst du, entsteht aus diesen Zuzahlungen kein Anspruch.
 
 ## Wie entsteht eine Rentenlücke?
 
@@ -81,15 +92,19 @@ Die Rentenlücke ist eine Rechengröße: dein Bedarf im Ruhestand minus die Rent
 
 1. **Dein Bedarf:** Lebensstil, Verpflichtungen, Wohnsituation. Eine allgemeine Zahl gibt es nicht.
 2. **Die Beitragsgrenze:** Über der Beitragsbemessungsgrenze wächst die Rente nicht mehr mit deinem Einkommen.
-3. **Die Preise:** Eine Rente, die in Euro gleich bleibt, kauft später weniger. Das Statistische Bundesamt meldet für 2025 eine Inflationsrate von 2,2 Prozent und für Oktober 2026 von 2,8 Prozent. Das sind Messwerte, keine Prognose.
+3. **Die Preise:** Eine Rente, die in Euro gleich bleibt, kauft später weniger. Das Statistische Bundesamt meldet für 2025 eine Inflationsrate, also einen Anstieg der Verbraucherpreise, von 2,2 Prozent und für Oktober 2026 von 2,8 Prozent. Das sind gemessene Werte. Wie sich die Preise künftig entwickeln, sagen sie nicht.
 
 ## Wird die Rente angepasst?
 
-Nicht nach einer festen Formel. In Westfalen-Lippe beschließt die Kammerversammlung über die Anpassung der Anwartschaften und laufenden Renten, mit Genehmigung der Aufsichtsbehörde (§§ 3, 7). Reichen die Rücklagen bei einem Fehlbetrag nicht, kann sie auch Beiträge erhöhen oder Leistungen herabsetzen (§ 6 Abs. 4). In Niedersachsen beschließt die Kammerversammlung über die Verwendung der Überschüsse, die nur zur Verbesserung der Leistungen und zur Auffüllung der Deckungsrückstellung dienen dürfen (§§ 3, 33). Einen festen Anspruch auf eine bestimmte Anpassung sehen diese Regelungen nicht vor. Welche Anpassungen zuletzt beschlossen wurden, erfährst du bei deinem Versorgungswerk.
+Nicht nach einer festen Formel. Beispielsweise in Westfalen-Lippe beschließt die Kammerversammlung über die Anpassung der Anwartschaften und der laufenden Renten, und die Aufsichtsbehörde muss das genehmigen. Reichen bei einem Fehlbetrag die Rücklagen nicht, kann sie auch Beiträge erhöhen oder Leistungen herabsetzen.
+
+In Niedersachsen beschließt die Kammerversammlung, wie Überschüsse verwendet werden. Sie dürfen nur dazu dienen, die Leistungen zu verbessern oder die Deckungsrückstellung aufzufüllen, also das Geld, das für die künftigen Renten zurückgelegt ist.
+
+Einen festen Anspruch auf eine bestimmte Anpassung sehen diese Regelungen nicht vor. Welche Anpassungen zuletzt beschlossen wurden, erfährst du bei deinem Versorgungswerk.
 
 ## Wie sieht das in Zahlen aus?
 
-*Fiktives Beispiel mit erfundenen Zahlen, keine Prognose.* Die Ausgangslage:
+*Fiktives Beispiel.* Die Ausgangslage:
 
 - Dr. M. braucht im Alter nach heutigen Preisen 4.000 Euro im Monat.
 - Ihr Versorgungswerk nennt ihr für den Rentenbeginn in 30 Jahren eine Rente von 2.000 Euro im Monat.
@@ -107,18 +122,18 @@ Dieselbe Rente in Euro kann sehr unterschiedlich viel wert sein. Deshalb rechnen
 ## Worauf du achten kannst
 
 - Frag dein Versorgungswerk nach deiner Rente nach heutigem Stand und wann sie beginnt.
-- Prüfe, ob dein Einkommen über der Beitragsbemessungsgrenze liegt.
-- Lege deinen Bedarf in heutigen Preisen fest und rechne mit und ohne Anpassung.
-- Prüfe, ob freiwillige Zahlungen in dein Versorgungswerk für dich sinnvoll sind.
+- Prüf, ob dein Einkommen über der Beitragsbemessungsgrenze liegt.
+- Leg deinen Bedarf in heutigen Preisen fest und rechne mit und ohne Anpassung.
+- Prüf, ob freiwillige Zahlungen in dein Versorgungswerk für dich sinnvoll sind.
 
-Was das Versorgungswerk bei Berufsunfähigkeit leistet, steht auf [Reicht die BU-Rente des Versorgungswerks für Zahnärzt\*innen?](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen). Wie die Rente bei Berufsunfähigkeit berechnet wird, zeigt [Wie hoch sollte die BU-Rente für Zahnärzt\*innen sein?](/ratgeber/berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen).
+Was das Versorgungswerk bei [Berufsunfähigkeit leistet](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen) und [wie hoch deine Rente bei Berufsunfähigkeit sein sollte](/ratgeber/berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen), erklären wir in eigenen Beiträgen.
 
 ## Unsere Einschätzung
 
-Aus unserer Sicht ist das Versorgungswerk eine gute Grundlage, für Zahnärzt\*innen mit Einkommen über der Beitragsbemessungsgrenze aber keine vollständige Altersvorsorge. Wir empfehlen drei Schritte: Leg die Renteninformation deines Versorgungswerks jedes Jahr ab und vergleiche sie mit deinem Bedarf. Rechne die Lücke immer in zwei Fällen, mit und ohne Anpassung an die Preise. Und entscheide erst danach, ob freiwillige Zahlungen ins Versorgungswerk oder eine private Vorsorge besser zu dir passen, denn beide Wege haben eigene Regeln und Grenzen.
+Aus unserer Sicht ist das Versorgungswerk eine gute Grundlage, für Zahnärzt\*innen mit Einkommen über der Beitragsbemessungsgrenze aber keine vollständige Altersvorsorge. Wir empfehlen drei Schritte: Leg die Renteninformation deines Versorgungswerks jedes Jahr ab und vergleiche sie mit deinem Bedarf. Rechne die Lücke immer in zwei Fällen, mit und ohne Anpassung an die Preise. Und entscheide erst danach, ob freiwillige Zahlungen ins Versorgungswerk oder eine private Vorsorge besser zu dir passen, etwa ein [Altersvorsorgedepot neben dem Versorgungswerk](/ratgeber/altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen). Beide Wege haben eigene Regeln und Grenzen.
 
 ## Was du mitnehmen kannst
 
 Das Versorgungswerk ist eine solide Grundlage, aber es bildet hohe Einkommen nur bis zur Beitragsgrenze ab, und eine Anpassung an die Preise ist nicht zugesagt. Rechne deine Lücke einmal mit echten Zahlen. Ein Gespräch lohnt sich, wenn dein Einkommen deutlich über der Beitragsbemessungsgrenze liegt oder du nicht weißt, was dein Versorgungswerk dir heute zusagt.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 16.11.2026, Jahreswerte für 2026. Grundlagen sind Satzungen, Rechengrößen und amtliche Statistik (siehe Quellen mit dem jeweiligen Stand). Das Beispiel ist fiktiv, maßgeblich ist die Satzung deines Versorgungswerks.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 16.11.2026.*

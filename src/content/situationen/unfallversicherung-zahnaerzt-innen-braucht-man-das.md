@@ -25,9 +25,9 @@ faq:
   - frage: "Ersetzt eine Unfallversicherung die Berufsunfähigkeitsversicherung?"
     antwort: "Nein. Die Unfallversicherung leistet nur für Unfallfolgen, nicht für Krankheiten, und zahlt nach dem Grad der dauerhaften Beeinträchtigung. Die Berufsunfähigkeitsversicherung leistet dagegen, wenn du deinen Beruf infolge Krankheit, Körperverletzung oder Kräfteverfalls voraussichtlich auf Dauer nicht mehr ausüben kannst. Aus unserer Sicht ist sie deshalb die Grundabsicherung, die Unfallversicherung eine Ergänzung."
   - frage: "Gilt die private Unfallversicherung auch in der Freizeit?"
-    antwort: "Ja. Nach den Musterbedingungen besteht der Schutz weltweit und rund um die Uhr, also im Beruf, auf dem Weg und in der Freizeit. Die gesetzliche Unfallversicherung über die BGW deckt dagegen nur Arbeits- und Wegeunfälle sowie Berufskrankheiten."
+    antwort: "Ja. Nach den Musterbedingungen, der unverbindlichen Vorlage des Branchenverbands der Versicherer, besteht der Schutz weltweit und rund um die Uhr, also im Beruf, auf dem Weg und in der Freizeit. Die gesetzliche Unfallversicherung über die BGW deckt dagegen nur Arbeits- und Wegeunfälle sowie Berufskrankheiten."
   - frage: "Bin ich mit eigener Zahnarztpraxis automatisch gesetzlich unfallversichert?"
-    antwort: "Nein. Selbstständig tätige Zahnärzt*innen sind nach § 4 Abs. 3 SGB VII versicherungsfrei. Dein angestelltes Team ist über die BGW versichert, du selbst nur, wenn du dich dort freiwillig versicherst."
+    antwort: "Nein. Das Gesetz nimmt selbstständig tätige Zahnärzt*innen von der gesetzlichen Unfallversicherung aus. Dein angestelltes Team ist über die BGW versichert, du selbst nur, wenn du dich dort freiwillig versicherst."
   - frage: "Zahlt die Unfallversicherung, wenn ich nach einem Unfall weiterarbeiten kann?"
     antwort: "Ja, wenn eine dauerhafte Beeinträchtigung bleibt. Die Invaliditätsleistung hängt vom Invaliditätsgrad ab, nicht davon, ob du weiter behandelst. Ein steifer Zeigefinger kann also zu einer Leistung führen, auch wenn du mit Einschränkungen in der Praxis weiterarbeitest."
   - frage: "Zahlt die Unfallversicherung bei Rückenproblemen vom Arbeiten am Behandlungsstuhl?"
@@ -55,24 +55,25 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Ich habe doch schon eine BU, wozu dann noch eine Unfallversicherung?“ Die Frage ist berechtigt. Die beiden Verträge klingen ähnlich, zahlen aber aus ganz unterschiedlichen Gründen. Für Zahnärzt\*innen kommt eine dritte und vierte Ebene dazu: das Versorgungswerk und die Berufsgenossenschaft.
+„Ich habe doch schon eine BU, wozu dann noch eine Unfallversicherung?“ Die beiden Verträge klingen verwandt, zahlen aber aus ganz unterschiedlichen Gründen. Als Zahnärztin oder Zahnarzt hast du außerdem noch das Versorgungswerk und die Berufsgenossenschaft im Hintergrund. Hier erklären wir, was die private Unfallversicherung leistet, wo ihre Grenze liegt und wie sie zu den anderen drei Absicherungen passt.
 
 ## Was leistet eine private Unfallversicherung?
 
-Die private Unfallversicherung zahlt, wenn du durch einen Unfall eine Gesundheitsschädigung erleidest. Ein Unfall ist nach den Musterbedingungen ein plötzlich von außen auf deinen Körper wirkendes Ereignis, durch das du unfreiwillig eine Gesundheitsschädigung erleidest. Nach den Musterbedingungen gelten auch Verrenkungen von Gelenken sowie Zerrungen oder Risse von Muskeln, Sehnen, Bändern oder Kapseln an Gliedmaßen oder Wirbelsäule durch erhöhte Kraftanstrengung als Unfall.
+Sie zahlt, wenn du durch einen Unfall gesundheitlich geschädigt wirst. Was als Unfall gilt, legen die Musterbedingungen fest. Das sind unverbindliche Vorlagen des Gesamtverbands der Versicherungswirtschaft (GDV), von denen dein Vertrag abweichen kann. Danach ist ein Unfall ein plötzliches Ereignis, das von außen auf deinen Körper wirkt und dich gegen deinen Willen verletzt, etwa ein Sturz vom Fahrrad. Auch Verrenkungen von Gelenken sowie Zerrungen oder Risse von Muskeln, Sehnen, Bändern oder Kapseln an Armen, Beinen oder Wirbelsäule zählen nach den Musterbedingungen dazu, wenn sie durch eine erhöhte Kraftanstrengung entstehen.
 
-Was gezahlt wird, hängt von den vereinbarten Leistungsarten ab:
+Was gezahlt wird, hängt davon ab, welche Leistungen du vereinbart hast:
 
-- Invaliditätsleistung: eine Einmalzahlung, wenn eine dauerhafte Beeinträchtigung bleibt. Sie errechnet sich aus Versicherungssumme und Invaliditätsgrad.
-- Unfallrente: eine monatliche Rente, wenn der Invaliditätsgrad die im Vertrag genannte Schwelle erreicht.
-- Tagegeld: Geld bei unfallbedingt beeinträchtigter Arbeitsfähigkeit, abgestuft nach dem Grad, nach den Musterbedingungen längstens ein Jahr. Krankenhaustagegeld: Geld je Tag vollstationärer Behandlung.
-- Todesfallleistung und Kosten, etwa für Rettungseinsätze oder kosmetische Operationen.
+- **Invaliditätsleistung:** eine Einmalzahlung, wenn eine dauerhafte Beeinträchtigung bleibt. Sie errechnet sich aus der Versicherungssumme und dem Invaliditätsgrad, also aus der Frage, wie stark du in Prozent dauerhaft beeinträchtigt bist.
+- **Unfallrente:** eine monatliche Rente, wenn der Invaliditätsgrad die Schwelle erreicht, die im Vertrag steht.
+- **Tagegeld:** Geld, solange du nach dem Unfall nur eingeschränkt arbeiten kannst, abgestuft nach dem Grad der Einschränkung, nach den Musterbedingungen längstens ein Jahr.
+- **Krankenhaustagegeld:** Geld für jeden Tag, an dem du vollstationär im Krankenhaus behandelt wirst.
+- **Weitere Leistungen:** eine Zahlung im Todesfall und Kosten, etwa für Rettungseinsätze oder kosmetische Operationen.
 
-Aus unserer Sicht ist die Invaliditätsleistung der wichtigste Baustein. Sie zahlt nicht danach, ob du noch arbeiten kannst, sondern danach, wie stark ein Körperteil dauerhaft beeinträchtigt ist. Bei Händen und Fingern legt die Gliedertaxe den Wert fest. Wie das für Zahnärzt\*innen aussieht, steht auf [Gliedertaxe für Zahnärzt\*innen: Hand und Finger](/ratgeber/unfallversicherung-gliedertaxe-hand-finger-zahnaerzt-innen).
+Aus unserer Sicht ist die Invaliditätsleistung der wichtigste Baustein. Sie zahlt nicht danach, ob du noch arbeiten kannst, sondern danach, wie stark ein Körperteil dauerhaft beeinträchtigt ist. Bei Händen und Fingern legt eine feste Tabelle im Vertrag den Wert fest, die Gliedertaxe. Was das für dich bedeutet, erklären wir bei [Gliedertaxe für Zahnärzt\*innen: Hand und Finger](/ratgeber/unfallversicherung-gliedertaxe-hand-finger-zahnaerzt-innen).
 
 ## Was zahlt die Unfallversicherung nicht?
 
-Die Unfallversicherung zahlt nur für Unfallfolgen, nicht für Krankheiten. Das ist die wichtigste Grenze. Ein Bandscheibenvorfall nach Jahren am Behandlungsstuhl, eine Arthrose im Daumengelenk oder eine Erkrankung, die dich aus der Praxis holt, sind kein Fall für die Unfallversicherung.
+Die Unfallversicherung zahlt nur für Unfallfolgen, nicht für Krankheiten. Das ist ihre wichtigste Grenze. Ein Bandscheibenvorfall nach Jahren am Behandlungsstuhl, eine Arthrose im Daumengelenk oder eine Erkrankung, die dich aus der Praxis holt, sind kein Fall für die Unfallversicherung.
 
 Nach den Musterbedingungen sind unter anderem ausgeschlossen:
 
@@ -82,30 +83,30 @@ Nach den Musterbedingungen sind unter anderem ausgeschlossen:
 - Infektionen, mit Ausnahmen, etwa wenn die Erreger durch eine nicht nur geringfügige Unfallverletzung in den Körper gelangen,
 - krankhafte Störungen infolge psychischer Reaktionen.
 
-Haben Krankheiten an den Unfallfolgen mitgewirkt, kann die Leistung gekürzt werden. Nach den Musterbedingungen erst, wenn der Mitwirkungsanteil mindestens 25 Prozent beträgt. Es gibt Verträge, die erst ab 75 Prozent kürzen.
+Haben Krankheiten an den Unfallfolgen mitgewirkt, kann die Leistung gekürzt werden. Nach den Musterbedingungen geschieht das erst, wenn dieser Anteil der Krankheit, der Mitwirkungsanteil, mindestens 25 Prozent beträgt. Es gibt Verträge, die erst ab 75 Prozent kürzen.
 
-Für die Zahnarztpraxis sind zwei dieser Punkte besonders wichtig: Strahlen und Infektionen. Es gibt Verträge für Heilberufe, die Röntgenstrahlen oder bestimmte Infektionen ausdrücklich einschließen. Mehr dazu auf [Nadelstich und Infektion: Zahlt die Unfallversicherung?](/ratgeber/unfallversicherung-nadelstich-infektion-zahnaerzt-innen).
+Für die Zahnarztpraxis sind zwei dieser Punkte besonders wichtig: Strahlen und Infektionen. Es gibt Verträge für Heilberufe, die Röntgenstrahlen oder bestimmte Infektionen ausdrücklich einschließen. Was das bei einer Verletzung an der Kanüle heißt, erklären wir bei [Nadelstich und Infektion: Zahlt die Unfallversicherung?](/ratgeber/unfallversicherung-nadelstich-infektion-zahnaerzt-innen).
 
 ## Was unterscheidet die Unfallversicherung von BU und Versorgungswerk?
 
-Die Berufsunfähigkeitsversicherung zahlt eine Rente, wenn du deinen zuletzt ausgeübten Beruf infolge Krankheit, Körperverletzung oder Kräfteverfalls voraussichtlich auf Dauer nicht mehr ausüben kannst. Die Unfallversicherung zahlt nach einem Unfall eine Summe nach dem Grad der dauerhaften Beeinträchtigung, egal ob du weiterarbeitest. Das Versorgungswerk der Zahnärztekammer zahlt eine Berufsunfähigkeitsrente nach seiner Satzung, zum Beispiel erst, wenn du die zahnärztliche Tätigkeit aufgibst. Die Einzelheiten stehen auf [Berufsunfähigkeit: Reicht das Versorgungswerk?](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen).
+Die Berufsunfähigkeitsversicherung, kurz BU, zahlt eine Rente, wenn du deinen zuletzt ausgeübten Beruf infolge Krankheit, Körperverletzung oder Kräfteverfalls voraussichtlich auf Dauer nicht mehr ausüben kannst. Die Unfallversicherung zahlt nach einem Unfall eine Summe nach dem Grad der dauerhaften Beeinträchtigung, egal ob du weiterarbeitest. Das Versorgungswerk der Zahnärztekammer zahlt eine Berufsunfähigkeitsrente nach seiner Satzung, zum Beispiel erst, wenn du die zahnärztliche Tätigkeit aufgibst. Wie das im Einzelnen läuft, erklären wir bei [Berufsunfähigkeit: Reicht das Versorgungswerk?](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen).
 
-Die gesetzliche Unfallversicherung ist die vierte Ebene. Für Zahnarztpraxen ist die Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege (BGW) zuständig. Sie deckt Arbeits- und Wegeunfälle sowie Berufskrankheiten, aber nichts in der Freizeit. Und sie gilt für dich als Inhaberin oder Inhaber nur, wenn du dich freiwillig versicherst: Selbstständig tätige Zahnärzt\*innen sind nach § 4 Abs. 3 SGB VII versicherungsfrei. Wie die freiwillige Versicherung funktioniert, steht auf [BGW für Praxisinhaber\*innen: freiwillig versichern](/ratgeber/unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen).
+Die vierte Ebene ist die gesetzliche Unfallversicherung. Für Zahnarztpraxen ist die Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege (BGW) zuständig. Sie deckt Arbeitsunfälle, Unfälle auf dem Weg zur Arbeit und Berufskrankheiten, also Erkrankungen, die als Folge der Arbeit anerkannt sind. In der Freizeit deckt sie nichts. Und für dich als Inhaberin oder Inhaber gilt sie nur, wenn du dich freiwillig versicherst, denn das Gesetz nimmt selbstständig tätige Zahnärzt\*innen von der gesetzlichen Unfallversicherung aus. Wie die freiwillige Versicherung funktioniert, erklären wir bei [BGW für Praxisinhaber\*innen: freiwillig versichern](/ratgeber/unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen).
 
-Konkret heißt das: Ein komplizierter Bruch der Hand beim Skifahren kann zu einer Leistung aus der Unfallversicherung führen, auch wenn du nach einigen Monaten wieder behandelst. Die BU zahlt in diesem Fall nur, wenn die Berufsunfähigkeit im Sinne deines Vertrags eintritt. Die BGW zahlt gar nicht, weil es kein Arbeitsunfall war.
+*Fiktives Beispiel.* Du brichst dir beim Skifahren kompliziert die Hand. Die Unfallversicherung kann leisten, auch wenn du nach einigen Monaten wieder behandelst. Die BU zahlt in diesem Fall nur, wenn die Berufsunfähigkeit im Sinne deines Vertrags eintritt. Die BGW zahlt gar nicht, weil es kein Arbeitsunfall war.
 
 ## Für wen ist die Unfallversicherung besonders sinnvoll?
 
-Aus unserer Sicht vor allem für Zahnärzt\*innen, die selbst behandeln, denn schon eine teilweise Einschränkung der Hand kann die Arbeit am Patienten deutlich erschweren. Die Unfallversicherung kann dann Kapital für Umbauten, Hilfsmittel oder eine Übergangszeit liefern, ohne dass die Schwelle der Berufsunfähigkeit erreicht sein muss.
+Aus unserer Sicht vor allem für Zahnärzt\*innen, die selbst behandeln, denn schon eine teilweise Einschränkung der Hand kann die Arbeit am Patienten deutlich erschweren. Die Unfallversicherung kann dann Geld für Umbauten, Hilfsmittel oder eine Übergangszeit liefern, ohne dass die Schwelle der Berufsunfähigkeit erreicht sein muss.
 
-Sinnvoll ist sie auch, wenn eine BU nur eingeschränkt oder gar nicht abzuschließen war. Sie ersetzt die BU dann nicht, sichert aber dauerhafte Unfallfolgen nach dem Invaliditätsgrad ab.
+Sinnvoll ist sie auch, wenn du eine BU nur eingeschränkt oder gar nicht abschließen konntest. Sie ersetzt die BU dann nicht, sichert aber dauerhafte Unfallfolgen nach dem Invaliditätsgrad ab.
 
 ## Worauf du bei der Unfallversicherung achten kannst
 
 - Gibt es eine Gliedertaxe für Heilberufe mit höheren Werten für Hand, Daumen und Zeigefinger?
-- Gilt die verbesserte Gliedertaxe nur bis zu einem bestimmten Alter oder nur bei hauptberuflicher Tätigkeit?
+- Gilt die verbesserte Gliedertaxe nur bis zu einem bestimmten Alter oder nur, solange du hauptberuflich tätig bist?
 - Sind Infektionen bei der Berufsausübung und Röntgenstrahlen eingeschlossen?
-- Wie lang sind die Fristen für Eintritt, ärztliche Feststellung und Geltendmachung der Invalidität?
+- Wie lang sind die Fristen dafür, dass die Invalidität eintritt, ärztlich festgestellt und beim Versicherer angemeldet wird?
 - Ab welchem Mitwirkungsanteil von Krankheiten wird gekürzt?
 - Ist die Berufsangabe im Vertrag aktuell? Eine Änderung musst du dem Versicherer mitteilen.
 
@@ -115,6 +116,6 @@ Wir sehen die Unfallversicherung für Zahnärzt\*innen als sinnvolle Ergänzung,
 
 ## Was du mitnehmen kannst
 
-Die Unfallversicherung zahlt nach einem Unfall, auch wenn du weiterarbeitest, aber nie bei Krankheit. Sie ergänzt BU und Versorgungswerk, ersetzt sie nicht. Ein Gespräch ist sinnvoll, wenn du eine bestehende Unfallversicherung auf Gliedertaxe und Infektionsschutz prüfen oder deine Absicherung insgesamt sortieren willst.
+Die Unfallversicherung zahlt nach einem Unfall, auch wenn du weiterarbeitest, aber nie bei Krankheit. Sie ergänzt BU und Versorgungswerk, ersetzt sie aber nicht. Ein Gespräch ist sinnvoll, wenn du eine bestehende Unfallversicherung auf Gliedertaxe und Infektionsschutz prüfen oder deine Absicherung insgesamt sortieren willst.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 25.11.2026. Grundlagen sind Gesetz, Satzung und Versicherungsbedingungen (siehe Quellen, älteste Fassung 01.06.2021). Verträge unterscheiden sich, maßgeblich sind deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 25.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*

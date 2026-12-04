@@ -1,7 +1,7 @@
 ---
 frage: "Wann können Zahnärzt*innen in die private Krankenversicherung wechseln?"
 titel: "PKV oder GKV: Wann können Zahnärzt*innen wechseln?"
-kurzantwort: "Angestellte Zahnärzt*innen können wechseln, wenn ihr regelmäßiges Jahresgehalt über der Jahresarbeitsentgeltgrenze liegt, 2026 sind das 77.400 Euro. Mit eigener Zahnarztpraxis bist du hauptberuflich selbstständig und nicht versicherungspflichtig. Der Weg zurück in die gesetzliche Kasse ist danach nur eng offen."
+kurzantwort: "Angestellt kannst du wechseln, wenn dein regelmäßiges Jahresgehalt über der Jahresarbeitsentgeltgrenze liegt, 2026 sind das 77.400 Euro. Mit eigener Zahnarztpraxis bist du hauptberuflich selbstständig und nicht versicherungspflichtig. Der Weg zurück in die gesetzliche Kasse ist danach nur eng offen."
 metaDescription: "PKV oder GKV für Zahnärzt*innen: wann der Wechsel möglich ist, Grenze 2026, Vorbereitungsassistenz, eigene Praxis und der Weg zurück."
 status: freigegeben
 stand: "2026-11-19"
@@ -38,19 +38,19 @@ quellen:
   - titel: "Versicherungsbedingungen eines Versicherers zur Krankheitskostenvollversicherung, Stand 01.05.2026"
 faq:
   - frage: "Wie hoch ist die Jahresarbeitsentgeltgrenze 2026?"
-    antwort: "77.400 Euro im Jahr, umgerechnet 6.450 Euro im Monat (§ 2 Abs. 1 Sozialversicherungs-Rechengrößenverordnung 2026). Für Angestellte, die schon am 31.12.2002 wegen ihres Gehalts versicherungsfrei und privat versichert waren, gilt eine niedrigere Grenze von 69.750 Euro (§ 2 Abs. 2). Die Werte werden jedes Jahr neu festgesetzt."
+    antwort: "77.400 Euro im Jahr, umgerechnet 6.450 Euro im Monat. Über dieser Gehaltsgrenze müssen Angestellte nicht mehr gesetzlich versichert sein. Für Angestellte, die schon am 31.12.2002 wegen ihres Gehalts versicherungsfrei und privat versichert waren, gilt eine niedrigere Grenze von 69.750 Euro. Die Werte werden jedes Jahr neu festgesetzt."
   - frage: "Kann ich in der Vorbereitungsassistenz in die PKV?"
-    antwort: "Nur, wenn dein regelmäßiges Jahresgehalt über der Jahresarbeitsentgeltgrenze liegt. Liegt es darunter, bist du als Angestellte oder Angestellter in der gesetzlichen Krankenversicherung versicherungspflichtig (§ 5 Abs. 1 Nr. 1 SGB V)."
+    antwort: "Nur, wenn dein regelmäßiges Jahresgehalt über der Jahresarbeitsentgeltgrenze liegt. Liegt es darunter, bist du als Angestellte oder Angestellter in der gesetzlichen Krankenversicherung versicherungspflichtig, eine Ausnahme für Zahnärzt*innen gibt es nicht."
   - frage: "Ab wann kann ich als angestellte Zahnärztin oder angestellter Zahnarzt wechseln?"
-    antwort: "Überschreitet dein Gehalt die Grenze, endet die Versicherungspflicht mit Ablauf des Kalenderjahres, wenn es auch über der Grenze des Folgejahres liegt (§ 6 Abs. 4 SGB V). Liegt dein regelmäßiges Jahresgehalt schon bei Beginn einer neuen Stelle über der Grenze, bist du von Anfang an versicherungsfrei (§ 6 Abs. 1 Nr. 1 SGB V)."
+    antwort: "Steigt dein Gehalt über die Grenze, endet die Versicherungspflicht mit Ablauf des Kalenderjahres, wenn es auch über der Grenze des Folgejahres liegt. Liegt dein regelmäßiges Jahresgehalt schon bei Beginn einer neuen Stelle über der Grenze, bist du von Anfang an versicherungsfrei."
   - frage: "Muss ich mit eigener Praxis in die gesetzliche Krankenversicherung?"
-    antwort: "Nein. Wer hauptberuflich selbstständig ist, ist nicht versicherungspflichtig (§ 5 Abs. 5 SGB V). Beschäftigst du in deiner Praxis regelmäßig mindestens eine Mitarbeiterin oder einen Mitarbeiter mehr als geringfügig, wird das vermutet. Du kannst privat versichert sein oder freiwillig gesetzlich, wenn du vorher lange genug gesetzlich versichert warst (§ 9 Abs. 1 Nr. 1 SGB V)."
+    antwort: "Nein. Wer hauptberuflich selbstständig ist, ist nicht versicherungspflichtig. Beschäftigst du in deiner Praxis regelmäßig mindestens eine Mitarbeiterin oder einen Mitarbeiter mehr als geringfügig, wird das vermutet. Du kannst privat versichert sein oder freiwillig gesetzlich, wenn du vorher lange genug gesetzlich versichert warst."
   - frage: "Zahlt mein Arbeitgeber auch bei privater Krankenversicherung einen Zuschuss?"
-    antwort: "Ja, wenn du wegen deines Gehalts versicherungsfrei bist und die Voraussetzungen des § 257 Abs. 2 SGB V erfüllt sind. Der Zuschuss richtet sich nach dem, was der Arbeitgeber bei gesetzlicher Versicherung tragen würde, und beträgt höchstens die Hälfte deines Beitrags."
+    antwort: "Ja, wenn du wegen deines Gehalts versicherungsfrei bist und die gesetzlichen Voraussetzungen erfüllt sind. Der Zuschuss richtet sich nach dem, was der Arbeitgeber bei gesetzlicher Versicherung tragen würde, und beträgt höchstens die Hälfte deines Beitrags."
   - frage: "Kann ich später zurück in die gesetzliche Krankenversicherung?"
-    antwort: "Nur, wenn du wieder versicherungspflichtig wirst, zum Beispiel als Angestellte oder Angestellter mit Gehalt unter der Grenze. Ab 55 bleibst du trotzdem versicherungsfrei, wenn du in den fünf Jahren davor nicht gesetzlich versichert warst und mindestens die Hälfte der Zeit versicherungsfrei, befreit oder selbstständig warst (§ 6 Abs. 3a SGB V)."
+    antwort: "Nur, wenn du wieder versicherungspflichtig wirst, zum Beispiel als Angestellte oder Angestellter mit Gehalt unter der Grenze. Ab 55 bleibst du trotzdem versicherungsfrei, wenn du in den fünf Jahren davor nicht gesetzlich versichert warst und mindestens die Hälfte der Zeit versicherungsfrei, befreit oder selbstständig warst."
   - frage: "Zahlt die PKV, wenn mich meine Ehefrau oder mein Ehemann als Zahnärztin oder Zahnarzt behandelt?"
-    antwort: "Das Honorar in der Regel nicht. Nach den Musterbedingungen des PKV-Verbands besteht keine Leistungspflicht für Behandlungen durch Ehegatten, eingetragene Lebenspartner, Eltern oder Kinder. Nachgewiesene Sachkosten werden nach dem Tarif erstattet (§ 5 Abs. 1 Buchst. g MB/KK)."
+    antwort: "Das Honorar in der Regel nicht. Nach den Musterbedingungen des PKV-Verbands besteht keine Leistungspflicht für Behandlungen durch Ehegatten, eingetragene Lebenspartner, Eltern oder Kinder. Nachgewiesene Sachkosten, etwa für Material, werden nach dem Tarif erstattet."
 verwandt:
   - krankengeld-luecke-zahnaerzt-innen
   - berufsunfaehigkeit-zahnaerztin-berufsstart
@@ -72,76 +72,86 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-Gehören Zahnärzt\*innen automatisch in die private Krankenversicherung? Nein. Ob du wählen darfst, hängt nicht vom Beruf ab, sondern davon, ob du angestellt bist und wie viel du verdienst, oder ob du eine eigene Praxis führst. Und weil der Weg zurück später eng werden kann, lohnt es sich, die Regeln vor dem Wechsel zu kennen.
+„Als Zahnarzt komme ich doch sowieso in die private Krankenversicherung, oder?“ Nicht automatisch. Ob du wählen darfst, hängt nicht vom Beruf ab, sondern davon, ob du angestellt bist und wie viel du verdienst, oder ob du eine eigene Praxis führst. Hier erklären wir die Regeln für beide Wege und warum du den Weg zurück kennen solltest, bevor du wechselst.
 
 ## Wer darf als Zahnärztin oder Zahnarzt in die private Krankenversicherung?
 
-Wählen darfst du, wenn du nicht in der gesetzlichen Krankenversicherung versicherungspflichtig bist. Für Zahnärzt\*innen gibt es dafür zwei typische Wege: ein Gehalt über der Jahresarbeitsentgeltgrenze oder die eigene Praxis.
+Wählen darfst du, wenn du nicht versicherungspflichtig bist, also nicht von Gesetzes wegen in die gesetzliche Krankenkasse gehörst. Für Zahnärzt\*innen gibt es dafür zwei typische Wege: ein Gehalt über der Jahresarbeitsentgeltgrenze oder die eigene Praxis.
 
-Als Angestellte oder Angestellter bist du grundsätzlich versicherungspflichtig (§ 5 Abs. 1 Nr. 1 SGB V). Versicherungsfrei wirst du, wenn dein regelmäßiges Jahresgehalt die Jahresarbeitsentgeltgrenze übersteigt (§ 6 Abs. 1 Nr. 1 SGB V). Sie liegt 2026 bei 77.400 Euro im Jahr, also 6.450 Euro im Monat. Wer schon am 31.12.2002 wegen seines Gehalts privat versichert war, hat eine niedrigere Grenze von 69.750 Euro (§ 2 Sozialversicherungs-Rechengrößenverordnung 2026).
+Als Angestellte oder Angestellter bist du grundsätzlich versicherungspflichtig. Versicherungsfrei wirst du, wenn dein regelmäßiges Jahresgehalt die Jahresarbeitsentgeltgrenze übersteigt. Das ist die Gehaltsgrenze, ab der Angestellte nicht mehr in der gesetzlichen Kasse versichert sein müssen. Sie liegt 2026 bei 77.400 Euro im Jahr, also 6.450 Euro im Monat.
 
-Mit eigener Praxis bist du hauptberuflich selbstständig und damit nicht versicherungspflichtig, egal wie viel die Praxis abwirft (§ 5 Abs. 5 SGB V).
+Mit eigener Praxis bist du hauptberuflich selbstständig und damit nicht versicherungspflichtig, egal wie viel die Praxis abwirft.
 
-Wichtig zur Abgrenzung: Das Versorgungswerk der Zahnärztekammer ersetzt die gesetzliche Rentenversicherung, nicht die Krankenversicherung. Die Befreiung, die du als Kammermitglied beantragst, gilt nur für die Rentenversicherung (§ 6 Abs. 1 Nr. 1 SGB VI). An deiner Krankenversicherung ändert die Mitgliedschaft im Versorgungswerk nichts.
+Wichtig zur Abgrenzung: Das Versorgungswerk der Zahnärztekammer ersetzt die gesetzliche Rentenversicherung, nicht die Krankenversicherung. Die Befreiung, die du als Kammermitglied beantragst, gilt nur für die Rentenversicherung. An deiner Krankenversicherung ändert die Mitgliedschaft im Versorgungswerk nichts.
 
 ## Was gilt in der Vorbereitungsassistenz?
 
-Für die Eintragung ins Zahnarztregister, die Voraussetzung für die Kassenzulassung, brauchst du eine mindestens zweijährige Vorbereitungszeit, davon mindestens sechs Monate als Assistentin oder Assistent bei Vertragszahnärzt\*innen (§ 3 Abs. 2 und 3 Zahnärzte-ZV). Die Assistenzstelle muss die Kassenzahnärztliche Vereinigung genehmigen. Die übrige Zeit kannst du zum Beispiel auch angestellt in einer Universitätszahnklinik ableisten.
+Die Vorbereitungsassistenz ist die Zeit, in der du angestellt arbeitest, bevor du dich als Zahnärztin oder Zahnarzt mit Kassenzulassung niederlassen kannst. Für die Eintragung ins Zahnarztregister, das Verzeichnis, ohne das es keine Kassenzulassung gibt, brauchst du eine Vorbereitungszeit von mindestens zwei Jahren. Mindestens sechs Monate davon arbeitest du als Assistentin oder Assistent bei Zahnärzt\*innen mit Kassenzulassung. Die Assistenzstelle muss die Kassenzahnärztliche Vereinigung genehmigen. Die übrige Zeit kannst du zum Beispiel auch angestellt in einer Universitätszahnklinik ableisten.
 
-Für die Krankenversicherung heißt das: Du bist in dieser Zeit wie jede andere Angestellte oder jeder andere Angestellte versicherungspflichtig, solange dein Gehalt nicht über der Jahresarbeitsentgeltgrenze liegt. Eine Ausnahme für Zahnärzt\*innen gibt es nicht.
+Für die Krankenversicherung heißt das: Du bist in dieser Zeit versicherungspflichtig wie jede andere Angestellte und jeder andere Angestellte, solange dein Gehalt nicht über der Jahresarbeitsentgeltgrenze liegt. Eine Ausnahme für Zahnärzt\*innen gibt es nicht.
 
 Wichtig ist an der Stelle der Blick nach vorn. Wenn du schon weißt, dass du dich nach der Assistenzzeit niederlassen willst, kommt die Wahl mit der eigenen Praxis ohnehin auf dich zu. Dann lohnt es sich, Gesundheitsfragen, Familienplanung und den Weg zurück schon vorher durchzudenken, statt erst in den Wochen der Praxisübernahme.
 
 ## Wie läuft der Wechsel als angestellte Zahnärztin oder angestellter Zahnarzt?
 
-Überschreitet dein Gehalt die Grenze, endet die Versicherungspflicht mit Ablauf des Kalenderjahres. Das gilt nur, wenn dein Gehalt auch über der Grenze des folgenden Jahres liegt (§ 6 Abs. 4 SGB V). Liegt dein regelmäßiges Jahresgehalt schon bei Beginn einer neuen Stelle über der Grenze, bist du von Anfang an versicherungsfrei.
+Steigt dein Gehalt über die Grenze, endet die Versicherungspflicht mit Ablauf des Kalenderjahres. Das gilt nur, wenn dein Gehalt auch über der Grenze des folgenden Jahres liegt. Liegt dein regelmäßiges Jahresgehalt schon bei Beginn einer neuen Stelle über der Grenze, bist du von Anfang an versicherungsfrei.
 
-Endet die Versicherungspflicht, macht die Krankenkasse dich nicht einfach zur Privatpatientin oder zum Privatpatienten. Du bleibst automatisch freiwillig gesetzlich versichert, es sei denn, du erklärst innerhalb von zwei Wochen nach dem Hinweis der Kasse deinen Austritt. Wirksam wird der Austritt nur, wenn du eine andere Absicherung nachweist, zum Beispiel den Versicherungsschein der PKV (§ 188 Abs. 4 SGB V).
+Endet die Versicherungspflicht, wirst du nicht automatisch privat versichert. Du bleibst freiwillig gesetzlich versichert, also weiter in der Kasse, nur jetzt aus eigener Wahl. Willst du in die PKV, musst du innerhalb von zwei Wochen nach dem Hinweis der Kasse deinen Austritt erklären. Wirksam wird er nur, wenn du eine andere Absicherung nachweist, zum Beispiel den Versicherungsschein der PKV.
 
-*Fiktives Beispiel, Stand 2026:*
+*Fiktives Beispiel:*
 
 - Du bist seit zwei Jahren angestellte Zahnärztin in derselben Praxis und gesetzlich pflichtversichert. Zum 01.01.2026 steigt dein festes Gehalt auf 7.000 Euro im Monat, zwölfmal im Jahr.
 - Jahresgehalt: 12 × 7.000 Euro = 84.000 Euro.
 - Grenze 2026: 77.400 Euro. 84.000 Euro liegen darüber.
 - Ergebnis: Deine Versicherungspflicht endet mit Ablauf des 31.12.2026, wenn die 84.000 Euro auch über der Grenze für 2027 liegen, die die Bundesregierung noch festsetzt. Ab dem 01.01.2027 kannst du privat versichert sein, sofern du den Austritt rechtzeitig erklärst und die PKV nachweist.
 
-Auch in der PKV beteiligt sich dein Arbeitgeber am Beitrag. Der Zuschuss richtet sich nach dem, was er bei gesetzlicher Versicherung tragen würde, und beträgt höchstens die Hälfte deines Beitrags (§ 257 Abs. 2 SGB V).
+Auch in der PKV beteiligt sich dein Arbeitgeber am Beitrag. Der Zuschuss richtet sich nach dem, was er bei gesetzlicher Versicherung tragen würde, und beträgt höchstens die Hälfte deines Beitrags.
 
-Und wenn du nach einer Gehaltserhöhung bewusst in der gesetzlichen Kasse bleiben willst? Das geht, du bleibst einfach freiwillig versichert. Wer neu in die Versicherungspflicht rutscht, weil die Grenze steigt, kann sich umgekehrt innerhalb von drei Monaten auf Antrag befreien lassen. Die Befreiung kannst du danach nicht widerrufen (§ 8 SGB V).
+Und wenn du nach einer Gehaltserhöhung bewusst in der gesetzlichen Kasse bleiben willst? Das geht, du bleibst einfach freiwillig versichert. Umgekehrt gilt: Wer neu in die Versicherungspflicht rutscht, weil die Grenze steigt, kann sich innerhalb von drei Monaten auf Antrag befreien lassen. Diese Befreiung kannst du danach nicht widerrufen.
 
 ## Was gilt mit eigener Zahnarztpraxis?
 
-Mit der Niederlassung bist du hauptberuflich selbstständig und nicht versicherungspflichtig (§ 5 Abs. 5 SGB V). Beschäftigst du in deiner Praxis regelmäßig mindestens eine Mitarbeiterin oder einen Mitarbeiter mehr als geringfügig, etwa eine Zahnmedizinische Fachangestellte, wird die hauptberufliche Selbstständigkeit sogar vermutet.
+Mit der Niederlassung bist du hauptberuflich selbstständig und nicht versicherungspflichtig. Beschäftigst du in deiner Praxis regelmäßig mindestens eine Mitarbeiterin oder einen Mitarbeiter mehr als geringfügig, also über einen Minijob hinaus, etwa eine Zahnmedizinische Fachangestellte, wird die hauptberufliche Selbstständigkeit sogar vermutet.
 
-Ob du gesetzlich bleiben kannst, hängt davon ab, wie du vorher versichert warst. Warst du als Angestellte oder Angestellter pflichtversichert, setzt sich die Versicherung nach dem Ende der Pflicht als freiwillige Mitgliedschaft fort, wenn du nicht innerhalb von zwei Wochen nach dem Hinweis der Kasse den Austritt erklärst (§ 188 Abs. 4 SGB V). Bist du schon freiwillig versichert und willst in die PKV, kannst du zum Ablauf des übernächsten Kalendermonats kündigen. Die sonst geltende Bindung von zwölf Monaten an die Kasse gilt dann nicht, und die Kündigung wird nur wirksam, wenn du die neue Absicherung noch innerhalb der Kündigungsfrist nachweist (§ 175 Abs. 4 SGB V). Warst du dagegen schon privat versichert, führt die Niederlassung nicht zurück in die Kasse: Freiwillig beitreten kann nur, wer vorher ausreichend lange gesetzlich versichert war (§ 9 Abs. 1 Nr. 1 SGB V).
+Welche Wege dir offenstehen, hängt davon ab, wie du vorher versichert warst:
 
-Vereinfacht gesagt: Als Praxisinhaberin oder Praxisinhaber entscheidet nicht dein Einkommen, sondern deine bisherige Versicherung, welche Wege dir offenstehen. Bleibst du freiwillig gesetzlich versichert, gibt es Krankengeld nur mit einer Wahlerklärung gegenüber der Kasse (§ 44 Abs. 2 SGB V). In der PKV gibt es Einkommensersatz nur über ein vereinbartes Krankentagegeld. Wie du dein Einkommen bei Krankheit absicherst, steht auf [Praxisausfall oder Krankentagegeld in der Zahnarztpraxis](/ratgeber/praxisausfall-oder-krankentagegeld-zahnaerzt-innen).
+- **Vorher pflichtversichert als Angestellte oder Angestellter:** Nach dem Ende der Pflicht geht die Versicherung als freiwillige Mitgliedschaft weiter. Willst du in die PKV, erklärst du innerhalb von zwei Wochen nach dem Hinweis der Kasse den Austritt.
+- **Schon freiwillig gesetzlich versichert:** Du kannst zum Ablauf des übernächsten Kalendermonats kündigen. Die sonst geltende Bindung von zwölf Monaten an die Kasse gilt dann nicht. Wirksam wird die Kündigung nur, wenn du die neue Absicherung noch innerhalb der Kündigungsfrist nachweist.
+- **Schon privat versichert:** Die Niederlassung führt nicht zurück in die Kasse. Freiwillig beitreten kann nur, wer vorher ausreichend lange gesetzlich versichert war.
+
+Vereinfacht gesagt: Als Praxisinhaberin oder Praxisinhaber entscheidet nicht dein Einkommen, sondern deine bisherige Versicherung, welche Wege dir offenstehen.
+
+Ein Punkt gehört gleich mit dazu: dein Einkommen bei Krankheit. Bleibst du freiwillig gesetzlich versichert, gibt es Krankengeld nur, wenn du es mit einer Wahlerklärung gegenüber der Kasse ausdrücklich wählst. In der PKV gibt es Einkommensersatz nur über ein vereinbartes Krankentagegeld. Wie du beides mit der Praxis zusammenbringst, erklären wir bei [Praxisausfall oder Krankentagegeld in der Zahnarztpraxis](/ratgeber/praxisausfall-oder-krankentagegeld-zahnaerzt-innen).
 
 ## Gibt es einen Weg zurück in die gesetzliche Krankenversicherung?
 
-Einen freien Weg zurück gibt es nicht. Zurück kommst du, wenn du wieder versicherungspflichtig wirst, zum Beispiel weil du deine Praxis abgibst und angestellt unter der Jahresarbeitsentgeltgrenze arbeitest (§ 5 Abs. 1 Nr. 1 SGB V). Das kann auch passieren, wenn du als Angestellte oder Angestellter, etwa nach der Elternzeit, in Teilzeit unter die Grenze rutschst. Reduzierst du dabei auf die Hälfte der üblichen Wochenarbeitszeit oder weniger und warst du mindestens fünf Jahre wegen deines Gehalts versicherungsfrei, kannst du dich innerhalb von drei Monaten befreien lassen und in der PKV bleiben (§ 8 Abs. 1 Nr. 3 SGB V).
+Einen freien Weg zurück gibt es nicht. Zurück kommst du nur, wenn du wieder versicherungspflichtig wirst, zum Beispiel weil du deine Praxis abgibst und angestellt unter der Jahresarbeitsentgeltgrenze arbeitest. Das kann auch passieren, wenn du als Angestellte oder Angestellter, etwa nach der Elternzeit, in Teilzeit unter die Grenze rutschst. Willst du dann in der PKV bleiben, geht das unter zwei Bedingungen: Du arbeitest höchstens die Hälfte der üblichen Wochenarbeitszeit, und du warst mindestens fünf Jahre wegen deines Gehalts versicherungsfrei. Dann kannst du dich innerhalb von drei Monaten befreien lassen.
 
-Ab 55 ist auch der Weg über die Versicherungspflicht versperrt, wenn du vorher länger nicht gesetzlich versichert warst. Wer nach dem 55. Geburtstag versicherungspflichtig wird, bleibt trotzdem versicherungsfrei, wenn er in den fünf Jahren davor nicht gesetzlich versichert war und mindestens die Hälfte dieser Zeit versicherungsfrei, befreit oder hauptberuflich selbstständig war (§ 6 Abs. 3a SGB V). Für eine Zahnärztin oder einen Zahnarzt, die oder der jahrzehntelang mit eigener Praxis privat versichert war, trifft das zu.
+Ab 55 ist auch der Weg über die Versicherungspflicht versperrt, wenn du vorher länger nicht gesetzlich versichert warst. Wer nach dem 55. Geburtstag versicherungspflichtig wird, bleibt trotzdem versicherungsfrei, wenn er in den fünf Jahren davor nicht gesetzlich versichert war und mindestens die Hälfte dieser Zeit versicherungsfrei, befreit oder hauptberuflich selbstständig war. Für eine Zahnärztin oder einen Zahnarzt, die oder der jahrzehntelang mit eigener Praxis privat versichert war, trifft das zu.
 
-Innerhalb der PKV gibt es dagegen Bewegung: Du kannst von deinem Versicherer verlangen, in einen anderen Tarif mit gleichartigem Schutz zu wechseln, und nimmst deine Alterungsrückstellung mit. Für Mehrleistungen im neuen Tarif darf der Versicherer einen Risikozuschlag, eine Wartezeit oder einen Leistungsausschluss verlangen (§ 204 Abs. 1 VVG).
+Innerhalb der PKV gibt es dagegen Bewegung. Du kannst von deinem Versicherer verlangen, in einen anderen Tarif mit gleichartigem Schutz zu wechseln. Deine Alterungsrückstellung, also das Polster, das der Versicherer aus deinen Beiträgen für die höheren Kosten im Alter angespart hat, nimmst du dabei mit. Für Mehrleistungen im neuen Tarif darf der Versicherer einen Risikozuschlag, also einen Aufschlag wegen deiner Gesundheit, eine Wartezeit oder einen Leistungsausschluss verlangen.
 
 ## Was ändert sich für Familie und Kinder?
 
-In der gesetzlichen Kasse können Kinder beitragsfrei familienversichert sein. Das gilt nicht, wenn du mit dem anderen Elternteil verheiratet bist oder in eingetragener Lebenspartnerschaft lebst, er oder sie nicht gesetzlich versichert ist und das Gesamteinkommen regelmäßig über einem Zwölftel der Jahresarbeitsentgeltgrenze liegt, 2026 also über 6.450 Euro im Monat, und höher ist als das des gesetzlich versicherten Elternteils (§ 10 Abs. 3 SGB V).
+In der gesetzlichen Kasse können Kinder beitragsfrei familienversichert sein. Das entfällt, wenn alle drei Punkte zutreffen:
 
-Konkret heißt das für Ehepaare, in denen beide Zahnärztin oder Zahnarzt sind oder einer von beiden die Praxis führt: Wechselt der besser verdienende Elternteil in die PKV, sind die Kinder in der Regel nicht mehr beitragsfrei mitversichert. In der PKV ist jedes Familienmitglied einzeln versichert und kostet einen eigenen Beitrag. Sind deine Kinder nicht gesetzlich versichert, musst du für sie eine Krankenversicherung abschließen (§ 193 Abs. 3 VVG). Das gehört aus unserer Sicht in jede Wechselentscheidung, bevor sie fällt.
+- Du bist mit dem anderen Elternteil verheiratet oder lebst mit ihm in eingetragener Lebenspartnerschaft.
+- Er oder sie ist nicht gesetzlich versichert und hat regelmäßig ein Gesamteinkommen über einem Zwölftel der Jahresarbeitsentgeltgrenze, 2026 also über 6.450 Euro im Monat.
+- Dieses Einkommen ist höher als das des gesetzlich versicherten Elternteils.
+
+Konkret heißt das für Ehepaare, in denen beide Zahnärztin oder Zahnarzt sind oder einer von beiden die Praxis führt: Wechselt der besser verdienende Elternteil in die PKV, sind die Kinder in der Regel nicht mehr beitragsfrei mitversichert. In der PKV ist jedes Familienmitglied einzeln versichert und kostet einen eigenen Beitrag. Sind deine Kinder nicht gesetzlich versichert, musst du für sie eine Krankenversicherung abschließen. Das gehört aus unserer Sicht in jede Wechselentscheidung, bevor sie fällt.
 
 ## Was ändert sich in der PKV, und was betrifft Zahnärzt\*innen besonders?
 
-Ein paar Punkte, die gerade für Zahnärzt\*innen eine Rolle spielen:
+Viele Regeln stehen in den Musterbedingungen des PKV-Verbands. Das ist eine Vorlage, an der sich die Versicherer orientieren, ihre Tarifbedingungen können davon abweichen. Ein paar Punkte spielen gerade für Zahnärzt\*innen eine Rolle:
 
-- **Behandlung durch Angehörige:** Nach den Musterbedingungen besteht keine Leistungspflicht für Behandlungen durch Ehegatten, eingetragene Lebenspartner, Eltern oder Kinder. Nachgewiesene Sachkosten werden nach dem Tarif erstattet (§ 5 Abs. 1 Buchst. g MB/KK). Lässt du dich von deiner Ehefrau oder deinem Ehemann in der gemeinsamen Praxis behandeln, bleibt das Honorar also in der Regel bei dir.
-- **Wartezeit für Zahnbehandlung:** Die besondere Wartezeit für Zahnbehandlung, Zahnersatz und Kieferorthopädie beträgt nach den Musterbedingungen acht Monate (§ 3 Abs. 3 MB/KK). Kommst du direkt aus der gesetzlichen Kasse und beantragst die PKV spätestens zwei Monate nach deren Ende mit nahtlosem Beginn, wird die Vorversicherungszeit angerechnet (§ 3 Abs. 5 MB/KK).
-- **Gesundheitsfragen:** Vor dem Abschluss fragt der Versicherer nach deiner Gesundheit. Du musst ihm die dir bekannten erheblichen Umstände angeben, nach denen er in Textform fragt (§ 19 Abs. 1 VVG). Je nach Ergebnis kann er einen Zuschlag oder einen Ausschluss verlangen oder den Antrag ablehnen; annehmen muss er dich nur im Basistarif (§ 193 Abs. 5 VVG). Den Austritt aus der Kasse erklärst du deshalb erst, wenn die Zusage der PKV vorliegt.
-- **Beitragsanpassung:** Der Versicherer vergleicht mindestens jährlich die kalkulierten mit den erforderlichen Leistungen und der Lebenserwartung. Liegt die Abweichung über einer festgelegten Schwelle, prüft er die Beiträge und passt sie, soweit erforderlich, mit Zustimmung eines Treuhänders an (§ 8b MB/KK).
-- **Pflicht zur Versicherung:** Wer nicht gesetzlich versichert ist, muss eine private Krankheitskostenversicherung abschließen und behalten (§ 193 Abs. 3 VVG). Eine Lücke zwischen Kasse und PKV darf also nicht entstehen.
+- **Behandlung durch Angehörige:** Nach den Musterbedingungen besteht keine Leistungspflicht für Behandlungen durch Ehegatten, eingetragene Lebenspartner, Eltern oder Kinder. Nachgewiesene Sachkosten werden nach dem Tarif erstattet. Lässt du dich von deiner Ehefrau oder deinem Ehemann in der gemeinsamen Praxis behandeln, bleibt das Honorar also in der Regel bei dir.
+- **Wartezeit für Zahnbehandlung:** Für Zahnbehandlung, Zahnersatz und Kieferorthopädie gilt nach den Musterbedingungen eine besondere Wartezeit von acht Monaten. In dieser Zeit nach Vertragsbeginn zahlt der Versicherer dafür noch nicht. Kommst du direkt aus der gesetzlichen Kasse und beantragst die PKV spätestens zwei Monate nach deren Ende mit nahtlosem Beginn, wird die Zeit in der Kasse angerechnet.
+- **Gesundheitsfragen:** Vor dem Abschluss fragt der Versicherer nach deiner Gesundheit. Du musst ihm die dir bekannten Umstände angeben, die für seine Entscheidung erheblich sind und nach denen er in Textform fragt, also etwa im Antrag. Je nach Ergebnis kann er einen Zuschlag oder einen Ausschluss verlangen oder den Antrag ablehnen. Annehmen muss er dich nur im Basistarif, den wir bei [PKV im Alter](/ratgeber/pkv-im-alter-beitraege-zahnaerzt-innen) erklären. Den Austritt aus der Kasse erklärst du deshalb erst, wenn die Zusage der PKV vorliegt.
+- **Beitragsanpassung:** Der Versicherer vergleicht mindestens jährlich, ob die Kosten für Leistungen und die Lebenserwartung noch zu seiner Kalkulation passen. Weicht das über eine festgelegte Schwelle hinaus ab, prüft er die Beiträge und passt sie, soweit nötig, an. Zustimmen muss ein Treuhänder, also eine Prüfperson, die die Anpassung kontrolliert.
+- **Pflicht zur Versicherung:** Wer nicht gesetzlich versichert ist, muss eine private Krankheitskostenversicherung abschließen und behalten. Eine Lücke zwischen Kasse und PKV darf also nicht entstehen.
 
-Die Leistungen selbst stehen in deinem Tarif. Die Musterbedingungen sind ein Rahmen, die Tarifbedingungen der Versicherer können davon abweichen.
+Was du im Einzelnen erstattet bekommst, steht in deinem Tarif.
 
 ## Worauf du achten kannst
 
@@ -150,14 +160,14 @@ Die Leistungen selbst stehen in deinem Tarif. Die Musterbedingungen sind ein Rah
 - Wie ist die Familie versichert, und was passiert mit der Familienversicherung der Kinder?
 - Welche Gesundheitsfragen stellt der Versicherer, und was steht in deiner Patientenakte?
 - Was leistet der Tarif bei Zahnbehandlung und Zahnersatz, und gilt eine Wartezeit?
-- Wie ist dein Einkommen bei längerer Krankheit abgesichert, in der PKV über ein Krankentagegeld (siehe [Krankengeld-Lücke für angestellte Zahnärzt\*innen](/ratgeber/krankengeld-luecke-zahnaerzt-innen))?
+- Wie ist dein Einkommen bei längerer Krankheit abgesichert? In der PKV geht das nur über ein Krankentagegeld, mehr dazu bei der [Krankengeld-Lücke für angestellte Zahnärzt\*innen](/ratgeber/krankengeld-luecke-zahnaerzt-innen).
 
 ## Unsere Einschätzung
 
-Aus unserer Sicht ist der Wechsel in die PKV eine Entscheidung für viele Jahre, weil der Weg zurück eng ist und ab 55 unter den Voraussetzungen des Gesetzes ganz versperrt. Wir würden sie deshalb nicht am Beitrag des ersten Jahres festmachen, sondern an drei Fragen: Wie sieht die Familienplanung aus, wie sicher ist die Niederlassung, und passt ein Tarif zu deiner Gesundheit, der auch in 20 Jahren noch trägt? Wer in der Vorbereitungsassistenz noch nicht wählen kann, gewinnt Zeit, die Antworten in Ruhe zu klären.
+Aus unserer Sicht ist der Wechsel in die PKV eine Entscheidung für viele Jahre, weil der Weg zurück eng ist und ab 55 unter bestimmten Voraussetzungen ganz versperrt. Wir würden sie deshalb nicht am Beitrag des ersten Jahres festmachen, sondern an drei Fragen: Wie sieht die Familienplanung aus, wie sicher ist die Niederlassung, und passt ein Tarif zu deiner Gesundheit, der auch in 20 Jahren noch trägt? Wer in der Vorbereitungsassistenz noch nicht wählen kann, gewinnt Zeit, die Antworten in Ruhe zu klären.
 
 ## Was du mitnehmen kannst
 
 Ob du in die private Krankenversicherung kannst, entscheiden Gehalt und Berufsform, nicht der Beruf Zahnärztin oder Zahnarzt. Angestellt brauchst du ein Gehalt über der Jahresarbeitsentgeltgrenze, mit eigener Praxis hast du die Wahl. Ein Blick auf Gehaltsabrechnung, Niederlassungsplan und Familiensituation zeigt dir, ob die Frage jetzt oder erst später ansteht. Ein Gespräch ist sinnvoll, bevor du der Kasse den Austritt erklärst, denn danach lässt sich die Entscheidung nur schwer zurückdrehen.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 19.11.2026, Jahreswerte für 2026. Grundlagen sind Gesetz, Rechengrößen, Musterbedingungen und Versicherungsbedingungen (siehe Quellen mit dem jeweiligen Stand, älteste Fassung Juni 2024). Maßgeblich sind dein Tarif und deine Bedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 19.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*
