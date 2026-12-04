@@ -1,0 +1,39 @@
+---
+// Zwei-Klick-Einbindung eines YouTube-Videos: Bis zum Klick wird nichts von YouTube geladen,
+// es gibt nur das eigene Vorschaubild. Erst nach dem Klick entsteht der iframe (youtube-nocookie.com).
+// Es wird nichts gespeichert (kein Cookie, kein localStorage): Beim nächsten Seitenaufruf fragt die Einbindung erneut.
+interface Props { id: string; titel: string; dauer: string; vorschau: string }
+const { id, titel, dauer, vorschau } = Astro.props;
+const m = dauer.match(/^PT(?:(\d+)M)?(?:(\d+)S)?$/);
+const laenge = m ? `${m[1] ?? 0}:${String(m[2] ?? 0).padStart(2, '0')} Min.` : '';
+---
+<section class="video-box" aria-label="Video zur Frage" data-video-id={id} data-video-titel={titel}>
+  <div class="video-rahmen">
+    <img src={vorschau} width="1280" height="720" alt="" loading="lazy" decoding="async" />
+    <button type="button" class="video-start" aria-label={`Video abspielen: ${titel}`}>
+      <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg></span>
+    </button>
+  </div>
+  <p class="video-hinweis">
+    <strong>{titel}</strong>{laenge && <span> · {laenge}</span>}<br />
+    Mit dem Klick auf das Video lädst du es von YouTube (Google). Dabei werden Daten an Google übertragen, mehr dazu in der <a href="/datenschutz#8-eingebettete-videos-youtube">Datenschutzerklärung</a>. Ohne Klick findet keine Übertragung statt.
+    <noscript> Ohne JavaScript: <a href={`https://www.youtube.com/watch?v=${id}`} rel="noopener">Video direkt auf YouTube öffnen</a>.</noscript>
+  </p>
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('.video-box').forEach((box) => {
+    const knopf = box.querySelector<HTMLButtonElement>('.video-start');
+    const rahmen = box.querySelector<HTMLElement>('.video-rahmen');
+    if (!knopf || !rahmen) return;
+    knopf.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.videoId}?autoplay=1&rel=0`;
+      f.title = box.dataset.videoTitel ?? 'Video';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.allowFullscreen = true;
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      rahmen.replaceChildren(f);
+      f.focus();
+    });
+  });
+</script>

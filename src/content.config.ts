@@ -19,6 +19,13 @@ const situationen = defineCollection({
     cta: z.object({ titel: z.string().max(70), text: z.string().max(220), button: z.string().max(30).optional() }).optional(),
     // Nächste Aktualitätsprüfung (JJJJ-MM-TT). Bei Jahreswerten spätestens der 15.01. des Folgejahres.
     pruefenBis: z.string().optional(),
+    // Erklärvideo (YouTube). Fehlt das Feld, erscheint nichts. Einbindung nur per Zwei-Klick (VideoEinbindung.astro).
+    video: z.object({
+      id: z.string().regex(/^[A-Za-z0-9_-]{11}$/), // YouTube-Video-ID
+      titel: z.string(),
+      dauer: z.string().regex(/^PT(\d+M)?(\d+S)?$/), // ISO 8601, z. B. PT4M27S
+      hochgeladen: z.string(), // JJJJ-MM-TT
+    }).optional(),
     // Handlungsaufrufe im Text (höchstens 2, am Ende des genannten H2-Abschnitts; src/lib/hinweise.mjs).
     hinweise: z.array(z.object({
       nach: z.string(),
