@@ -616,3 +616,17 @@ main:focus { outline: none; }
 .rt-download:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(31, 55, 95, 0.15); color: var(--a-tief); }
 .rt-download-text { display: flex; flex-direction: column; flex: 1; line-height: 1.35; }
 .rt-download-text span { font-size: 0.88rem; color: var(--text-leise); }
+
+/* Video (Zwei-Klick-Einbindung, VideoEinbindung.astro) */
+.video-box { max-width: 52rem; margin: 1.25rem 0 0; }
+.video-rahmen { position: relative; aspect-ratio: 16 / 9; background: var(--navy-tief); border-radius: 20px; overflow: hidden; box-shadow: 0 14px 34px rgba(31, 55, 95, 0.14); }
+.video-rahmen img, .video-rahmen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+.video-start { position: absolute; inset: 0; width: 100%; height: 100%; display: grid; place-items: end center; border: 0; padding: 0 0 9%; background: transparent; cursor: pointer; }
+.video-play { display: grid; place-items: center; width: 4.5rem; height: 4.5rem; border-radius: 50%; background: #fff; color: var(--navy); box-shadow: 0 8px 24px rgba(31, 55, 95, 0.35); transition: transform 0.2s var(--weich); }
+.video-play svg { margin-left: 3px; }
+.video-start:hover .video-play { transform: scale(1.06); }
+.video-start:focus-visible { outline: 3px solid #fff; outline-offset: -8px; }
+.video-hinweis { margin: 0.7rem 0 0; font-size: 0.88rem; line-height: 1.5; color: var(--text-leise); }
+.video-hinweis strong { color: var(--text); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .video-play { transition: none; } .video-start:hover .video-play { transform: none; } }
+@media (max-width: 40rem) { .video-rahmen { border-radius: 14px; } .video-play { width: 3.75rem; height: 3.75rem; } }
