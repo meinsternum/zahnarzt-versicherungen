@@ -7,6 +7,11 @@ status: freigegeben
 stand: "2026-11-16"
 pruefenBis: "2027-11-16"
 reihenfolge: 62
+video:
+  id: "zRu0XuaHoyo"
+  titel: "Praxisausfall: Wann zahlt die Versicherung, was sind Karenzzeit und Haftzeit?"
+  dauer: "PT4M9S"
+  hochgeladen: "2026-12-04"
 quellen:
   - titel: "Versicherungsbedingungen eines Versicherers zur Ertragsausfallversicherung für Freiberufler, Stand 01.08.2020"
   - titel: "Produktbroschüre eines Versicherers zur Praxisausfallversicherung, abgerufen am 16.11.2026"
