@@ -10,13 +10,17 @@ const laenge = m ? `${m[1] ?? 0}:${String(m[2] ?? 0).padStart(2, '0')} Min.` : '
 <section class="video-box" aria-label="Video zur Frage" data-video-id={id} data-video-titel={titel}>
   <div class="video-rahmen">
     <img src={vorschau} width="1280" height="720" alt="" loading="lazy" decoding="async" />
-    <button type="button" class="video-start" aria-label={`Video abspielen: ${titel}`}>
-      <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg></span>
-    </button>
+    <div class="video-schicht">
+      <p class="video-schicht-text">Mit dem Laden werden Daten an YouTube (Google) übertragen. <a href="/datenschutz#8-eingebettete-videos-youtube">Mehr in der Datenschutzerklärung</a></p>
+      <button type="button" class="video-start" aria-label={`Video von YouTube laden und abspielen: ${titel}`}>
+        <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg></span>
+        <span>Video laden</span>
+      </button>
+    </div>
   </div>
   <p class="video-hinweis">
     <strong>{titel}</strong>{laenge && <span> · {laenge}</span>}<br />
-    Mit dem Klick auf das Video lädst du es von YouTube (Google). Dabei werden Daten an Google übertragen, mehr dazu in der <a href="/datenschutz#8-eingebettete-videos-youtube">Datenschutzerklärung</a>. Ohne Klick findet keine Übertragung statt.
+    Ohne Klick auf „Video laden“ findet keine Übertragung an YouTube statt.
     <noscript> Ohne JavaScript: <a href={`https://www.youtube.com/watch?v=${id}`} rel="noopener">Video direkt auf YouTube öffnen</a>.</noscript>
   </p>
 </section>
