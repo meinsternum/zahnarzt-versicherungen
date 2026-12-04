@@ -1,6 +1,6 @@
 // Kontaktwege als reines JS, damit sie auch im Markdown-Plugin (astro.config) nutzbar sind.
-// Patrick setzt die endgültige Buchungs-URL später ein; bis dahin Buchungsseite von meinsternum.de.
-export const TERMIN_URL = 'https://meinsternum.de/online-buchen';
+// Eigene Online-Terminbuchung (Seite /termin).
+export const TERMIN_URL = '/termin';
 export const EMAIL = 'hallo@meinsternum.de';
 export const WHATSAPP_URL = 'https://wa.me/4922198654436';
 
