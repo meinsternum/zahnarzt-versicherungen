@@ -3,7 +3,7 @@ titel: "Datenschutz"
 status: freigegeben
 ---
 
-Stand: 16. November 2026
+Stand: 4. Dezember 2026
 
 Diese Erklärung gilt für die Website zahnarzt-versicherungen.de, ein Angebot der MEIN STERNUM Finanzberatung GmbH.
 
@@ -38,7 +38,7 @@ Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.
 
 ## 5. Cookies
 
-Diese Website setzt keine Cookies und verwendet keine Reichweitenmessung oder Marketing-Dienste. Es werden keine Schriften oder Inhalte von Drittanbietern nachgeladen.
+Diese Website setzt selbst keine Cookies und verwendet keine Reichweitenmessung oder Marketing-Dienste. Schriften und Inhalte von Drittanbietern werden nicht automatisch nachgeladen. Eine Ausnahme sind eingebettete YouTube-Videos, die erst nach deinem Klick geladen werden (siehe Abschnitt 8).
 
 <!-- Technisch geprüft am 16.11.2026: keine Anfragen an fremde Server auf Start-, Ratgeber-, Kontakt-, Über-uns- und Rechtsseiten. Bei Einbau eines Analyse-Werkzeugs oder Banners diesen Abschnitt ändern. -->
 
@@ -56,16 +56,26 @@ Für die Buchung eines Termins verlinken wir auf meinsternum.de/online-buchen. D
 
 Auf LinkedIn und Instagram verweisen wir nur mit einfachen Links. Es werden keine Inhalte dieser Dienste eingebunden, Daten fließen erst, wenn du einen Link anklickst.
 
-## 8. Deine Rechte
+## 8. Eingebettete Videos (YouTube)
+
+Auf einzelnen Seiten bieten wir ein Erklärvideo an, das bei YouTube liegt. Wir binden es in zwei Schritten ein: Beim Aufruf der Seite siehst du nur ein Vorschaubild, das auf unserem eigenen Server liegt. Es werden keine Daten an YouTube oder Google übertragen. Erst wenn du auf das Vorschaubild klickst, laden wir das Video von YouTube nach.
+
+Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Wir nutzen die erweiterte Datenschutzoption von YouTube (Adresse youtube-nocookie.com). Nach deinem Klick übertragen dein Browser und YouTube Daten, insbesondere deine IP-Adresse, Browser- und Geräteinformationen, die aufgerufene Seite und das Video, das du abspielst. YouTube kann dabei Informationen auf deinem Gerät speichern oder abrufen und Daten an Google LLC in den USA übermitteln. Google nutzt Daten nach eigenen Angaben auch für eigene Zwecke. Uns sind Umfang und Dauer dieser Verarbeitung nicht bekannt, wir haben darauf keinen Einfluss. Die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss zum EU-US Data Privacy Framework (Art. 45 DSGVO), dem Google LLC angeschlossen ist. Mehr dazu steht in der Datenschutzerklärung von Google: https://policies.google.com/privacy.
+
+Rechtsgrundlage ist deine Einwilligung durch den Klick auf das Vorschaubild (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG). Die Einwilligung ist freiwillig. Ohne Klick kannst du die Seite vollständig nutzen. Die Einwilligung gilt nur für den einen Seitenaufruf, wir speichern sie nicht. Du kannst sie widerrufen, indem du die Seite neu lädst oder schließt. Bereits bei YouTube gespeicherte Daten kannst du in den Einstellungen deines Google-Kontos und deines Browsers verwalten.
+
+<!-- Zur Prüfung durch Patrick bzw. Rechtsberatung vor Freigabe (kein Rechtsrat): Wortlaut orientiert an gängigen Mustern (eRecht24, IT-Recht-Kanzlei, Händlerbund). Zu prüfen: Google-Anschrift und DPF-Status von Google LLC (Stand dataprivacyframework.gov), Hinweis auf Einwilligungsbanner. Diesen Abschnitt zusammen mit dem ersten Video live schalten. Beim Einbau eines Cookie-Banners (CookieYes) Abschnitt 5 und 8 anpassen. -->
+
+## 9. Deine Rechte
 
 Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Erteilte Einwilligungen kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Eine formlose Nachricht an hallo@meinsternum.de genügt.
 
 Du hast außerdem das Recht, dich bei einer Aufsichtsbehörde zu beschweren (Art. 77 DSGVO). Für uns zuständig ist die Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2–4, 40213 Düsseldorf, Telefon 0211 38424-0, poststelle@ldi.nrw.de.
 
-## 9. Datensicherheit
+## 10. Datensicherheit
 
 Die Übertragung auf dieser Website erfolgt verschlüsselt über TLS. Unverschlüsselte E-Mail bietet keinen vollständigen Schutz vor Kenntnisnahme durch Dritte. Gesundheitsdaten solltest du nicht per E-Mail schicken.
 
-## 10. Änderungen
+## 11. Änderungen
 
 Wir passen diese Erklärung an, wenn sich unsere Dienste oder die Rechtslage ändern. Es gilt die jeweils hier veröffentlichte Fassung.

@@ -4,6 +4,7 @@ import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Foto from '../../components/Foto.astro';
 import CtaBlock from '../../components/CtaBlock.astro';
+import VideoEinbindung from '../../components/VideoEinbindung.astro';
 import BewertungKarte from '../../components/BewertungKarte.astro';
 import { datumDe } from '../../lib/datum';
 import { visible, isProduction, zeigeUeberUns } from '../../lib/status';
@@ -47,6 +48,18 @@ const jsonLd = [
   organisation(),
   person(),
   ...(d.faq.length ? [faqPage(d.faq)] : []),
+  ...(d.video ? [{
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: d.video.titel,
+    description: d.kurzantwort,
+    thumbnailUrl: `${SITE_URL}/video/${entry.id}.jpg`,
+    uploadDate: d.video.hochgeladen,
+    duration: d.video.dauer,
+    inLanguage: 'de',
+    embedUrl: `https://www.youtube-nocookie.com/embed/${d.video.id}`,
+    contentUrl: `https://www.youtube.com/watch?v=${d.video.id}`,
+  }] : []),
 ];
 const thema = themaVon(entry.id);
 const krumen = [{ name: 'Ratgeber', href: '/ratgeber' }, { name: thema.titel, href: themenPfad(thema.id) }, { name: d.titel, href: `/ratgeber/${entry.id}` }];
@@ -89,6 +102,7 @@ const krumenKopf = [{ name: 'Startseite', href: '/' }, ...krumen];
           <span class="kurzantwort-label">Kurz gesagt</span>
           <p>{d.kurzantwort}</p>
         </div>
+        {d.video && <VideoEinbindung id={d.video.id} titel={d.video.titel} dauer={d.video.dauer} vorschau={`/video/${entry.id}.jpg`} />}
       </div>
     </section>
 
