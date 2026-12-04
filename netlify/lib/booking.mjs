@@ -5,9 +5,9 @@ import { localDate, formatDayShortDe, localTime, addDays } from './tz.mjs';
 import { newId, newToken } from './store.mjs';
 import { templates } from './mail.mjs';
 
-// Beraterfotos liegen in public/termin-test/fotos/<id>.jpg
+// Beraterfotos liegen in public/termin/fotos/<id>.jpg
 const PHOTOS = new Set(['patrick', 'aileen', 'michael', 'steffen', 'alexios', 'fatma', 'henry', 'frank']);
-const photoOf = (id) => (PHOTOS.has(id) ? `/termin-test/fotos/${id}.jpg` : '');
+const photoOf = (id) => (PHOTOS.has(id) ? `/termin/fotos/${id}.jpg` : '');
 
 export class BookingError extends Error {
   constructor(code, message, status = 400) {

@@ -117,7 +117,7 @@ async function submit(e) {
     el('done-title').textContent = `${b.typeTitle} bei ${b.staffName}`;
     el('done-time').textContent = `${fmtDate(b.start)} um ${fmtTime(b.start).replace(' Uhr', '')}`;
     el('done-info').innerHTML = channelInfoHtml(b.channel, b.staffName, OFFICE_ADDRESS);
-    el('done-link').href = `/termin-test/termin?t=${encodeURIComponent(res.token)}`;
+    el('done-link').href = `/termin/verwalten?t=${encodeURIComponent(res.token)}`;
     show('done');
   } catch (ex) {
     err.textContent = ex.message;

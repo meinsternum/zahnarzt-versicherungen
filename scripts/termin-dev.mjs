@@ -5,7 +5,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import handler from '../netlify/functions/api.mjs';
 
-const PUBLIC = path.join(process.cwd(), 'public', 'termin-test');
+const PUBLIC = path.join(process.cwd(), 'public', 'termin');
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml' };
 const port = Number(process.env.PORT || 8888);
 
@@ -20,7 +20,7 @@ http
       res.writeHead(r.status, Object.fromEntries(r.headers));
       return res.end(Buffer.from(await r.arrayBuffer()));
     }
-    let rel = url.pathname.replace(/^\/termin-test/, '') || '/';
+    let rel = url.pathname.replace(/^\/termin/, '') || '/';
     if (rel.endsWith('/')) rel += 'index.html';
     const file = path.normalize(path.join(PUBLIC, rel));
     if (!file.startsWith(PUBLIC)) return res.writeHead(403).end();
@@ -32,4 +32,4 @@ http
       res.writeHead(404).end('Nicht gefunden');
     }
   })
-  .listen(port, () => console.log(`Demo läuft auf http://localhost:${port}/termin-test/`));
+  .listen(port, () => console.log(`Demo läuft auf http://localhost:${port}/termin/`));

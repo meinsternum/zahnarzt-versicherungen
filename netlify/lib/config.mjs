@@ -18,8 +18,8 @@ export const settings = {
   get siteUrl() {
     return process.env.SITE_URL || origin;
   },
-  bookPath: process.env.BOOK_PATH || '/termin-test',
-  managePath: process.env.MANAGE_PATH || '/termin-test/termin',
+  bookPath: process.env.BOOK_PATH || '/termin',
+  managePath: process.env.MANAGE_PATH || '/termin/verwalten',
 };
 
 let origin = 'http://localhost:8888';
@@ -112,13 +112,13 @@ export const externalLinks = [
   {
     title: 'Beratung zu bAV und bKV',
     description: 'Sebastian & Christoph helfen bei betrieblicher Altersvorsorge und betrieblicher Krankenversicherung für die Arztpraxis.',
-    photo: '/termin-test/fotos/gfbv.jpg',
+    photo: '/termin/fotos/gfbv.jpg',
     url: 'https://meetings-eu1.hubspot.com/meetings/sebastian-dreschmann/sternum-link-arbeitgebergesprach?uuid=b674b0eb-1344-42f8-a7fc-67d31c7cd421',
   },
   {
     title: 'Beratung zu Steuern',
     description: 'Gerrit hilft dir bei steuerlichen Fragen. Als externer Kooperationspartner berät er viele unserer Kund*innen.',
-    photo: '/termin-test/fotos/gerrit.jpg',
+    photo: '/termin/fotos/gerrit.jpg',
     url: 'https://outlook.office365.com/owa/calendar/sternum@wilde-partner.de/bookings/',
   },
 ];

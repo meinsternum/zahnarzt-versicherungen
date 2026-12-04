@@ -1,13 +1,12 @@
 ---
-// Online-Terminbuchung (Testphase, nur in der Vorschau). Skripte liegen in public/termin-test/js.
+// Online-Terminbuchung. Skripte liegen in public/termin/js.
 import Base from '../../layouts/Base.astro';
 import '../../styles/buchung.css';
 ---
 <Base
   title="Termin buchen | zahnarzt-versicherungen.de"
   description="Buche online deinen Beratungstermin bei meinsternum: per Zoom, telefonisch oder vor Ort in Köln."
-  path="/termin-test"
-  noindex
+  path="/termin"
 >
   <section class="buch-hero">
     <div class="rahmen">
@@ -85,5 +84,5 @@ import '../../styles/buchung.css';
     </section>
   </div>
   <div class="abstand-unten"></div>
-  <script is:inline type="module" src="/termin-test/js/app.js"></script>
+  <script is:inline type="module" src="/termin/js/app.js"></script>
 </Base>

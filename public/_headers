@@ -5,7 +5,5 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
 # Die Verwaltungsseite hat das geheime Token in der Adresse: keine Weitergabe an andere Seiten
-/termin-test/termin
-  Referrer-Policy: no-referrer
-/termin
+/termin/verwalten
   Referrer-Policy: no-referrer

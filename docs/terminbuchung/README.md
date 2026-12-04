@@ -1,14 +1,12 @@
 # Terminbuchung (Test)
 
-Eigene Online-Terminbuchung als Ersatz für die Wix-Buchung. Die Seite liegt unter `/termin-test/` (noindex, nicht verlinkt), die Funktionen unter `/api/*` (Netlify Functions in `netlify/functions`, Logik in `netlify/lib`). Buchungen liegen in Supabase, Termine in den Google-Kalendern des Teams.
-
-**Dieser Zweig ist nur für die Deploy-Vorschau gedacht und wird nicht in die Live-Seite übernommen.**
+Eigene Online-Terminbuchung als Ersatz für die Wix-Buchung. Die Seite liegt unter `/termin/` (Verwaltung eines Termins unter `/termin/verwalten`), die Funktionen unter `/api/*` (Netlify Functions in `netlify/functions`, Logik in `netlify/lib`). Buchungen liegen in Supabase, Termine in den Google-Kalendern des Teams.
 
 ## Lokal ausprobieren
 
 ```
 npm install
-npm run termin:dev     # http://localhost:8888/termin-test/
+npm run termin:dev     # http://localhost:8888/termin/
 npm run termin:test
 ```
 
@@ -45,9 +43,9 @@ In `netlify/lib/config.mjs` stehen **Platzhalter**, die Patrick bestätigen muss
 - Kalender-Adressen der Kolleg*innen (aktuell `@example.invalid` für Aileen, Eva, Kirsten, per Umgebungsvariable oder direkt in der Datei)
 - Sprechzeiten (aktuell Mo bis Fr 9 bis 17 Uhr), Mindestvorlauf 12 Stunden, Absagen online bis 2 Stunden vorher
 - Terminbeschreibungen und Mailtexte
-- Link zur Datenschutzerklärung in `public/termin-test/index.html` (`/datenschutz`)
+- Link zur Datenschutzerklärung in `public/termin/index.html` (`/datenschutz`)
 
-**Einbindung beim Livegang:** Die Buchungsseite (`public/termin-test/`) lässt sich als eigene Astro-Seite übernehmen oder per `<iframe>` einbetten. Pfade stehen in `BOOK_PATH` und `MANAGE_PATH` (Standard `/termin-test/`), die Website-Adresse in `SITE_URL`.
+**Einbindung beim Livegang:** Die Buchungsseite (`public/termin/`) lässt sich als eigene Astro-Seite übernehmen oder per `<iframe>` einbetten. Pfade stehen in `BOOK_PATH` und `MANAGE_PATH` (Standard `/termin` und `/termin/verwalten`), die Website-Adresse in `SITE_URL`.
 
 ## Offen (bewusst nicht im Prototyp)
 

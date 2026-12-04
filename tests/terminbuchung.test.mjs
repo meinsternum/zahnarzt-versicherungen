@@ -94,7 +94,7 @@ test('Buchen: Kalender, Speicher, zwei Mails, Doppelbuchung wird verhindert', as
   assert.ok(r.token);
   assert.deepEqual(events[0].slice(0, 2), ['create', 'patrick']);
   assert.deepEqual(outbox.map((m) => m.to).sort(), ['anna@example.com', 'hallo@meinsternum.de']);
-  assert.ok(outbox.find((m) => m.to === 'anna@example.com').text.includes('/termin?t='));
+  assert.ok(outbox.find((m) => m.to === 'anna@example.com').text.includes('/termin/verwalten?t='));
   await assert.rejects(() => createBooking(deps, input(start, { email: 'b@example.com' }), NOW), (e) => e.code === 'slot_unavailable');
   // überlappender Termin (09:30) ist ebenfalls blockiert
   await assert.rejects(() => createBooking(deps, input(zonedToUtc('2026-11-17', '09:30')), NOW), (e) => e.code === 'slot_unavailable');
