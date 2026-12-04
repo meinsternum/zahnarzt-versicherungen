@@ -22,15 +22,15 @@ quellen:
     url: "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/berufsunfaehigkeit-wie-sie-sich-gegen-verlust-des-einkommens-absichern-13931"
 faq:
   - frage: "Nennt das Gesetz eine Höhe für die BU-Rente?"
-    antwort: "Nein. Der Versicherer muss die vereinbarten Leistungen erbringen (§ 172 Abs. 1 VVG). Einen Betrag oder eine Prozentgrenze nennt das Gesetz nicht, die Höhe legst du im Vertrag fest."
+    antwort: "Nein. Der Versicherer muss die vereinbarten Leistungen erbringen. Einen Betrag oder eine Prozentgrenze nennt das Gesetz nicht, die Höhe legst du im Vertrag fest."
   - frage: "Wie rechne ich die BU-Rente neben dem Versorgungswerk?"
-    antwort: "Laufende Ausgaben und Verpflichtungen, die bei Berufsunfähigkeit weiterlaufen, minus die Leistung, die dir dein Versorgungswerk zahlen würde. Rechne zwei Fälle, mit und ohne diese Leistung, denn in den Beispielsatzungen aus Westfalen-Lippe und Niedersachsen zahlt das Versorgungswerk erst, wenn du die zahnärztliche Tätigkeit ganz aufgibst."
+    antwort: "Laufende Ausgaben und Verpflichtungen, die bei Berufsunfähigkeit weiterlaufen, minus die Leistung, die dir dein Versorgungswerk zahlen würde. Rechne zwei Fälle, mit und ohne diese Leistung, denn zum Beispiel nach den Satzungen aus Westfalen-Lippe und Niedersachsen zahlt das Versorgungswerk erst, wenn du die zahnärztliche Tätigkeit ganz aufgibst."
   - frage: "Wie berechnet das Versorgungswerk meine BU-Rente?"
-    antwort: "Das regelt die Satzung. In Westfalen-Lippe werden bis zum Monat vor dem 62. Geburtstag weitere Beiträge unterstellt (§ 53 Abs. 1). In Niedersachsen beträgt die Rente 80 Prozent der Anwartschaft auf Altersrente, bei einem Leistungsfall vor 65 mit zugerechneten Anwartschaften (§§ 15 Abs. 6, 17 Abs. 1). Am einfachsten fragst du dein Versorgungswerk nach deinem aktuellen Wert."
+    antwort: "Das regelt die Satzung. Beispielsweise in Westfalen-Lippe wird so gerechnet, als hättest du bis zum Monat vor dem 62. Geburtstag weiter Beiträge gezahlt. In Niedersachsen beträgt die Rente 80 Prozent der Altersrente, die du bis dahin erworben hast, bei einem Leistungsfall vor 65 mit zugerechneten Anwartschaften. Am einfachsten fragst du dein Versorgungswerk nach deinem aktuellen Wert."
   - frage: "Wird die private BU-Rente auf das Versorgungswerk angerechnet?"
-    antwort: "In den Regeln zur Berufsunfähigkeit der Satzungen aus Westfalen-Lippe und Niedersachsen ist keine Anrechnung einer privaten BU-Rente vorgesehen. Frag bei deinem Versorgungswerk nach, wie es dort geregelt ist."
+    antwort: "Zum Beispiel in den Regeln zur Berufsunfähigkeit der Satzungen aus Westfalen-Lippe und Niedersachsen ist keine Anrechnung einer privaten BU-Rente vorgesehen. Frag bei deinem Versorgungswerk nach, wie es dort geregelt ist."
   - frage: "Wird die BU-Rente besteuert?"
-    antwort: "Ja, aber je nach Art der Rente unterschiedlich. Das Einkommensteuergesetz unterscheidet zwischen einem Besteuerungsanteil nach dem Jahr des Rentenbeginns und einem Ertragsanteil (§ 22 Nr. 1 Satz 3 Buchst. a EStG). Welche Regel für deine Rente gilt, klärt deine Steuerberatung."
+    antwort: "Ja, aber je nach Art der Rente unterschiedlich. Das Einkommensteuergesetz unterscheidet zwischen einem Besteuerungsanteil, der vom Jahr des Rentenbeginns abhängt, und einem Ertragsanteil. Welche Regel für deine Rente gilt, klärt deine Steuerberatung."
   - frage: "Muss die Rente später mitwachsen?"
     antwort: "Dein Bedarf wächst meist mit Familie, Praxis und Einkommen. Ob du die Rente später ohne neue Gesundheitsprüfung erhöhen kannst, regelt die Nachversicherungsgarantie in deinem Vertrag."
 verwandt:
@@ -53,18 +53,18 @@ cta:
   button: "Erstgespräch buchen"
 ---
 
-„Wie viel BU-Rente brauche ich eigentlich?“ Eine Zahl dafür steht nirgends im Gesetz, und eine Faustregel nennen wir bewusst nicht. Die Höhe hängt von deinen Ausgaben ab und davon, was dein Versorgungswerk im Ernstfall wirklich zahlt. Diese Seite zeigt, wie wir das mit Zahnärzt\*innen rechnen.
+„Wie viel BU-Rente brauche ich eigentlich?“ Eine Zahl dafür steht nirgends im Gesetz, und eine Faustregel nennen wir bewusst nicht. Die Höhe hängt von deinen Ausgaben ab und davon, was dein Versorgungswerk im Ernstfall wirklich zahlt. Hier erklären wir, wie wir die Rente aus der privaten Berufsunfähigkeitsversicherung, kurz BU, mit Zahnärzt\*innen rechnen.
 
 ## Was sagt das Gesetz zur Höhe?
 
-Nichts Konkretes. Der Versicherer muss bei einer Berufsunfähigkeit nach Versicherungsbeginn die vereinbarten Leistungen erbringen (§ 172 Abs. 1 VVG). Die Höhe steht in deinem Vertrag. Einen Betrag, eine Prozentgrenze oder eine Anrechnung des Versorgungswerks enthält das Gesetz nicht.
+Nichts Konkretes. Der Versicherer muss bei einer Berufsunfähigkeit nach Versicherungsbeginn die vereinbarten Leistungen erbringen. Die Höhe steht in deinem Vertrag. Einen Betrag oder eine Prozentgrenze enthält das Gesetz nicht, und auch keine Anrechnung des Versorgungswerks, also keine Regel, nach der die Rente des Versorgungswerks die private Rente kürzt.
 
 ## Wie rechnest du deine BU-Rente?
 
 Die Grundidee: Was läuft weiter, wenn dein Einkommen ausfällt?
 
 1. **Laufende Ausgaben:** Wohnen, Lebenshaltung, Kranken- und Pflegeversicherung, Altersvorsorge. Die Verbraucherzentrale beschreibt als Maßstab genau diese Ausgaben, die auch nach Eintritt der Berufsunfähigkeit weiterlaufen.
-2. **Verpflichtungen:** Darlehen für Wohnung oder Praxis, Unterhalt für Partner\*in oder Kinder. Sie ändern sich, etwa bei Familiengründung oder Niederlassung.
+2. **Verpflichtungen:** Darlehen für Wohnung oder Praxis, Unterhalt für Partnerin, Partner oder Kinder. Sie ändern sich, etwa bei Familiengründung oder Niederlassung.
 3. **Leistung des Versorgungswerks:** Sie wird abgezogen, soweit sie dir im Ernstfall tatsächlich zusteht.
 4. **Steuer:** Sie entscheidet, was netto ankommt.
 
@@ -72,23 +72,30 @@ Ob ein Versicherer eine Höchstrente oder Einkommensnachweise verlangt, steht in
 
 ## Was trägt das Versorgungswerk bei?
 
-Jedes Versorgungswerk rechnet anders. In Westfalen-Lippe ergibt sich die Rente aus deinen erworbenen Anwartschaften plus den Anwartschaften, die du bis zum Monat vor deinem 62. Geburtstag mit dem Beitrag des letzten abgelaufenen Geschäftsjahrs noch erworben hättest (Satzung § 53 Abs. 1). Bei ruhender oder befreiter Mitgliedschaft wird nichts hinzugerechnet (§ 53 Abs. 3). Die BU-Rente gibt es dort nur, solange du noch keine Altersrente beziehen kannst, vorgezogen ist das ab 62 möglich (§§ 38, 41 Abs. 1). Für die Rechnung heißt das: Ab 62 bleibt dort nur die gekürzte vorgezogene Altersrente. In Niedersachsen beträgt die Rente bei völliger Berufsunfähigkeit 80 Prozent der Anwartschaft auf Altersrente (ABH § 17 Abs. 1), bei einem Leistungsfall vor 65 mit zugerechneten Anwartschaften aus dem Durchschnitt der letzten 60 Monatsbeiträge (§ 15 Abs. 6). Mit dem Rentenalter läuft sie als Altersrente in gleicher Höhe weiter (§ 17 Abs. 3).
+Jedes Versorgungswerk rechnet anders. Wir zeigen es dir beispielsweise an zwei Satzungen.
+
+**Beispiel Westfalen-Lippe.** Die Rente ergibt sich aus deinen erworbenen Anwartschaften, also den Rentenansprüchen, die du mit deinen Beiträgen schon erworben hast. Dazu kommen die Anwartschaften, die du bis zum Monat vor deinem 62. Geburtstag mit dem Beitrag des letzten abgelaufenen Geschäftsjahrs noch erworben hättest. Ruht deine Mitgliedschaft oder bist du befreit, wird nichts hinzugerechnet. Die BU-Rente gibt es dort nur, solange du noch keine Altersrente beziehen kannst, vorgezogen ist das ab 62 möglich. Für die Rechnung heißt das: Ab 62 bleibt dort nur die gekürzte vorgezogene Altersrente.
+
+**Beispiel Niedersachsen.** Bei völliger Berufsunfähigkeit beträgt die Rente 80 Prozent der Anwartschaft auf Altersrente. Tritt der Fall vor deinem 65. Geburtstag ein, werden Anwartschaften hinzugerechnet, und zwar aus dem Durchschnitt deiner letzten 60 Monatsbeiträge. Mit dem Rentenalter läuft die Rente als Altersrente in gleicher Höhe weiter.
 
 Einen Betrag kannst du der Satzung allein nicht entnehmen. Der einfachste Weg: Frag dein Versorgungswerk, welche Rente dir bei Berufsunfähigkeit heute zustünde. Eine Anrechnung einer privaten BU-Rente ist in den Regeln zur Berufsunfähigkeit beider Satzungen nicht vorgesehen.
 
-Wichtig ist an der Stelle: In den Beispielsatzungen aus Westfalen-Lippe und Niedersachsen zahlt das Versorgungswerk erst, wenn du gar nicht mehr zahnärztlich tätig sein kannst und die Tätigkeit aufgibst. Warum, steht auf [Reicht die BU-Rente des Versorgungswerks für Zahnärzt\*innen?](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen). Deshalb rechnen wir immer zwei Fälle.
+Wichtig ist an der Stelle: In den beiden Beispielsatzungen zahlt das Versorgungswerk erst, wenn du gar nicht mehr zahnärztlich tätig sein kannst und die Tätigkeit aufgibst. Warum das so ist, erklären wir bei der Frage, ob [die BU-Rente des Versorgungswerks für Zahnärzt\*innen reicht](/ratgeber/berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen). Deshalb rechnen wir immer zwei Fälle.
 
 ## Wie sieht das in Zahlen aus?
 
-*Fiktives Beispiel mit erfundenen Zahlen, keine Empfehlung und kein Richtwert:* Dr. S. ist angestellte Zahnärztin. Ihre monatlichen Ausgaben, die bei Berufsunfähigkeit weiterlaufen: Wohnen und Darlehensrate 1.500 Euro, Lebenshaltung 1.300 Euro, Kranken- und Pflegeversicherung 450 Euro, Altersvorsorge 350 Euro, Sonstiges 400 Euro, zusammen 4.000 Euro.
+*Fiktives Beispiel, kein Richtwert und keine Empfehlung.*
 
-Fall A: Ihr Versorgungswerk teilt mit, dass ihr bei Berufsunfähigkeit 1.700 Euro zustünden (erfunden). Lücke: 4.000 − 1.700 = 2.300 Euro im Monat, vor Steuern. Fall B: Das Versorgungswerk zahlt nicht, weil die Voraussetzungen nicht erfüllt sind. Lücke: 4.000 Euro im Monat, vor Steuern.
+Dr. S. ist angestellte Zahnärztin. Ihre monatlichen Ausgaben, die bei Berufsunfähigkeit weiterlaufen: Wohnen und Darlehensrate 1.500 Euro, Lebenshaltung 1.300 Euro, Kranken- und Pflegeversicherung 450 Euro, Altersvorsorge 350 Euro, Sonstiges 400 Euro, zusammen 4.000 Euro.
+
+- **Fall A:** Ihr Versorgungswerk teilt mit, dass ihr bei Berufsunfähigkeit 1.700 Euro zustünden. Lücke: 4.000 − 1.700 = 2.300 Euro im Monat, vor Steuern.
+- **Fall B:** Das Versorgungswerk zahlt nicht, weil die Voraussetzungen nicht erfüllt sind. Lücke: 4.000 Euro im Monat, vor Steuern.
 
 Der Abstand zwischen beiden Fällen ist der eigentliche Punkt. Wer nur mit Fall A rechnet, verlässt sich darauf, dass das Versorgungswerk im Ernstfall zahlt.
 
 ## Wird die BU-Rente besteuert?
 
-Ja, aber nicht immer gleich. Das Einkommensteuergesetz unterscheidet zwei Wege (§ 22 Nr. 1 Satz 3 Buchst. a EStG). Renten unter anderem aus berufsständischen Versorgungseinrichtungen werden mit einem Anteil besteuert, der vom Jahr des Rentenbeginns abhängt, für 2026 sind es 84 Prozent. Andere Leibrenten werden nur mit ihrem Ertragsanteil besteuert, für zeitlich begrenzte Renten gibt es dafür eine eigene Tabelle (§ 55 Abs. 2 EStDV). Welche Regel für deine konkrete Rente gilt, klärt deine Steuerberatung. In der Rechnung solltest du die Steuer aber nicht vergessen.
+Ja, aber nicht immer gleich. Das Einkommensteuergesetz unterscheidet zwei Wege. Renten unter anderem aus berufsständischen Versorgungseinrichtungen wie dem Versorgungswerk werden mit einem Besteuerungsanteil besteuert. Das ist der Teil der Rente, der steuerpflichtig ist, und er hängt vom Jahr des Rentenbeginns ab. Für 2026 sind es 84 Prozent. Andere Leibrenten, also Renten, die an das Leben einer Person geknüpft sind, werden nur mit ihrem Ertragsanteil besteuert, also mit dem Teil, der als Ertrag gilt. Für zeitlich begrenzte Renten gibt es dafür eine eigene Tabelle. Welche Regel für deine konkrete Rente gilt, klärt deine Steuerberatung. In der Rechnung solltest du die Steuer aber nicht vergessen.
 
 ## Worauf du achten kannst
 
@@ -96,7 +103,7 @@ Ja, aber nicht immer gleich. Das Einkommensteuergesetz unterscheidet zwei Wege (
 - Rechne zwei Fälle: mit und ohne Versorgungswerk.
 - Frag dein Versorgungswerk nach deiner heutigen BU-Rente.
 - Plane die Steuer ein.
-- Achte auf eine Nachversicherungsgarantie, damit die Rente mitwachsen kann. Mehr dazu auf [Wann solltest du als Zahnärzt\*in eine BU abschließen?](/ratgeber/berufsunfaehigkeit-zahnaerztin-berufsstart).
+- Achte auf eine Nachversicherungsgarantie, damit die Rente ohne neue Gesundheitsprüfung mitwachsen kann. Wie sie funktioniert, erklären wir bei der Frage, [wann du als Zahnärztin oder Zahnarzt eine BU abschließen solltest](/ratgeber/berufsunfaehigkeit-zahnaerztin-berufsstart).
 
 ## Unsere Einschätzung
 
@@ -106,4 +113,4 @@ Wir empfehlen, die BU-Rente so zu planen, dass sie auch im ungünstigen Fall ohn
 
 Die richtige BU-Rente ergibt sich aus deinen Zahlen, nicht aus einer Faustregel. Rechne mit und ohne Versorgungswerk, dann siehst du, wie groß deine Lücke im ungünstigen Fall ist. Ein Gespräch lohnt sich, wenn du die Rechnung einmal mit jemandem durchgehen willst, der sie oft macht.
 
-*Dieser Beitrag ist eine allgemeine Information und keine individuelle Beratung. Stand: 16.11.2026. Grundlagen sind Gesetz, Satzungen und Verbraucherzentrale (siehe Quellen mit dem jeweiligen Stand). Das Beispiel ist fiktiv, maßgeblich sind deine Satzung und dein Vertrag.*
+*Allgemeine Information, keine individuelle Beratung oder Steuerberatung. Stand: 16.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen und die Satzung deines Versorgungswerks.*
