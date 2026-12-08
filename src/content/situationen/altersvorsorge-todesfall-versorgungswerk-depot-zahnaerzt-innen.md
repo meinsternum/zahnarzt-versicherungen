@@ -34,6 +34,7 @@ faq:
   - frage: "Gilt für den Ehegatten etwas Besonderes beim Altersvorsorgedepot?"
     antwort: "Ja. Fließt das geförderte Geld im Todesfall in einen Altersvorsorgevertrag des Ehepartners, müssen keine Zulagen zurückgezahlt werden. Voraussetzung ist unter anderem, dass ihr nicht dauerhaft getrennt gelebt und in der EU oder im EWR gewohnt habt."
 verwandt:
+  - altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen
   - altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen
   - berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
