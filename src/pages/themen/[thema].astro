@@ -2,7 +2,6 @@
 // Themen-Übersichtsseite: alle Fragen eines Themas mit Kurzantwort (Hub für SEO/GEO und Navigation).
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import Icon from '../../components/Icon.astro';
 import CtaBlock from '../../components/CtaBlock.astro';
 import BewertungKarte from '../../components/BewertungKarte.astro';
 import { visible } from '../../lib/status';
@@ -49,13 +48,12 @@ const Text = texte[`../../texte/themen/${g.id}.md`]?.Content;
         </nav>
         <div class="a-hero-raster t-hero-raster">
           <div class="a-hero-text">
-            <p class="t-marke"><Icon name={g.icon} size={16} />Thema</p>
+            <p class="t-marke">Thema</p>
             <h1>{titel}</h1>
-            <p class="t-einleitung">{g.beschreibung} {g.seiten.length === 1 ? 'Hier findest du die erste Frage dazu, kurz beantwortet und mit Quellen. Weitere folgen.' : `Hier findest du ${g.seiten.length} Fragen dazu, jede kurz beantwortet und mit Quellen.`}</p>
+            <p class="t-einleitung">{g.beschreibung} Hier findest du Antworten auf häufige Fragen dazu, jeweils kurz erklärt und mit Quellen.</p>
             <BewertungKarte class="bk-hero" />
           </div>
-          <!-- Platz rechts: derzeit Themen-Symbol, später Video (16:9) an gleicher Stelle -->
-          <div class="t-kachel" aria-hidden="true"><Icon name={g.icon} size={84} /></div>
+          <!-- Platz rechts bleibt frei; später ggf. Video (16:9) -->
         </div>
       </div>
       <svg class="a-welle" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V30C240 0 480 0 720 22s480 30 720 8V60z" /></svg>
