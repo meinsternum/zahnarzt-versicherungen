@@ -1,6 +1,8 @@
-// Seitenzählung: erhöht den Zähler für (heute, Seitenpfad). Antwortet immer leer mit 204.
-// Gespeichert: Tag, Pfad, Anzahl. Nicht gespeichert und nicht geloggt: IP, User-Agent, Referrer, Kennungen.
+// Seitenzählung: erhöht den Zähler für (heute, Seitenpfad, Herkunftskategorie). Antwortet immer leer mit 204.
+// Gespeichert: Tag, Pfad, Kategorie aus fester Liste, Anzahl.
+// Nicht gespeichert und nicht geloggt: IP, User-Agent, Referrer-Adresse, utm-Wert, Kennungen.
 import { onNetlify } from '../lib/env.mjs';
+import { sauberQuelle } from '../../src/lib/herkunft.mjs';
 import { statistikSpeicher, istBot, sauberPfad, tagBerlin, bremse, kleinerBody } from '../lib/statistik.mjs';
 
 export const config = { path: '/fn/zaehlen' };
@@ -17,8 +19,9 @@ export default async function handler(req) {
   const body = await kleinerBody(req, 300);
   const pfad = sauberPfad(body?.pfad);
   if (!pfad || !darf()) return leer();
+  const quelle = sauberQuelle(body?.quelle);
   try {
-    await statistikSpeicher().zaehlen(tagBerlin(), pfad);
+    await statistikSpeicher().zaehlen(tagBerlin(), pfad, quelle);
   } catch {
     console.error('zaehlen: Speichern fehlgeschlagen');
   }

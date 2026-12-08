@@ -9,7 +9,8 @@
     "preview": "astro preview",
     "pruefen": "node scripts/pruefung.mjs",
     "termin:dev": "node scripts/termin-dev.mjs",
-    "termin:test": "node --test tests/terminbuchung.test.mjs"
+    "termin:test": "node --test tests/terminbuchung.test.mjs",
+    "statistik:test": "node --test tests/statistik-herkunft.test.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.0",
