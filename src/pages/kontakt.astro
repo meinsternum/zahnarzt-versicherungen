@@ -14,7 +14,7 @@ const jsonLd = [
 ];
 const firma = mitMarke(O.name);
 const profile = SOCIAL.filter((s) => s.url);
-const LINKTEXT: Record<string, string> = { WhatsApp: 'Nachricht schreiben', LinkedIn: 'Profil von meinsternum', Instagram: 'Profil von Patrick Senn' };
+const LINKTEXT: Record<string, string> = { WhatsApp: 'Nachricht schreiben', LinkedIn: 'Profil von meinsternum', Instagram: 'Profil von Patrick Senn', YouTube: 'Kanal mit Erklärvideos' };
 const fehlend = SOCIAL.filter((s) => !s.url).map((s) => s.name);
 ---
 <Base title="Kontakt | zahnarzt-versicherungen.de" description="So erreichst du das Team hinter zahnarzt-versicherungen.de: Termin online wählen, Telefon, E-Mail oder vor Ort in Köln." path="/kontakt" jsonLd={jsonLd} krumen={[{ name: 'Kontakt', href: '/kontakt' }]} krumenImKopf>

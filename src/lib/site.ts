@@ -31,4 +31,5 @@ export const SOCIAL: { name: string; url: string }[] = [
   { name: 'WhatsApp', url: 'https://wa.me/4922198654436' },
   { name: 'LinkedIn', url: 'https://www.linkedin.com/company/mein-sternum' },
   { name: 'Instagram', url: 'https://www.instagram.com/patrick.senn.meinsternum/' },
+  { name: 'YouTube', url: 'https://www.youtube.com/@zahnarzt-versicherungen' },
 ];
