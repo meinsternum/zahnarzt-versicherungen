@@ -1,12 +1,15 @@
 // Seitenzählung und anonymes Einwilligungsprotokoll (Auftrag Tracking Start, 08.12.2026).
-// Gespeichert wird nur, was hier steht: Zählung = Tag, Seitenpfad, Anzahl.
+// Gespeichert wird nur, was hier steht: Zählung = Tag, Seitenpfad, Herkunftskategorie (feste Liste), Anzahl.
 // Protokoll = Zeitpunkt, Aktion, Entscheidung je Kategorie, Textversionen.
-// Keine IP-Adresse, kein User-Agent, kein Referrer, keine Kennung. Nichts davon wird geloggt.
+// Keine IP-Adresse, kein User-Agent, keine Referrer-Adresse, kein utm-Wert, keine Kennung. Nichts davon wird geloggt.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { useSupabase, onNetlify, dataDir } from './env.mjs';
+import { QUELLE_UNBEKANNT } from '../../src/lib/herkunft.mjs';
 
 export const PROTOKOLL_AUFBEWAHRUNG_JAHRE = 3;
+// Seitenzählung (nur zusammengefasste Zahlen ohne Personenbezug): zwei Jahre, reicht für Quartals- und Vorjahresvergleich.
+export const ZAEHLUNG_AUFBEWAHRUNG_JAHRE = 2;
 
 // Offensichtliche Crawler und Vorschau-Dienste. Die Kennung wird nur geprüft, nie gespeichert.
 const BOT = /bot|crawl|spider|slurp|scrape|preview|fetch|monitor|lighthouse|pagespeed|headless|phantom|python|curl|wget|httpclient|java\/|go-http|axios|node-fetch|facebookexternalhit|whatsapp|telegram|discord|embedly|bingpreview|gptbot|perplexity|claude|anthropic|ccbot|bytespider|semrush|ahrefs|mj12|dataforseo|ubersuggest/i;
@@ -47,8 +50,17 @@ function supabase(url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SER
     return res.status === 204 || prefer === 'return=minimal' ? null : res.json();
   };
   return {
-    zaehlen: (tag, pfad) => call('POST', 'rpc/seitenaufruf_zaehlen', { p_tag: tag, p_pfad: pfad }),
-    auswerten: (abTag) => call('GET', `seitenaufrufe?tag=gte.${abTag}&select=tag,pfad,anzahl&order=tag`, null, 'count=none'),
+    zaehlen: (tag, pfad, quelle) => call('POST', 'rpc/seitenaufruf_zaehlen', { p_tag: tag, p_pfad: pfad, p_quelle: quelle }),
+    // Seitenweise lesen: Supabase liefert höchstens 1000 Zeilen je Abfrage.
+    auswerten: async (abTag) => {
+      const alle = [];
+      for (let von = 0; ; von += 1000) {
+        const teil = await call('GET', `seitenaufrufe?tag=gte.${abTag}&select=tag,pfad,quelle,anzahl&order=tag,pfad,quelle&limit=1000&offset=${von}`, null, 'count=none');
+        alle.push(...teil);
+        if (teil.length < 1000) return alle;
+      }
+    },
+    zaehlungLoeschenVor: (tag) => call('DELETE', `seitenaufrufe?tag=lt.${tag}`),
     protokollieren: (zeile) => call('POST', 'einwilligungsprotokoll', zeile),
     protokollLoeschenVor: (iso) => call('DELETE', `einwilligungsprotokoll?zeitpunkt=lt.${encodeURIComponent(iso)}`),
   };
@@ -61,13 +73,17 @@ function dateien(dir = dataDir()) {
   let kette = Promise.resolve();
   const nacheinander = (fn) => (kette = kette.then(fn, fn));
   return {
-    zaehlen: (tag, pfad) => nacheinander(async () => {
+    zaehlen: (tag, pfad, quelle) => nacheinander(async () => {
       const rows = await lesen('seitenaufrufe.json');
-      const r = rows.find((x) => x.tag === tag && x.pfad === pfad);
-      if (r) r.anzahl += 1; else rows.push({ tag, pfad, anzahl: 1 });
+      const r = rows.find((x) => x.tag === tag && x.pfad === pfad && (x.quelle || QUELLE_UNBEKANNT) === quelle);
+      if (r) r.anzahl += 1; else rows.push({ tag, pfad, quelle, anzahl: 1 });
       await schreiben('seitenaufrufe.json', rows);
     }),
-    auswerten: async (abTag) => (await lesen('seitenaufrufe.json')).filter((r) => r.tag >= abTag),
+    auswerten: async (abTag) => (await lesen('seitenaufrufe.json')).filter((r) => r.tag >= abTag).map((r) => ({ quelle: QUELLE_UNBEKANNT, ...r })),
+    zaehlungLoeschenVor: (tag) => nacheinander(async () => {
+      const rows = await lesen('seitenaufrufe.json');
+      await schreiben('seitenaufrufe.json', rows.filter((r) => r.tag >= tag));
+    }),
     protokollieren: (zeile) => nacheinander(async () => {
       const rows = await lesen('einwilligungsprotokoll.json');
       rows.push({ zeitpunkt: new Date().toISOString(), ...zeile });
@@ -90,6 +106,12 @@ export function statistikSpeicher() {
   return speicher;
 }
 export const setzeStatistikSpeicher = (s) => (speicher = s);
+
+export async function alteZaehlungLoeschen(now = Date.now()) {
+  const grenze = new Date(now);
+  grenze.setUTCFullYear(grenze.getUTCFullYear() - ZAEHLUNG_AUFBEWAHRUNG_JAHRE);
+  await statistikSpeicher().zaehlungLoeschenVor(tagBerlin(grenze.getTime()));
+}
 
 export async function altesProtokollLoeschen(now = Date.now()) {
   const grenze = new Date(now);

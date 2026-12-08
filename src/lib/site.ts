@@ -45,4 +45,4 @@ export const STATISTIK_MIT_EINWILLIGUNG = false;
 // Versionen landen im anonymen Einwilligungsprotokoll. Bei jeder Textänderung hochsetzen;
 // eine neue Dialogversion fragt alle Besucher*innen erneut.
 export const DIALOG_VERSION = '2026-12-08';
-export const DATENSCHUTZ_VERSION = '2026-12-08';
+export const DATENSCHUTZ_VERSION = '2026-12-08b';

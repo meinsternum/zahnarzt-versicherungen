@@ -2,7 +2,10 @@
 // Eigener Einwilligungsdialog (kein Fremdskript, kein Cookie) und die einfache Seitenzählung.
 // Entscheidung liegt nur im Browser (localStorage „zv-einwilligung“) und wird zusätzlich anonym protokolliert
 // (/fn/einwilligung: Zeitpunkt, Aktion, Kategorien, Versionen). Fällt das Protokoll aus, gilt die Entscheidung trotzdem.
-// Seitenzählung: sendet nur den Seitenpfad an /fn/zaehlen, speichert für Besucher*innen nichts auf dem Gerät.
+// Seitenzählung: sendet nur den Seitenpfad und eine Herkunftskategorie aus fester Liste an /fn/zaehlen
+// (Zuordnung im Browser, src/lib/herkunft.mjs; Referrer und utm-Wert verlassen den Browser nicht).
+// Für Besucher*innen wird nichts auf dem Gerät gespeichert.
+import { herkunftBestimmen } from '../lib/herkunft.mjs';
 import { EINWILLIGUNGSDIALOG_AKTIV, SEITENZAEHLUNG_AKTIV, STATISTIK_MIT_EINWILLIGUNG, DIALOG_VERSION, DATENSCHUTZ_VERSION } from '../lib/site';
 interface Props { pfad: string }
 const { pfad } = Astro.props;
@@ -14,6 +17,7 @@ const einstellungen = JSON.stringify({
   datenschutzVersion: DATENSCHUTZ_VERSION,
   pfad,
 });
+const herkunftSkript = `var zvHerkunft = ${herkunftBestimmen.toString()};`;
 ---
 {EINWILLIGUNGSDIALOG_AKTIV && (
   <section id="einwilligung" class="einwilligung" role="dialog" aria-modal="false" aria-labelledby="einwilligung-titel" aria-describedby="einwilligung-text" hidden>
@@ -54,6 +58,7 @@ const einstellungen = JSON.stringify({
   </section>
 )}
 <script is:inline type="application/json" id="einwilligung-daten" set:html={einstellungen} />
+<script is:inline set:html={herkunftSkript} />
 <script is:inline>
   (function () {
     var E = JSON.parse(document.getElementById('einwilligung-daten').textContent);
@@ -78,6 +83,9 @@ const einstellungen = JSON.stringify({
     };
 
     // ---------- Seitenzählung ----------
+    // Herkunft beim Laden bestimmen; gesendet wird nur die Kategorie (z. B. „chatgpt“, „google“, „direkt“).
+    var quelle = 'direkt';
+    try { quelle = zvHerkunft(new URLSearchParams(location.search).get('utm_source'), document.referrer, location.hostname); } catch (e) { quelle = 'sonstige'; }
     var gezaehlt = false;
     function zaehlen() {
       if (gezaehlt || !E.zaehlen) return;
@@ -85,7 +93,7 @@ const einstellungen = JSON.stringify({
       if (lesen(NICHT_ZAEHLEN) === '1' || navigator.webdriver || navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return;
       gezaehlt = true;
       try {
-        fetch('/fn/zaehlen', { method: 'POST', body: JSON.stringify({ pfad: E.pfad }), headers: { 'Content-Type': 'text/plain' }, keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store' }).catch(function () {});
+        fetch('/fn/zaehlen', { method: 'POST', body: JSON.stringify({ pfad: E.pfad, quelle: quelle }), headers: { 'Content-Type': 'text/plain' }, keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store' }).catch(function () {});
       } catch (e) {}
     }
     // Eigene Aufrufe ausschließen: Adresse einmal mit ?nicht-zaehlen=an öffnen (zurück mit =aus).
