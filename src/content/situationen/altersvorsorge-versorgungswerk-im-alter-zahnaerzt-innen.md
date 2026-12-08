@@ -36,6 +36,8 @@ faq:
   - frage: "Wie groß ist meine Rentenlücke?"
     antwort: "Das ist deine eigene Rechnung: Bedarf im Ruhestand in heutigen Preisen minus die erwarteten Renten. Rechne zwei Fälle, mit und ohne Anpassung der Rente an die Preise."
 verwandt:
+  - altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen
+  - altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen
   - berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen
   - berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen
   - pkv-oder-gkv-wechsel-zahnaerzt-innen

@@ -36,6 +36,8 @@ faq:
   - frage: "Gilt die neue Förderung schon 2026?"
     antwort: "Nein. Die Änderungen im Einkommensteuergesetz zu Förderberechtigung und Zulage treten am 01.01.2027 in Kraft. Das erste Beitragsjahr nach den neuen Regeln ist 2027."
 verwandt:
+  - altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen
+  - altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen
   - altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen
   - berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen
