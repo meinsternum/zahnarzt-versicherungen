@@ -70,7 +70,7 @@ Dafür setzen wir folgende Dienstleister als Auftragsverarbeiter ein, mit denen 
 
 ### Links zu anderen Seiten
 
-Auf LinkedIn und Instagram verweisen wir nur mit einfachen Links. Es werden keine Inhalte dieser Dienste eingebunden, Daten fließen erst, wenn du einen Link anklickst.
+Auf LinkedIn, Instagram und unseren YouTube-Kanal verweisen wir nur mit einfachen Links. Es werden keine Inhalte dieser Dienste eingebunden, Daten fließen erst, wenn du einen Link anklickst.
 
 Wenn du lieber über die Seite meinsternum.de buchst, gilt dort die Datenschutzerklärung von meinsternum.de (www.meinsternum.de/datenschutz).
 
