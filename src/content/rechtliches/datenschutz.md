@@ -3,7 +3,7 @@ titel: "Datenschutz"
 status: freigegeben
 ---
 
-Stand: 4. Dezember 2026
+Stand: 8. Dezember 2026
 
 Diese Erklärung gilt für die Website zahnarzt-versicherungen.de, ein Angebot der MEIN STERNUM Finanzberatung GmbH.
 
@@ -30,17 +30,33 @@ Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (sichere und effiziente Bereitstellu
 
 ## 4. Protokolldaten
 
-Beim Aufruf werden automatisch Daten verarbeitet, die dein Browser übermittelt, insbesondere IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, übertragene Datenmenge und Browser- sowie Betriebssysteminformationen. Zweck ist die technische Bereitstellung der Seite sowie die Fehlersuche und die Abwehr von Angriffen. Die Protokolle verwaltet Netlify. Wir als Betreiber haben auf diese Zugriffsprotokolle keinen Zugriff.
+Beim Aufruf werden automatisch Daten verarbeitet, die dein Browser übermittelt, insbesondere IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, übertragene Datenmenge und Browser- sowie Betriebssysteminformationen. Zweck ist die technische Bereitstellung der Seite sowie die Fehlersuche und die Abwehr von Angriffen. Die Protokolle verwaltet Netlify. Wir als Betreiber haben auf diese Zugriffsprotokolle keinen Zugriff und werten sie nicht aus.
 
-Wie lange Netlify die Zugriffsprotokolle aufbewahrt, legt Netlify im Rahmen der Auftragsverarbeitung fest. Wir speichern selbst keine Protokolldaten.
+Nach dem Auftragsverarbeitungsvertrag von Netlify (Stand 13. November 2026) werden Zugriffsprotokolle des Auslieferungsnetzes 30 Tage vorgehalten und bis zu 13 Monate archiviert, Plattformprotokolle 90 Tage vorgehalten und bis zu einem Jahr archiviert, Sicherheitsprotokolle bis zu sechs Jahre. Wir speichern selbst keine Protokolldaten.
+
+<!-- Quelle: Netlify DPA, Exhibit II, Last Updated November 13, 2026 (netlify.com/pdf/netlify-dpa.pdf), über Zusammenfassung gelesen 04.12.2026. Rechtsprüfung liest das Original. -->
 
 Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO.
 
-## 5. Cookies
+## 5. Cookies, Einstellungen und Seitenzählung
 
-Diese Website setzt selbst keine Cookies und verwendet keine Reichweitenmessung oder Marketing-Dienste. Schriften und Inhalte von Drittanbietern werden nicht automatisch nachgeladen. Eine Ausnahme sind eingebettete YouTube-Videos, die erst nach deinem Klick geladen werden (siehe Abschnitt 8).
+Diese Website setzt keine Cookies und verwendet keine Marketing-Dienste oder Werbe-Tracker. Schriften und Inhalte von Drittanbietern werden nicht automatisch nachgeladen. Eine Ausnahme sind YouTube-Videos, wenn du sie erlaubst oder anklickst (siehe Abschnitt 8).
 
-<!-- Technisch geprüft am 16.11.2026: keine Anfragen an fremde Server auf Start-, Ratgeber-, Kontakt-, Über-uns- und Rechtsseiten. Bei Einbau eines Analyse-Werkzeugs oder Banners diesen Abschnitt ändern. -->
+### Datenschutz-Einstellungen
+
+Beim ersten Besuch fragen wir dich, ob eingebettete Videos von YouTube direkt geladen werden dürfen. Du kannst „Alle akzeptieren“, „Nur notwendige“ wählen oder einzeln entscheiden. Deine Auswahl speichern wir im lokalen Speicher deines Browsers (nicht in einem Cookie): welche Kategorien du erlaubt hast, das Datum und die Version des Dialogtextes. Diese Speicherung ist nötig, damit wir dich nicht bei jedem Seitenaufruf erneut fragen (§ 25 Abs. 2 Nr. 2 TDDDG). Ändern oder widerrufen kannst du deine Auswahl jederzeit über den Link „Datenschutz-Einstellungen“ unten auf jeder Seite. Du kannst den Eintrag auch löschen, indem du die Website-Daten in deinem Browser entfernst.
+
+Damit wir nachweisen können, dass der Dialog korrekt arbeitet, protokollieren wir jede Entscheidung anonym: Zeitpunkt, gewählte Schaltfläche, Entscheidung je Kategorie sowie die Version des Dialogtextes und dieser Datenschutzerklärung. Das Protokoll enthält keine IP-Adresse, keine Browserangaben und keine Kennung, über die wir dich erkennen könnten. Wir löschen die Einträge nach drei Jahren. Rechtsgrundlage ist Art. 6 Abs. 1 lit. c DSGVO in Verbindung mit Art. 7 Abs. 1 DSGVO (Nachweis der Einwilligung) sowie Art. 6 Abs. 1 lit. f DSGVO.
+
+### Seitenzählung
+
+Wir zählen, wie oft die einzelnen Seiten aufgerufen werden, um zu erkennen, welche Inhalte gebraucht werden, und das Angebot zu verbessern. Dafür schickt ein kleines eigenes Skript beim Aufruf einer Seite nur deren Adresse (zum Beispiel /ratgeber/…) an unseren Server. Dort wird ein Zähler je Seite und Tag um eins erhöht. Gespeichert werden ausschließlich Datum, Seitenadresse und Anzahl. Wir speichern keine IP-Adresse, keine Browser- oder Geräteangaben, keine Herkunftsseite und keine Kennung, und wir legen auf deinem Gerät nichts ab. Wir können deshalb weder einzelne Besucher*innen erkennen noch Besuche einer Person zuordnen. Offensichtliche automatische Abrufe (zum Beispiel Suchmaschinen-Crawler) zählen wir nicht.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse ist, die Nutzung unseres Angebots in zusammengefasster Form zu verstehen. Du kannst jederzeit widersprechen: In den „Datenschutz-Einstellungen“ unten auf jeder Seite kannst du die Zählung für deinen Browser abschalten. Diese Auswahl speichern wir dafür im lokalen Speicher deines Browsers. Hat dein Browser das Signal „Global Privacy Control“ oder „Do Not Track“ eingeschaltet, zählen wir ebenfalls nicht.
+
+Die Zählung läuft technisch über eine Funktion bei Netlify (siehe Abschnitt 3, Verarbeitung auch in den USA). Netlify sieht dabei wie bei jedem Seitenaufruf technisch deine IP-Adresse (siehe Abschnitt 4), wir erhalten und speichern sie nicht. Die Zahlen liegen in einer Datenbank von Supabase in der EU (Region Irland), mit der ein Auftragsverarbeitungsvertrag besteht.
+
+<!-- Für die Rechtsprüfung (08.12.2026): Zählung ohne Einwilligung. Offen, ob das Ausführen des Zählskripts ein Zugriff auf das Endgerät nach § 25 Abs. 1 TDDDG ist; die DSK-Orientierungshilfe Digitale Dienste (Version 1.2, November 2024) enthält keine pauschale Freigabe einer Reichweitenmessung ohne Einwilligung. Falls Einwilligung nötig: Schalter STATISTIK_MIT_EINWILLIGUNG in src/lib/site.ts auf true, dann diesen Abschnitt anpassen. -->
 
 ## 6. Kontaktaufnahme
 
@@ -76,11 +92,11 @@ Wenn du lieber über die Seite meinsternum.de buchst, gilt dort die Datenschutze
 
 ## 8. Eingebettete Videos (YouTube)
 
-Auf einzelnen Seiten bieten wir ein Erklärvideo an, das bei YouTube liegt. Wir binden es in zwei Schritten ein: Beim Aufruf der Seite siehst du nur ein Vorschaubild, das auf unserem eigenen Server liegt. Es werden keine Daten an YouTube oder Google übertragen. Erst wenn du auf das Vorschaubild klickst, laden wir das Video von YouTube nach.
+Auf einzelnen Seiten bieten wir ein Erklärvideo an, das bei YouTube liegt. Wir binden es in zwei Schritten ein: Beim Aufruf der Seite siehst du nur ein Vorschaubild, das auf unserem eigenen Server liegt. Es werden keine Daten an YouTube oder Google übertragen. Erst wenn du auf „Video laden“ klickst oder Videos in den Datenschutz-Einstellungen erlaubt hast, laden wir das Video von YouTube nach.
 
-Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Wir nutzen die erweiterte Datenschutzoption von YouTube (Adresse youtube-nocookie.com). Nach deinem Klick übertragen dein Browser und YouTube Daten, insbesondere deine IP-Adresse, Browser- und Geräteinformationen, die aufgerufene Seite und das Video, das du abspielst. YouTube kann dabei Informationen auf deinem Gerät speichern oder abrufen und Daten an Google LLC in den USA übermitteln. Google nutzt Daten nach eigenen Angaben auch für eigene Zwecke. Uns sind Umfang und Dauer dieser Verarbeitung nicht bekannt, wir haben darauf keinen Einfluss. Die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss zum EU-US Data Privacy Framework (Art. 45 DSGVO), dem Google LLC angeschlossen ist. Mehr dazu steht in der Datenschutzerklärung von Google: https://policies.google.com/privacy.
+Anbieter ist Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Wir nutzen die erweiterte Datenschutzoption von YouTube (Adresse youtube-nocookie.com). Sobald das Video geladen ist, übertragen dein Browser und YouTube Daten, insbesondere deine IP-Adresse, Browser- und Geräteinformationen, die aufgerufene Seite und das Video, das du abspielst. YouTube kann dabei Informationen auf deinem Gerät speichern oder abrufen und Daten an Google LLC in den USA übermitteln. Google nutzt Daten nach eigenen Angaben auch für eigene Zwecke. Uns sind Umfang und Dauer dieser Verarbeitung nicht bekannt, wir haben darauf keinen Einfluss. Die Übermittlung in die USA stützt sich auf den Angemessenheitsbeschluss zum EU-US Data Privacy Framework (Art. 45 DSGVO), dem Google LLC angeschlossen ist. Mehr dazu steht in der Datenschutzerklärung von Google: https://policies.google.com/privacy.
 
-Rechtsgrundlage ist deine Einwilligung durch den Klick auf das Vorschaubild (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG). Die Einwilligung ist freiwillig. Ohne Klick kannst du die Seite vollständig nutzen. Die Einwilligung gilt nur für den einen Seitenaufruf, wir speichern sie nicht. Du kannst sie widerrufen, indem du die Seite neu lädst oder schließt. Bereits bei YouTube gespeicherte Daten kannst du in den Einstellungen deines Google-Kontos und deines Browsers verwalten.
+Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG). Du gibst sie auf einem von zwei Wegen: Entweder klickst du bei einem Video auf „Video laden“, dann gilt die Einwilligung nur für dieses eine Video und diesen Seitenaufruf, wir speichern sie nicht. Oder du erlaubst in den Datenschutz-Einstellungen die Kategorie „Videos (YouTube)“, dann laden Videos auf unseren Seiten direkt, ohne weiteren Klick, bis du die Einwilligung widerrufst (siehe Abschnitt 5). Die Einwilligung ist freiwillig. Ohne sie kannst du die Seite vollständig nutzen. Widerrufen kannst du jederzeit über „Datenschutz-Einstellungen“ unten auf jeder Seite, eine einmalige Freigabe per Klick endet mit dem Neuladen oder Schließen der Seite. Bereits bei YouTube gespeicherte Daten kannst du in den Einstellungen deines Google-Kontos und deines Browsers verwalten.
 
 ## 9. Deine Rechte
 

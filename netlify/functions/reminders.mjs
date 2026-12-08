@@ -1,5 +1,6 @@
 import { getDeps } from '../lib/runtime.mjs';
 import { runReminders, purgeOldBookings } from '../lib/booking.mjs';
+import { altesProtokollLoeschen } from '../lib/statistik.mjs';
 
 // Läuft stündlich (Netlify Scheduled Function).
 export const config = { schedule: '@hourly' };
@@ -9,4 +10,10 @@ export default async function handler() {
   console.log(`Erinnerungen versendet: ${sent.length}`);
   const removed = await purgeOldBookings(getDeps());
   if (removed) console.log(`Alte Buchungen gelöscht: ${removed}`);
+  // Einwilligungsprotokoll: Einträge älter als 3 Jahre löschen (Entscheidung Patrick, 08.12.2026).
+  try {
+    await altesProtokollLoeschen();
+  } catch {
+    console.error('Einwilligungsprotokoll: Löschen fehlgeschlagen');
+  }
 }

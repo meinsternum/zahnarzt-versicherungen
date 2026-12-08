@@ -1,7 +1,8 @@
 ---
 // Zwei-Klick-Einbindung eines YouTube-Videos: Bis zum Klick wird nichts von YouTube geladen,
 // es gibt nur das eigene Vorschaubild. Erst nach dem Klick entsteht der iframe (youtube-nocookie.com).
-// Es wird nichts gespeichert (kein Cookie, kein localStorage): Beim nächsten Seitenaufruf fragt die Einbindung erneut.
+// Der Klick selbst wird nicht gespeichert. Wer im Einwilligungsdialog „Videos“ erlaubt hat, bekommt den iframe
+// direkt beim Laden der Seite (ohne Autoplay) und braucht den zweiten Klick nicht.
 interface Props { id: string; titel: string; dauer: string; vorschau: string }
 const { id, titel, dauer, vorschau } = Astro.props;
 const m = dauer.match(/^PT(?:(\d+)M)?(?:(\d+)S)?$/);
@@ -20,24 +21,29 @@ const laenge = m ? `${m[1] ?? 0}:${String(m[2] ?? 0).padStart(2, '0')} Min.` : '
   </div>
   <p class="video-hinweis">
     <strong>{titel}</strong>{laenge && <span> · {laenge}</span>}<br />
-    Ohne Klick auf „Video laden“ findet keine Übertragung an YouTube statt.
+    Ohne Klick auf „Video laden“ findet keine Übertragung an YouTube statt. Videos immer direkt laden: <a href="/datenschutz#5-cookies-einstellungen-und-seitenzählung" data-einwilligung-oeffnen>Datenschutz-Einstellungen</a>.
     <noscript> Ohne JavaScript: <a href={`https://www.youtube.com/watch?v=${id}`} rel="noopener">Video direkt auf YouTube öffnen</a>.</noscript>
   </p>
 </section>
 <script>
-  document.querySelectorAll<HTMLElement>('.video-box').forEach((box) => {
-    const knopf = box.querySelector<HTMLButtonElement>('.video-start');
+  type Z = { erlaubt: (k: string) => boolean };
+  const laden = (box: HTMLElement, autoplay: boolean) => {
     const rahmen = box.querySelector<HTMLElement>('.video-rahmen');
-    if (!knopf || !rahmen) return;
-    knopf.addEventListener('click', () => {
-      const f = document.createElement('iframe');
-      f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.videoId}?autoplay=1&rel=0`;
-      f.title = box.dataset.videoTitel ?? 'Video';
-      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-      f.allowFullscreen = true;
-      f.referrerPolicy = 'strict-origin-when-cross-origin';
-      rahmen.replaceChildren(f);
-      f.focus();
-    });
-  });
+    if (!rahmen || rahmen.querySelector('iframe')) return;
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.videoId}?rel=0${autoplay ? '&autoplay=1' : ''}`;
+    f.title = box.dataset.videoTitel ?? 'Video';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    rahmen.replaceChildren(f);
+    if (autoplay) f.focus();
+  };
+  const boxen = [...document.querySelectorAll<HTMLElement>('.video-box')];
+  const allesLaden = () => {
+    if ((window as unknown as { zvEinwilligung?: Z }).zvEinwilligung?.erlaubt('videos')) boxen.forEach((b) => laden(b, false));
+  };
+  boxen.forEach((box) => box.querySelector<HTMLButtonElement>('.video-start')?.addEventListener('click', () => laden(box, true)));
+  allesLaden();
+  document.addEventListener('zv-einwilligung', allesLaden);
 </script>

@@ -1,0 +1,26 @@
+// Seitenzählung: erhöht den Zähler für (heute, Seitenpfad). Antwortet immer leer mit 204.
+// Gespeichert: Tag, Pfad, Anzahl. Nicht gespeichert und nicht geloggt: IP, User-Agent, Referrer, Kennungen.
+import { onNetlify } from '../lib/env.mjs';
+import { statistikSpeicher, istBot, sauberPfad, tagBerlin, bremse, kleinerBody } from '../lib/statistik.mjs';
+
+export const config = { path: '/fn/zaehlen' };
+
+const LIVE = new Set(['zahnarzt-versicherungen.de', 'www.zahnarzt-versicherungen.de']);
+const darf = bremse(600);
+const leer = () => new Response(null, { status: 204, headers: { 'Cache-Control': 'no-store' } });
+
+export default async function handler(req) {
+  if (req.method !== 'POST') return new Response(null, { status: 405 });
+  // Vorschau-Deploys (*.netlify.app) zählen nicht, damit Tests die Zahlen nicht verfälschen.
+  if (onNetlify() && !LIVE.has(new URL(req.url).hostname)) return leer();
+  if (istBot(req.headers.get('user-agent')) || req.headers.get('sec-gpc') === '1') return leer();
+  const body = await kleinerBody(req, 300);
+  const pfad = sauberPfad(body?.pfad);
+  if (!pfad || !darf()) return leer();
+  try {
+    await statistikSpeicher().zaehlen(tagBerlin(), pfad);
+  } catch {
+    console.error('zaehlen: Speichern fehlgeschlagen');
+  }
+  return leer();
+}
