@@ -33,3 +33,16 @@ export const SOCIAL: { name: string; url: string }[] = [
   { name: 'Instagram', url: 'https://www.instagram.com/patrick.senn.meinsternum/' },
   { name: 'YouTube', url: 'https://www.youtube.com/@zahnarzt-versicherungen' },
 ];
+
+// Einwilligungsdialog und Seitenzählung (Auftrag Tracking Start, 08.12.2026).
+// Dialog an: seit das erste Video eingebettet ist. Ohne einwilligungspflichtige Inhalte wieder ausschalten.
+export const EINWILLIGUNGSDIALOG_AKTIV = true;
+// Seitenzählung (eigener Bau, nur Datum, Seitenpfad, Anzahl). Aus = Zählung läuft gar nicht.
+export const SEITENZAEHLUNG_AKTIV = true;
+// false: Zählung ohne Einwilligung (berechtigtes Interesse, Widerspruch in den Einstellungen).
+// true: Zählung erst nach Zustimmung zur Kategorie „Statistik“ (erscheint dann im Dialog).
+export const STATISTIK_MIT_EINWILLIGUNG = false;
+// Versionen landen im anonymen Einwilligungsprotokoll. Bei jeder Textänderung hochsetzen;
+// eine neue Dialogversion fragt alle Besucher*innen erneut.
+export const DIALOG_VERSION = '2026-12-08';
+export const DATENSCHUTZ_VERSION = '2026-12-08';

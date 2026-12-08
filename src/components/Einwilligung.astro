@@ -1,0 +1,169 @@
+---
+// Eigener Einwilligungsdialog (kein Fremdskript, kein Cookie) und die einfache Seitenzählung.
+// Entscheidung liegt nur im Browser (localStorage „zv-einwilligung“) und wird zusätzlich anonym protokolliert
+// (/fn/einwilligung: Zeitpunkt, Aktion, Kategorien, Versionen). Fällt das Protokoll aus, gilt die Entscheidung trotzdem.
+// Seitenzählung: sendet nur den Seitenpfad an /fn/zaehlen, speichert für Besucher*innen nichts auf dem Gerät.
+import { EINWILLIGUNGSDIALOG_AKTIV, SEITENZAEHLUNG_AKTIV, STATISTIK_MIT_EINWILLIGUNG, DIALOG_VERSION, DATENSCHUTZ_VERSION } from '../lib/site';
+interface Props { pfad: string }
+const { pfad } = Astro.props;
+const einstellungen = JSON.stringify({
+  dialog: EINWILLIGUNGSDIALOG_AKTIV,
+  zaehlen: SEITENZAEHLUNG_AKTIV,
+  statistikMitEinwilligung: STATISTIK_MIT_EINWILLIGUNG,
+  dialogVersion: DIALOG_VERSION,
+  datenschutzVersion: DATENSCHUTZ_VERSION,
+  pfad,
+});
+---
+{EINWILLIGUNGSDIALOG_AKTIV && (
+  <section id="einwilligung" class="einwilligung" role="dialog" aria-modal="false" aria-labelledby="einwilligung-titel" aria-describedby="einwilligung-text" hidden>
+    <div class="einwilligung-innen">
+      <h2 id="einwilligung-titel" tabindex="-1">Datenschutz-Einstellungen</h2>
+      <p id="einwilligung-text">
+        Diese Seite setzt keine Cookies. Für eingebettete Videos von YouTube fragen wir dich vorher: Wenn du zustimmst, laden Videos direkt, dabei werden Daten an Google übertragen, auch in die USA.{STATISTIK_MIT_EINWILLIGUNG && ' Mit „Statistik“ zählen wir, wie oft eine Seite aufgerufen wird, ohne dich zu erkennen.'} Ändern kannst du deine Wahl jederzeit über „Datenschutz-Einstellungen“ unten auf jeder Seite. <a href="/datenschutz#5-cookies-einstellungen-und-seitenzählung">Mehr in der Datenschutzerklärung</a>
+      </p>
+      <div class="einwilligung-wahl" id="einwilligung-wahl" hidden>
+        <label class="einwilligung-zeile">
+          <input type="checkbox" checked disabled />
+          <span><strong>Notwendig</strong> (immer aktiv): Speichern dieser Auswahl in deinem Browser.</span>
+        </label>
+        <label class="einwilligung-zeile">
+          <input type="checkbox" name="videos" />
+          <span><strong>Videos (YouTube)</strong>: Videos laden ohne zweiten Klick. Dabei überträgt dein Browser Daten an Google.</span>
+        </label>
+        {STATISTIK_MIT_EINWILLIGUNG && (
+          <label class="einwilligung-zeile">
+            <input type="checkbox" name="statistik" />
+            <span><strong>Statistik</strong>: anonyme Zählung der Seitenaufrufe (nur Seite und Datum, keine Cookies).</span>
+          </label>
+        )}
+        {!STATISTIK_MIT_EINWILLIGUNG && SEITENZAEHLUNG_AKTIV && (
+          <label class="einwilligung-zeile">
+            <input type="checkbox" name="nichtzaehlen" />
+            <span><strong>Seitenzählung widersprechen</strong>: Aufrufe aus diesem Browser nicht mitzählen. Gezählt werden sonst nur Seite und Datum, ohne Cookies und ohne IP-Adresse.</span>
+          </label>
+        )}
+      </div>
+      <div class="einwilligung-knoepfe">
+        <button type="button" class="knopf knopf-klein" data-aktion="alle">Alle akzeptieren</button>
+        <button type="button" class="knopf knopf-klein" data-aktion="notwendige">Nur notwendige</button>
+        <button type="button" class="knopf knopf-klein knopf-rand" data-aktion="einstellungen" aria-expanded="false" aria-controls="einwilligung-wahl">Einstellungen</button>
+        <button type="button" class="knopf knopf-klein knopf-rand" data-aktion="auswahl" hidden>Auswahl speichern</button>
+      </div>
+    </div>
+  </section>
+)}
+<script is:inline type="application/json" id="einwilligung-daten" set:html={einstellungen} />
+<script is:inline>
+  (function () {
+    var E = JSON.parse(document.getElementById('einwilligung-daten').textContent);
+    var SCHLUESSEL = 'zv-einwilligung', NICHT_ZAEHLEN = 'zv-nicht-zaehlen';
+    function lesen(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+    function schreiben(k, v) { try { v === null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} }
+
+    // Gespeicherte Entscheidung, nur gültig für die aktuelle Dialogversion.
+    function entscheidung() {
+      if (!E.dialog) return null;
+      try {
+        var d = JSON.parse(lesen(SCHLUESSEL) || 'null');
+        return d && d.version === E.dialogVersion ? d : null;
+      } catch (e) { return null; }
+    }
+    var aktuell = entscheidung();
+
+    // Schnittstelle für andere Bausteine (Video-Einbindung): erlaubt(„videos“), öffnen(), Ereignis „zv-einwilligung“.
+    window.zvEinwilligung = {
+      erlaubt: function (k) { return !!(aktuell && aktuell[k]); },
+      oeffnen: function () { oeffnen(true); },
+    };
+
+    // ---------- Seitenzählung ----------
+    var gezaehlt = false;
+    function zaehlen() {
+      if (gezaehlt || !E.zaehlen) return;
+      if (E.statistikMitEinwilligung && !window.zvEinwilligung.erlaubt('statistik')) return;
+      if (lesen(NICHT_ZAEHLEN) === '1' || navigator.webdriver || navigator.globalPrivacyControl === true || navigator.doNotTrack === '1') return;
+      gezaehlt = true;
+      try {
+        fetch('/fn/zaehlen', { method: 'POST', body: JSON.stringify({ pfad: E.pfad }), headers: { 'Content-Type': 'text/plain' }, keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer', cache: 'no-store' }).catch(function () {});
+      } catch (e) {}
+    }
+    // Eigene Aufrufe ausschließen: Adresse einmal mit ?nicht-zaehlen=an öffnen (zurück mit =aus).
+    var q = new URLSearchParams(location.search), nz = q.get('nicht-zaehlen');
+    if (nz === 'an' || nz === 'aus') {
+      schreiben(NICHT_ZAEHLEN, nz === 'an' ? '1' : null);
+      q.delete('nicht-zaehlen');
+      history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : '') + location.hash);
+      alert(nz === 'an' ? 'Aufrufe aus diesem Browser werden nicht mehr gezählt.' : 'Aufrufe aus diesem Browser werden wieder gezählt.');
+    }
+
+    // ---------- Dialog ----------
+    var box = document.getElementById('einwilligung');
+    if (!box) { zaehlen(); return; }
+    var wahl = document.getElementById('einwilligung-wahl');
+    var feld = function (n) { return box.querySelector('input[name="' + n + '"]'); };
+    var knopf = function (a) { return box.querySelector('[data-aktion="' + a + '"]'); };
+
+    function einstellungenZeigen(an) {
+      wahl.hidden = !an;
+      knopf('einstellungen').setAttribute('aria-expanded', String(an));
+      knopf('einstellungen').hidden = an;
+      knopf('auswahl').hidden = !an;
+      if (an) (feld('videos') || wahl).focus();
+    }
+    function oeffnen(vonFooter) {
+      if (feld('videos')) feld('videos').checked = window.zvEinwilligung.erlaubt('videos');
+      if (feld('statistik')) feld('statistik').checked = window.zvEinwilligung.erlaubt('statistik');
+      if (feld('nichtzaehlen')) feld('nichtzaehlen').checked = lesen(NICHT_ZAEHLEN) === '1';
+      box.hidden = false;
+      einstellungenZeigen(!!vonFooter);
+      if (vonFooter) (feld('videos') || document.getElementById('einwilligung-titel')).focus();
+    }
+    function schliessen() {
+      box.hidden = true;
+      if (zurueck && document.contains(zurueck)) zurueck.focus();
+      zurueck = null;
+    }
+    var zurueck = null;
+
+    function speichern(aktion, videos, statistik) {
+      var vorher = aktuell;
+      var widerruf = !!(vorher && ((vorher.videos && !videos) || (vorher.statistik && !statistik)));
+      aktuell = { version: E.dialogVersion, datum: new Date().toISOString().slice(0, 10), videos: videos, statistik: E.statistikMitEinwilligung ? statistik : null };
+      schreiben(SCHLUESSEL, JSON.stringify(aktuell));
+      if (feld('nichtzaehlen')) schreiben(NICHT_ZAEHLEN, feld('nichtzaehlen').checked ? '1' : null);
+      try {
+        fetch('/fn/einwilligung', {
+          method: 'POST', headers: { 'Content-Type': 'text/plain' }, keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer',
+          body: JSON.stringify({ aktion: widerruf ? 'widerruf' : aktion, videos: videos, statistik: aktuell.statistik, dialog_version: E.dialogVersion, datenschutz_version: E.datenschutzVersion }),
+        }).catch(function () {});
+      } catch (e) {}
+      schliessen();
+      document.dispatchEvent(new CustomEvent('zv-einwilligung', { detail: aktuell }));
+      // Widerruf: bereits geladene YouTube-Iframes entfernen, indem die Seite neu lädt.
+      if (widerruf && document.querySelector('.video-rahmen iframe')) location.reload();
+      zaehlen();
+    }
+
+    box.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('[data-aktion]');
+      if (!a) return;
+      var aktion = a.getAttribute('data-aktion');
+      if (aktion === 'alle') { if (feld('nichtzaehlen')) feld('nichtzaehlen').checked = false; speichern('alle', true, true); }
+      else if (aktion === 'notwendige') speichern('notwendige', false, false);
+      else if (aktion === 'einstellungen') einstellungenZeigen(true);
+      else if (aktion === 'auswahl') speichern('auswahl', !!(feld('videos') && feld('videos').checked), !!(feld('statistik') && feld('statistik').checked));
+    });
+    box.addEventListener('keydown', function (e) { if (e.key === 'Escape' && aktuell) schliessen(); });
+    document.addEventListener('click', function (e) {
+      var l = e.target.closest && e.target.closest('[data-einwilligung-oeffnen]');
+      if (!l) return;
+      e.preventDefault();
+      zurueck = l;
+      oeffnen(true);
+    });
+
+    if (!aktuell) oeffnen(false);
+    zaehlen();
+  })();
+</script>
