@@ -68,6 +68,64 @@ export function buildIcs(b, { cancel = false } = {}) {
   return lines.join('\r\n');
 }
 
+// Zeilen auf höchstens 75 Zeichen umbrechen (RFC 5545), Folgezeilen beginnen mit einem Leerzeichen
+const fold = (line) => {
+  const out = [];
+  let rest = line;
+  while (Buffer.byteLength(rest) > 75) {
+    let cut = 75;
+    while (Buffer.byteLength(rest.slice(0, cut)) > 75) cut--;
+    out.push(rest.slice(0, cut));
+    rest = ` ${rest.slice(cut)}`;
+  }
+  out.push(rest);
+  return out.join('\r\n');
+};
+
+// SEQUENCE muss bei jeder Änderung steigen. Sekunden seit 2026-01-01 aus dem Änderungszeitpunkt der Buchung: steigt von selbst, braucht keine zusätzliche Spalte.
+const SEQ_EPOCH = Date.UTC(2026, 0, 1);
+
+/**
+ * Terminanfrage (METHOD:REQUEST) bzw. Absage (METHOD:CANCEL) an das Kalenderkonto einer Person ohne Google, z. B. Outlook.com.
+ * Datensparsam: nur Name der Kund*in, Terminart, Zeit, Beratungsform und Zoom-Seite bzw. Ort. Kontaktdaten und Anliegen stehen nicht darin,
+ * sondern nur im meinsternum-Kalender der Person.
+ */
+export function buildInvitationIcs(b, person, { method = 'REQUEST' } = {}) {
+  const cancel = method === 'CANCEL';
+  const type = appointmentTypes[b.type_id];
+  const ch = b.channel || 'online';
+  const location = ch === 'onsite' ? addressLine : ch === 'online' ? office.zoomPage : '';
+  const description = [
+    `Beratungsform: ${channels[ch].label}`,
+    ch === 'online' && `Zoom: persönlicher Raum, Zugang über ${office.zoomPage}`,
+    'Weitere Angaben zur Buchung (Kontaktdaten, Anliegen) stehen in deinem meinsternum-Kalender.',
+  ].filter(Boolean).join('\n');
+  const seq = Math.max(0, Math.floor((Date.parse(b.updated_at || b.created_at) - SEQ_EPOCH) / 1000)) + (cancel ? 1 : 0);
+  const lines = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//meinsternum//Terminbuchung//DE',
+    'CALSCALE:GREGORIAN',
+    `METHOD:${method}`,
+    'BEGIN:VEVENT',
+    `UID:${b.id}@berater.termin.meinsternum`,
+    `SEQUENCE:${seq}`,
+    `DTSTAMP:${icsDate(Date.now())}`,
+    `DTSTART:${icsDate(Date.parse(b.start_at))}`,
+    `DTEND:${icsDate(Date.parse(b.end_at))}`,
+    `SUMMARY:${icsText(`${type.title} (${channels[ch].short}): ${b.name}`)}`,
+    ...(location ? [`LOCATION:${icsText(location)}`] : []),
+    `DESCRIPTION:${icsText(description)}`,
+    `ORGANIZER;CN=meinsternum:mailto:${settings.notifyEmail}`,
+    `ATTENDEE;CN=${icsText(person.name)};ROLE=REQ-PARTICIPANT;PARTSTAT=NEEDS-ACTION;RSVP=TRUE:mailto:${person.inviteEmail}`,
+    `STATUS:${cancel ? 'CANCELLED' : 'CONFIRMED'}`,
+    'TRANSP:OPAQUE',
+    'END:VEVENT',
+    'END:VCALENDAR',
+  ];
+  return lines.map(fold).join('\r\n');
+}
+
 export const manageUrl = (b) => `${settings.siteUrl}${settings.managePath}?t=${encodeURIComponent(b.token)}`;
 
 function when(b) {
@@ -269,6 +327,29 @@ ${signatureText}`;
 ${button(bookUrl, 'Neuen Termin buchen')}`);
     return { subject: `Dein meinsternum-Termin am ${dateSubject(b)} wurde abgesagt`, text, html, ics: buildIcs(b, { cancel: true }) };
   },
+  // Einladung an das Kalenderkonto einer Person ohne Google (z. B. Outlook.com): neue Buchung, Verschiebung oder Absage.
+  // Die Person nimmt sie in Outlook mit einem Klick an (bzw. entfernt den Termin bei einer Absage).
+  invitation(b, person, kind) {
+    const { type } = typeAndPerson(b);
+    const method = kind === 'cancelled' ? 'CANCEL' : 'REQUEST';
+    const lead = {
+      new: `ein*e Kund*in hat bei dir eine ${type.title} gebucht.`,
+      rescheduled: `ein Termin bei dir wurde verschoben. Die Einladung enthält die neue Zeit.`,
+      cancelled: `ein Termin bei dir wurde abgesagt.`,
+    }[kind];
+    const todo = kind === 'cancelled' ? 'Öffne die Absage in Outlook, dann verschwindet der Termin aus deinem Kalender.' : 'Öffne die Einladung in Outlook und klicke auf „Annehmen“, dann steht der Termin in deinem Kalender.';
+    const text = `Hallo ${person.name},
+
+${lead}
+
+${detailText([['Wann', when(b)], ['Mit', b.name], ['Beratungsform', channels[b.channel || 'online'].label]])}
+
+${todo}
+
+Kontaktdaten und Anliegen stehen in deinem meinsternum-Kalender.`;
+    const subject = { new: 'Neuer Termin', rescheduled: 'Termin verschoben', cancelled: 'Termin abgesagt' }[kind] + `: ${b.name}, ${dateSubject(b)}`;
+    return { subject, text, invitation: { method, content: buildInvitationIcs(b, person, { method }) } };
+  },
   internal(kind, b, extra = '') {
     const { type, person } = typeAndPerson(b);
     const label = { new: 'Neue Buchung', cancelled: 'Absage', rescheduled: 'Verlegung' }[kind];
@@ -296,13 +377,14 @@ export function createMailer() {
   if (!useSmtp()) {
     // Testbetrieb: Mails werden nicht versendet, sondern ins Log geschrieben (Netlify: Functions > Logs) und lokal als Datei abgelegt.
     return {
-      async send({ to, subject, text, html, ics }) {
-        console.log(`[mail-test] An: ${to}\nBetreff: ${subject}\n\n${text}\n${ics ? '[Kalenderdatei angehängt]\n' : ''}`);
+      async send({ to, subject, text, html, ics, invitation }) {
+        console.log(`[mail-test] An: ${to}\nBetreff: ${subject}\n\n${text}\n${ics ? '[Kalenderdatei angehängt]\n' : ''}${invitation ? `[Termineinladung ${invitation.method}]\n` : ''}`);
         try {
           const dir = path.join(dataDir(), 'outbox');
           await fs.mkdir(dir, { recursive: true });
           const name = `${new Date().toISOString().replace(/[:.]/g, '-')}-${to.replace(/[^a-z0-9]/gi, '_')}`;
           await fs.writeFile(path.join(dir, `${name}.txt`), `An: ${to}\nBetreff: ${subject}\n\n${text}\n${ics ? '\n[Kalenderdatei angehängt]\n' : ''}`);
+          if (invitation) await fs.writeFile(path.join(dir, `${name}.${invitation.method.toLowerCase()}.ics`), invitation.content);
           if (html) await fs.writeFile(path.join(dir, `${name}.html`), html.replace('cid:logo', `data:image/png;base64,${logoPng.toString('base64')}`));
         } catch {
           /* Dateiablage ist nur Zugabe */
@@ -313,7 +395,7 @@ export function createMailer() {
   if (!process.env.SMTP_USER || !process.env.SMTP_PASS) throw new Error('SMTP_USER und SMTP_PASS fehlen.');
   let transporter;
   return {
-    async send({ to, subject, text, html, ics }) {
+    async send({ to, subject, text, html, ics, invitation }) {
       if (!transporter) {
         const nodemailer = (await import('nodemailer')).default;
         transporter = nodemailer.createTransport({
@@ -326,7 +408,9 @@ export function createMailer() {
       const attachments = [];
       if (html && html.includes('cid:logo')) attachments.push({ filename: 'logo.png', content: logoPng, cid: 'logo', contentType: 'image/png', contentDisposition: 'inline' });
       if (ics) attachments.push({ filename: 'termin.ics', content: ics, contentType: `text/calendar; charset=utf-8${ics.includes('METHOD:CANCEL') ? '; method=CANCEL' : ''}` });
-      await transporter.sendMail({ from, to, subject, text, html, replyTo: settings.notifyEmail, attachments });
+      // Einladung: Kalenderteil mit METHOD, damit Outlook die Schaltflächen zum Annehmen bzw. Entfernen zeigt
+      const icalEvent = invitation ? { method: invitation.method, content: invitation.content } : undefined;
+      await transporter.sendMail({ from, to, subject, text, html, replyTo: settings.notifyEmail, attachments, icalEvent });
     },
   };
 }

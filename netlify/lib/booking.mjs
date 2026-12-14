@@ -126,6 +126,13 @@ async function safeSend(mailer, msg) {
   }
 }
 
+// Personen ohne Google-Kalender (z. B. Outlook.com) bekommen jede Buchung, Verschiebung und Absage als Termineinladung per Mail.
+// Sie nehmen sie in ihrem Kalenderprogramm an. Ein Fehler hier stoppt die Buchung nicht (der Termin steht im meinsternum-Kalender).
+async function sendInvitation(deps, person, booking, kind) {
+  if (!person?.inviteEmail) return;
+  await safeSend(deps.mailer, { to: person.inviteEmail, ...templates.invitation(booking, person, kind) });
+}
+
 function pickStaff(slot, staffId) {
   return staffId !== 'any' ? staffId : slot.staffIds[Math.floor(Math.random() * slot.staffIds.length)];
 }
@@ -197,6 +204,7 @@ export async function createBooking(deps, input, now = Date.now()) {
   const c = templates.confirmation(booking);
   await safeSend(deps.mailer, { to: booking.email, ...c });
   await safeSend(deps.mailer, { to: settings.notifyEmail, ...templates.internal('new', booking) });
+  await sendInvitation(deps, person, booking, 'new');
   return { token: booking.token, booking: publicBooking(booking) };
 }
 
@@ -222,6 +230,7 @@ export async function cancelBooking(deps, token, now = Date.now()) {
   const updated = await deps.store.update(b.id, { status: 'cancelled' });
   await safeSend(deps.mailer, { to: updated.email, ...templates.cancelled(updated) });
   await safeSend(deps.mailer, { to: settings.notifyEmail, ...templates.internal('cancelled', updated) });
+  await sendInvitation(deps, person, updated, 'cancelled');
   return publicBooking(updated);
 }
 
@@ -263,6 +272,7 @@ export async function rescheduleBooking(deps, token, newStartIso, now = Date.now
     to: settings.notifyEmail,
     ...templates.internal('rescheduled', updated, `Vorher: ${new Date(oldStart).toLocaleString('de-DE', { timeZone: 'Europe/Berlin' })}`),
   });
+  await sendInvitation(deps, person, updated, 'rescheduled');
   return publicBooking(updated);
 }
 
