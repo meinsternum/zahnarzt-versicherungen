@@ -2,11 +2,82 @@
 // Online-Terminbuchung. Skripte liegen in public/termin/js.
 import Base from '../../layouts/Base.astro';
 import '../../styles/buchung.css';
+import { SITE_URL, ORGANISATION as O } from '../../lib/site';
+import { organisation, person, ORG_ID, PERSON_ID } from '../../lib/schema';
+import { staff, appointmentTypes, channels, office } from '../../../netlify/lib/config.mjs';
+
+// JSON-LD für die Buchungsseite: nur Angaben, die auf der Seite sichtbar sind (Personen, Terminarten, Beratungsformen).
+// Die eigentliche Buchung läuft über Skript und Schnittstelle, deshalb ist die Seite selbst als ReserveAction beschrieben.
+const url = `${SITE_URL}/termin`;
+const personId = (id: string) => (id === 'patrick' ? PERSON_ID : `${url}#${id}`);
+const berater = staff.filter((s) => s.types.length);
+const jsonLd = [
+  organisation(),
+  person(),
+  ...berater
+    .filter((s) => s.id !== 'patrick')
+    .map((s) => ({
+      '@context': 'https://schema.org',
+      '@type': 'Person',
+      '@id': personId(s.id),
+      name: s.name,
+      description: s.blurb,
+      image: `${SITE_URL}/termin/fotos/${s.id}.jpg`,
+      worksFor: { '@id': ORG_ID },
+    })),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${url}#seite`,
+    url,
+    name: 'Termin buchen',
+    inLanguage: 'de',
+    isPartOf: { '@id': `${SITE_URL}/#website` },
+    about: { '@id': `${url}#beratung` },
+    potentialAction: {
+      '@type': 'ReserveAction',
+      name: 'Beratungstermin online buchen',
+      target: { '@type': 'EntryPoint', urlTemplate: url, actionPlatform: ['https://schema.org/DesktopWebPlatform', 'https://schema.org/MobileWebPlatform'] },
+      object: { '@id': `${url}#beratung` },
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${url}#beratung`,
+    name: 'Beratungstermin',
+    description: 'Beratung zu Versicherungen, Finanzen und Vorsorge, online per Zoom, telefonisch oder vor Ort in Köln.',
+    serviceType: 'Finanz- und Versicherungsberatung',
+    provider: { '@id': ORG_ID },
+    areaServed: { '@type': 'Country', name: 'Deutschland' },
+    availableChannel: Object.values(channels).map((c) => ({
+      '@type': 'ServiceChannel',
+      name: c.label,
+      ...(c.id === 'onsite' ? { serviceLocation: { '@type': 'Place', name: office.company, address: { '@type': 'PostalAddress', streetAddress: office.street, postalCode: office.zip, addressLocality: office.city, addressCountry: 'DE' } } } : {}),
+      ...(c.id === 'phone' ? { servicePhone: { '@type': 'ContactPoint', telephone: O.telefonSchema } } : {}),
+    })),
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Terminarten und Beratende',
+      itemListElement: Object.values(appointmentTypes).map((t) => ({
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
+          name: t.title,
+          description: `${t.description} Dauer: ${t.minutes} Minuten.`,
+          provider: berater.filter((s) => s.types.includes(t.id)).map((s) => ({ '@id': personId(s.id) })),
+        },
+      })),
+    },
+  },
+];
 ---
 <Base
   title="Termin buchen | zahnarzt-versicherungen.de"
   description="Buche online deinen Beratungstermin bei meinsternum: per Zoom, telefonisch oder vor Ort in Köln."
   path="/termin"
+  jsonLd={jsonLd}
+  krumen={[{ name: 'Termin buchen', href: '/termin' }]}
 >
   <section class="buch-hero">
     <div class="rahmen">
@@ -17,7 +88,6 @@ import '../../styles/buchung.css';
   </section>
 
   <div class="rahmen buch" id="buchung">
-    <p class="buch-testhinweis" id="testmodus" hidden>Testmodus: Die Kalender sind simuliert und E-Mails werden nicht versendet.</p>
     <p class="buch-fehler" id="load-error" role="alert" hidden></p>
 
     <section id="step-staff" aria-labelledby="h-staff">

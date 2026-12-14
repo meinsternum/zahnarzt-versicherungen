@@ -140,7 +140,6 @@ async function init() {
     el('load-error').hidden = false;
     return;
   }
-  el('testmodus').hidden = !state.config.testMode;
   el('source').innerHTML = state.config.sources.map((s) => `<option value="${esc(s.id)}">${esc(s.label)}</option>`).join('');
   renderChannels();
   el('booking-form').addEventListener('submit', submit);
