@@ -1,7 +1,7 @@
 import { getDeps } from '../lib/runtime.mjs';
 import { BookingError, publicConfig, listSlots, createBooking, getBooking, cancelBooking, rescheduleBooking, runReminders } from '../lib/booking.mjs';
 import { setOrigin } from '../lib/config.mjs';
-import { onNetlify, testMode } from '../lib/env.mjs';
+import { onNetlify } from '../lib/env.mjs';
 
 import { buildIcs } from '../lib/mail.mjs';
 export const config = { path: '/api/*' };
@@ -22,7 +22,7 @@ export default async function handler(req) {
   setOrigin(url.origin);
   const route = url.pathname.replace(/^\/api\//, '').replace(/\/$/, '');
   try {
-    if (req.method === 'GET' && route === 'config') return json({ ...publicConfig(), testMode: testMode() });
+    if (req.method === 'GET' && route === 'config') return json(publicConfig());
     const deps = getDeps();
     if (req.method === 'GET' && route === 'slots') {
       const q = url.searchParams;

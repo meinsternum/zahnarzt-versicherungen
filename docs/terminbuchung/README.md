@@ -21,7 +21,7 @@ In Netlify unter *Site configuration > Environment variables* für die Vorschau 
 | `SUPABASE_URL` | Projekt-URL aus Supabase (Project Settings > API) |
 | `SUPABASE_SERVICE_KEY` | geheimer Schlüssel (`service_role` bzw. Secret Key), nur serverseitig, mit Scope "Functions" |
 
-Ohne `GOOGLE_SERVICE_ACCOUNT_JSON` ist der Kalender simuliert, ohne `SMTP_HOST` werden Mails nur ins Log geschrieben (Netlify > Logs > Functions > `api`). Auf der Seite erscheint dann der Hinweis "Testmodus". Die Tabelle `bookings` ist in Supabase bereits angelegt (`schema.sql`).
+Ohne `GOOGLE_SERVICE_ACCOUNT_JSON` ist der Kalender simuliert, ohne `SMTP_HOST` werden Mails nur ins Log geschrieben (Netlify > Logs > Functions > `api`). Die Tabelle `bookings` ist in Supabase bereits angelegt (`schema.sql`).
 
 ## Stufe 2 (echte Kalender und Mails)
 
