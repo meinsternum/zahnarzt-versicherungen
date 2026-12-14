@@ -102,6 +102,11 @@ export const staff = [
     // Weitere Kalender (z. B. privater Google-Kalender), die nur auf „belegt“ geprüft werden. Aus STAFF_<ID>_EXTRA_CALENDARS,
     // mehrere Adressen mit Komma getrennt. Der Kalender muss für die meinsternum-Adresse der Person mindestens „Nur frei/gebucht“ freigegeben sein.
     extraCalendars: (process.env[`STAFF_${s.id.toUpperCase()}_EXTRA_CALENDARS`] || '').split(',').map((x) => x.trim()).filter(Boolean),
+    // Kalender ohne Google (z. B. privates Outlook-Konto): Der veröffentlichte ICS-Link (nur lesend) liefert zusätzlich belegte Zeiten,
+    // die Einladung geht an die Adresse aus STAFF_<ID>_INVITE_EMAIL und wird dort in Outlook angenommen.
+    // Beides steht nicht im öffentlichen Code. Der ICS-Link ist ein Geheimnis und darf nie in Logs oder Fehlermeldungen stehen.
+    icsUrl: process.env[`STAFF_${s.id.toUpperCase()}_ICS_URL`] || '',
+    inviteEmail: (process.env[`STAFF_${s.id.toUpperCase()}_INVITE_EMAIL`] || '').trim().toLowerCase(),
   }));
 
 // Dauer eines Termins: Standard der Terminart, außer die Person hat eine eigene Dauer (staff.minutes).

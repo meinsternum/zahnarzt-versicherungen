@@ -3,7 +3,7 @@ titel: "Datenschutz"
 status: freigegeben
 ---
 
-Stand: 8. Dezember 2026
+Stand: 14. Dezember 2026
 
 Diese Erklärung gilt für die Website zahnarzt-versicherungen.de, ein Angebot der MEIN STERNUM Finanzberatung GmbH.
 
@@ -74,7 +74,7 @@ Du kannst auf dieser Website direkt einen Beratungstermin buchen. Dafür verarbe
 
 Zweck ist die Vereinbarung und Durchführung des Termins. Wir schicken dir eine Bestätigung mit Kalendereintrag per E-Mail, eine Erinnerung vor dem Termin und, wenn du den Termin absagst oder verschiebst, eine entsprechende Nachricht. Über den Link in der E-Mail kannst du den Termin selbst absagen oder verschieben. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Durchführung vorvertraglicher Maßnahmen auf deine Anfrage).
 
-Wir tragen den Termin in den Kalender der Beratungsperson ein. Dort und in unserem E-Mail-Postfach bleiben die Daten gespeichert, solange sie für die Beratung und die Kund*innenbetreuung gebraucht werden oder gesetzliche Aufbewahrungsfristen es verlangen. In der Buchungsdatenbank löschen wir deine Angaben automatisch zwölf Monate nach dem Termin.
+Wir tragen den Termin in den Kalender der Beratungsperson ein. Führt eine Beratungsperson ihren Kalender nicht bei Google, sondern bei einem anderen Anbieter (zum Beispiel Outlook.com von Microsoft), lesen wir dort zusätzlich nur die belegten Zeiten aus einem von der Person freigegebenen Kalenderlink, um dir nur freie Termine anzubieten. Außerdem schicken wir der Beratungsperson jede Buchung, Verschiebung und Absage als Termineinladung per E-Mail an ihr Kalenderkonto. Die Einladung enthält nur deinen Namen, die Terminart, die Zeit, die Beratungsform und den Zoom-Zugang bzw. den Ort, nicht deine E-Mail-Adresse, Telefonnummer oder Nachricht. Diese Angaben stehen nur im Kalender der Beratungsperson bei uns. Das Kalenderkonto gehört der Beratungsperson, der jeweilige Anbieter verarbeitet die Einladung dort nach seinen eigenen Bedingungen. Der Kalenderlink liegt geschützt auf unserem Server. In den Kalendern und in unserem E-Mail-Postfach bleiben die Daten gespeichert, solange sie für die Beratung und die Kund*innenbetreuung gebraucht werden oder gesetzliche Aufbewahrungsfristen es verlangen. In der Buchungsdatenbank löschen wir deine Angaben automatisch zwölf Monate nach dem Termin.
 
 Zum Schutz vor Missbrauch begrenzen wir, wie viele Termine mit derselben E-Mail-Adresse gleichzeitig gebucht werden können. Dafür gleichen wir die E-Mail-Adresse mit bestehenden Buchungen ab. Ein Captcha oder ein Tracking-Dienst kommt nicht zum Einsatz. Für die Buchung werden keine Cookies gesetzt.
 

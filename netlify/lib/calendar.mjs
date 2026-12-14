@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { TZ } from './config.mjs';
 import { useGoogle } from './env.mjs';
 import { zonedToUtc, weekdayOf, localDate, addDays } from './tz.mjs';
+import { icsBusy } from './ics-busy.mjs';
 
 const API = 'https://www.googleapis.com/calendar/v3';
 
@@ -101,6 +102,20 @@ export function demoCalendar() {
   };
 }
 
+// Ergänzt einen Kalender um belegte Zeiten aus einem ICS-Link (nur bei Personen mit STAFF_<ID>_ICS_URL).
+// Termine eintragen, verschieben und löschen bleibt beim Basis-Kalender; die Einladung an das Outlook-Konto kommt per Mail (booking.mjs).
+// Fehler (Link nicht erreichbar, nicht lesbar) werfen, damit die Person nicht angeboten wird statt belegte Zeiten zu verschenken.
+export function withIcs(base, opts = {}) {
+  return {
+    ...base,
+    async freeBusy(staff, fromMs, toMs) {
+      if (!staff.icsUrl) return base.freeBusy(staff, fromMs, toMs);
+      const [a, b] = await Promise.all([base.freeBusy(staff, fromMs, toMs), icsBusy(staff, fromMs, toMs, opts)]);
+      return [...a, ...b];
+    },
+  };
+}
+
 export function createCalendar() {
-  return useGoogle() ? googleCalendar() : demoCalendar();
+  return withIcs(useGoogle() ? googleCalendar() : demoCalendar());
 }
