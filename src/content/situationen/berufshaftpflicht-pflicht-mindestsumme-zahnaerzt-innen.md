@@ -48,6 +48,8 @@ faq:
     antwort: "In einem Musterbeispiel von uns (Einzelpraxis, niedergelassen, 5 Millionen Euro pauschal) lagen die Jahresbeiträge in zwei Tarifen zwischen 436 und 613 Euro. Mit jeder angestellten Zahnärztin oder jedem angestellten Zahnarzt steigt der Beitrag. Beiträge können heute abweichen."
 verwandt:
   - rechtsschutz-oder-berufshaftpflicht-zahnaerzt-innen
+  - berufshaftpflicht-angestellt-assistenzzeit-zahnaerzt-innen
+  - berufshaftpflicht-implantologie-lachgas-sedierung-zahnaerzt-innen
 hinweise:
   - nach: "Welche Mindestsumme gilt?"
     art: einschaetzen

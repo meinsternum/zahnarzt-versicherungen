@@ -120,6 +120,8 @@ export const fotoJeSeite: Record<string, FotoKey> = {
   'krankentagegeld-praxisinhaber-zahnaerzt-innen': 'patrick-06-hoch',
   'pkv-im-alter-beitraege-zahnaerzt-innen': 'kollege-01-hoch',
   'berufshaftpflicht-pflicht-mindestsumme-zahnaerzt-innen': 'kollege-01-hoch',
+  'berufshaftpflicht-angestellt-assistenzzeit-zahnaerzt-innen': 'patrick-05-hoch',
+  'berufshaftpflicht-implantologie-lachgas-sedierung-zahnaerzt-innen': 'patrick-02-hoch',
   'praxisinhalt-was-gehoert-hinein-zahnaerzt-innen': 'patrick-05-hoch',
   'praxisinhalt-versicherungssumme-unterversicherung-zahnaerzt-innen': 'patrick-07-hoch',
   'praxisausfall-oder-krankentagegeld-zahnaerzt-innen': 'patrick-03-hoch',

@@ -240,6 +240,54 @@ export const grafiken = {
       fuss: 'Gilt mit Kassenzulassung.',
     },
   ],
+  'berufshaftpflicht-angestellt-assistenzzeit-zahnaerzt-innen': [
+    {
+      typ: 'tabelle', nach: 'Was deckt der Vertrag der Praxis nicht ab?',
+      titel: 'Welcher Vertrag gilt für welche Tätigkeit?',
+      spalten: ['Deine Tätigkeit', 'Vertrag der Praxis', 'Eigener Vertrag'],
+      zeilen: [
+        ['Behandlung in deiner Praxis', 'Assistenz in der Regel, fest angestellt je nach Vertrag', 'Je nach Vertrag nur nachrangig'],
+        ['Vertretung in einer anderen Praxis auf eigene Rechnung', 'Gilt nicht für den Vertrag deines Arbeitgebers', 'Je nach Vertrag, zum Teil mit Höchstzahl an Tagen'],
+        ['Gutachten auf eigene Rechnung', 'Nicht versichert', 'Kann eingeschlossen sein, wenn du es gelegentlich übernimmst'],
+        ['Notfälle und Freundschaftsdienste außerhalb der Arbeit', 'Es gibt Verträge, die das einschließen', 'Kann eingeschlossen sein'],
+      ],
+    },
+    {
+      typ: 'ablauf', nach: 'Was klärst du vor dem ersten Arbeitstag?',
+      titel: 'So klärst du deinen Schutz in der neuen Praxis',
+      schritte: [
+        { titel: 'Praxis fragen', text: 'Bist du mitversichert, mit deiner Funktion und deiner persönlichen Haftpflicht?' },
+        { titel: 'Schriftlich geben lassen', text: 'Bitte um die Bestätigung des Versicherers, zum Beispiel per E-Mail.' },
+        { titel: 'Kammer fragen', text: 'Genügt die Bestätigung der Praxis als Nachweis?' },
+        { titel: 'Eigene Tätigkeiten prüfen', text: 'Für Vertretungen oder Gutachten auf eigene Rechnung gilt der Vertrag deines Arbeitgebers nicht. Klär deinen eigenen Schutz.' },
+      ],
+    },
+  ],
+  'berufshaftpflicht-implantologie-lachgas-sedierung-zahnaerzt-innen': [
+    {
+      typ: 'tabelle', nach: 'Was gilt für Bleaching, Veneers und Botox?',
+      titel: 'Behandlungen und was im Vertrag stehen kann',
+      spalten: ['Behandlung', 'Kann eingeschlossen sein', 'Darauf achten'],
+      zeilen: [
+        ['Implantate', 'Ja, ausdrücklich', 'Ausschluss im Versicherungsschein möglich'],
+        ['Laser', 'Ja, ausdrücklich', 'Grenzen bei operativen oder kosmetischen Eingriffen möglich'],
+        ['Lachgas, leichte Sedierung', 'Ja, namentlich oder allgemein', 'Bei Medikamenten statt Lachgas genau nachfragen'],
+        ['Vollnarkose', 'Deine Behandlung während der Narkose', 'Narkose durch dich selbst kann ausgeschlossen sein'],
+        ['Bleaching, Veneers, Kronen aus ästhetischen Gründen', 'Ja, ausdrücklich', 'Neue kosmetische Behandlungen vorher vereinbaren'],
+        ['Botox und andere Injektionen ohne medizinischen Grund', 'Nicht davon ausgehen, schriftlich klären', 'Ausschluss möglich, Zulässigkeit vorab klären'],
+      ],
+    },
+    {
+      typ: 'ablauf', nach: 'Musst du neue Behandlungen dem Versicherer melden?',
+      titel: 'Neue Behandlung: vom Plan zum Versicherungsschutz',
+      schritte: [
+        { titel: 'Zulässigkeit klären', text: 'Darfst du die Behandlung als Zahnärztin oder Zahnarzt anbieten?' },
+        { titel: 'Vertrag lesen', text: 'Ist sie genannt, ausgeschlossen oder gar nicht erwähnt?' },
+        { titel: 'Versicherer melden', text: 'Am besten von dir aus und vor der ersten Behandlung.' },
+        { titel: 'Bestätigung ablegen', text: 'Lass dir den Einschluss schriftlich geben.' },
+      ],
+    },
+  ],
   'krankengeld-luecke-zahnaerzt-innen': [
     {
       typ: 'ablauf', nach: 'Was leistet das gesetzliche Krankengeld?',
