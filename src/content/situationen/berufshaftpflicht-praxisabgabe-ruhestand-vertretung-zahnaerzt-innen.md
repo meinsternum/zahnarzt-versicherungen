@@ -1,7 +1,7 @@
 ---
 frage: "Praxisabgabe, Ruhestand, Vertretung: Bin ich nach dem Ende der Tätigkeit noch versichert?"
 titel: "Praxisabgabe Zahnarzt: Berufshaftpflicht im Ruhestand"
-kurzantwort: "Für Schäden aus deiner Zeit in der Zahnarztpraxis in der Regel ja, wenn dein Vertrag eine Nachhaftung hat und wegen der Berufsaufgabe endet. Dauer und Summe hängen vom Vertrag ab. Neue Behandlungen sind damit nicht versichert: Für Vertretungen im Ruhestand brauchst du weiter Schutz, über einen eigenen Vertrag oder die vertretene Praxis."
+kurzantwort: "Für Schäden aus deiner Zeit in der Zahnarztpraxis in der Regel ja, wenn dein Vertrag eine Nachhaftung hat und wegen der Berufsaufgabe endet. Dauer und Summe hängen vom Vertrag ab. Für Vertretungen im Ruhestand brauchst du weiter Schutz, über einen eigenen Vertrag oder die vertretene Praxis."
 metaDescription: "Berufshaftpflicht nach Praxisabgabe: wie lange die Nachhaftung für Zahnärzt*innen gilt, was im Ruhestand versichert ist und was bei Vertretungen zählt."
 status: freigegeben
 stand: "2026-12-22"
