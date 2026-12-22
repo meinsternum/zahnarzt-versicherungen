@@ -332,3 +332,32 @@ test('Nicht lesbarer Kalender: Person wird übersprungen, die anderen bleiben bu
   const einzeln = await listSlots(deps, { typeId: 'kurzberatung', staffId: 'aileen', fromDate: '2026-11-17', days: 1, now: NOW });
   assert.equal(einzeln.days.length, 0);
 });
+
+test('Marke meinsternum: Personen ausgeblendet, Links in Mails zeigen auf meinsternum.de', async () => {
+  const { publicConfig } = await import('../netlify/lib/booking.mjs');
+  const { marken, markeAus, markeVonToken } = await import('../netlify/lib/marke.mjs');
+  assert.equal(markeAus(new Request('https://x.test', { headers: { 'X-Marke': 'meinsternum' } })), 'meinsternum');
+  assert.equal(markeAus(new Request('https://x.test', { headers: { 'X-Marke': 'constructor' } })), '');
+  const vorher = marken.meinsternum.ausgeblendet;
+  marken.meinsternum.ausgeblendet = ['aileen'];
+  process.env.MEINSTERNUM_URL = 'https://meinsternum.example/';
+  try {
+    assert.ok(!publicConfig('meinsternum').types[0].staff.some((s) => s.id === 'aileen'));
+    assert.ok(publicConfig().types[0].staff.some((s) => s.id === 'aileen'));
+    const { deps, outbox } = await setup();
+    const slots = await listSlots(deps, { typeId: 'erstgespraech', fromDate: '2026-11-18', days: 1, now: NOW, marke: 'meinsternum' });
+    assert.ok(slots.days[0].slots.every((s) => !s.staffIds.includes('aileen')));
+    const start = Date.parse(slots.days[0].slots.find((s) => s.staffIds.includes('patrick')).start);
+    await assert.rejects(createBooking(deps, input(start, { staff: 'aileen' }), NOW, 'meinsternum'), BookingError);
+    const r = await createBooking(deps, input(start), NOW, 'meinsternum');
+    assert.equal(markeVonToken(r.token), 'meinsternum');
+    assert.ok(outbox[0].text.includes('https://meinsternum.example/termin/verwalten?t=ms_'));
+    await cancelBooking(deps, r.token, NOW);
+    assert.ok(outbox.some((m) => m.text.includes('https://meinsternum.example/online-buchen')));
+    const z = await createBooking(deps, input(start), NOW);
+    assert.equal(markeVonToken(z.token), '');
+  } finally {
+    marken.meinsternum.ausgeblendet = vorher;
+    delete process.env.MEINSTERNUM_URL;
+  }
+});

@@ -4,6 +4,7 @@ import { computeSlots, staffForType } from './slots.mjs';
 import { localDate, formatDayShortDe, localTime, addDays } from './tz.mjs';
 import { newId, newToken } from './store.mjs';
 import { templates } from './mail.mjs';
+import { ausgeblendet, tokenMitMarke } from './marke.mjs';
 
 // Beraterfotos liegen in public/termin/fotos/<id>.jpg
 const PHOTOS = new Set(['patrick', 'aileen', 'michael', 'steffen', 'alexios', 'fatma', 'henry', 'frank']);
@@ -46,9 +47,10 @@ export function publicBooking(b) {
   };
 }
 
-export function publicConfig() {
+export function publicConfig(marke = '') {
+  const ohne = new Set(ausgeblendet(marke));
   return {
-    types: Object.values(appointmentTypes).map((t) => ({ id: t.id, title: t.title, minutes: t.minutes, description: t.description, staff: staffForType(t.id).map((s) => ({ id: s.id, name: s.name, minutes: minutesFor(t.id, s), blurb: t.id === 'kurzberatung' ? t.description : s.blurb || t.description, photo: photoOf(s.id) })) })),
+    types: Object.values(appointmentTypes).map((t) => ({ id: t.id, title: t.title, minutes: t.minutes, description: t.description, staff: staffForType(t.id).filter((s) => !ohne.has(s.id)).map((s) => ({ id: s.id, name: s.name, minutes: minutesFor(t.id, s), blurb: t.id === 'kurzberatung' ? t.description : s.blurb || t.description, photo: photoOf(s.id) })) })),
     channels: Object.values(channels).map((c) => ({ id: c.id, label: c.label })),
     external: externalLinks,
     sources: sourceOptions,
@@ -56,9 +58,11 @@ export function publicConfig() {
   };
 }
 
-export async function listSlots(deps, { typeId, staffId = 'any', fromDate, days = 14, now = Date.now(), rescheduleToken = null }) {
+export async function listSlots(deps, { typeId, staffId = 'any', fromDate, days = 14, now = Date.now(), rescheduleToken = null, marke = '' }) {
   if (!appointmentTypes[typeId]) throw new BookingError('unknown_type', 'Unbekannte Terminart');
-  if (staffId !== 'any' && !staffForType(typeId).some((s) => s.id === staffId)) throw new BookingError('unknown_staff', 'Diese Person bietet die Terminart nicht an');
+  // Bereits gebuchte Termine bleiben verlegbar, auch wenn die Person auf dieser Website nicht mehr buchbar ist
+  const ohne = rescheduleToken ? [] : ausgeblendet(marke);
+  if (staffId !== 'any' && !staffForType(typeId).some((s) => s.id === staffId && !ohne.includes(s.id))) throw new BookingError('unknown_staff', 'Diese Person bietet die Terminart nicht an');
   const today = localDate(now);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(fromDate || '') || fromDate < today) fromDate = today;
   days = Math.min(Math.max(Number(days) || 14, 1), 31);
@@ -74,6 +78,7 @@ export async function listSlots(deps, { typeId, staffId = 'any', fromDate, days 
     fromDate,
     days,
     now,
+    ohne,
     getBusy: makeGetBusy(deps, own?.id),
     ignore: own ? { staffId: own.staff_id, start: Date.parse(own.start_at), end: Date.parse(own.end_at) } : null,
   });
@@ -130,14 +135,14 @@ function pickStaff(slot, staffId) {
   return staffId !== 'any' ? staffId : slot.staffIds[Math.floor(Math.random() * slot.staffIds.length)];
 }
 
-export async function createBooking(deps, input, now = Date.now()) {
+export async function createBooking(deps, input, now = Date.now(), marke = '') {
   const v = validate(input);
   const type = appointmentTypes[v.typeId];
   // Obergrenze pro E-Mail-Adresse (Schutz vor Missbrauch)
   const counts = await deps.store.countByEmail(v.email, new Date(now).toISOString(), new Date(now - 24 * HOUR).toISOString());
   if (counts.open >= settings.maxOpenPerEmail || counts.recent >= settings.maxPerEmailPerDay)
     throw new BookingError('limit', `Für diese E-Mail-Adresse sind bereits mehrere Termine gebucht. Bitte schreibe uns an ${settings.notifyEmail}, dann finden wir eine Lösung.`, 429);
-  const slots = await computeSlots({ typeId: v.typeId, staffId: v.staffId, fromDate: localDate(v.start), days: 1, now, getBusy: makeGetBusy(deps) });
+  const slots = await computeSlots({ typeId: v.typeId, staffId: v.staffId, fromDate: localDate(v.start), days: 1, now, ohne: ausgeblendet(marke), getBusy: makeGetBusy(deps) });
   const slot = slots.find((s) => s.start === v.start);
   if (!slot) throw new BookingError('slot_unavailable', 'Dieser Termin ist leider nicht mehr frei. Bitte wähle eine andere Zeit.', 409);
 
@@ -145,7 +150,7 @@ export async function createBooking(deps, input, now = Date.now()) {
   const person = allStaff.find((s) => s.id === staffId);
   const row = {
     id: newId(),
-    token: newToken(),
+    token: tokenMitMarke(newToken(), marke),
     type_id: v.typeId,
     staff_id: staffId,
     start_at: new Date(slot.start).toISOString(),
@@ -181,7 +186,7 @@ export async function createBooking(deps, input, now = Date.now()) {
         `Beratungsform: ${channels[v.channel].label}`,
         v.channel === 'online' && `Zoom: persönlicher Raum, Zugang über ${office.zoomPage}`,
         v.note && `Anliegen: ${v.note}`,
-        'Gebucht über die Online-Terminbuchung',
+        `Gebucht über die Online-Terminbuchung${marke === 'meinsternum' ? ' auf meinsternum.de' : ''}`,
       ].filter(Boolean).join('\n'),
       location: v.channel === 'onsite' ? `${office.company}, ${office.street}, ${office.zip} ${office.city}` : v.channel === 'online' ? office.zoomPage : '',
       startMs: slot.start,

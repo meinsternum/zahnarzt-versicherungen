@@ -2,6 +2,7 @@ import { getDeps } from '../lib/runtime.mjs';
 import { BookingError, publicConfig, listSlots, createBooking, getBooking, cancelBooking, rescheduleBooking, runReminders } from '../lib/booking.mjs';
 import { setOrigin } from '../lib/config.mjs';
 import { onNetlify } from '../lib/env.mjs';
+import { markeAus } from '../lib/marke.mjs';
 
 import { buildIcs } from '../lib/mail.mjs';
 export const config = { path: '/api/*' };
@@ -20,13 +21,14 @@ async function body(req) {
 export default async function handler(req) {
   const url = new URL(req.url);
   setOrigin(url.origin);
+  const marke = markeAus(req);
   const route = url.pathname.replace(/^\/api\//, '').replace(/\/$/, '');
   try {
-    if (req.method === 'GET' && route === 'config') return json(publicConfig());
+    if (req.method === 'GET' && route === 'config') return json(publicConfig(marke));
     const deps = getDeps();
     if (req.method === 'GET' && route === 'slots') {
       const q = url.searchParams;
-      return json(await listSlots(deps, { typeId: q.get('type'), staffId: q.get('staff') || 'any', fromDate: q.get('from'), days: q.get('days'), rescheduleToken: q.get('reschedule') }));
+      return json(await listSlots(deps, { typeId: q.get('type'), staffId: q.get('staff') || 'any', fromDate: q.get('from'), days: q.get('days'), rescheduleToken: q.get('reschedule'), marke }));
     }
     if (req.method === 'GET' && route === 'ics') {
       const b = await deps.store.getByToken(String(url.searchParams.get('t') || ''));
@@ -34,7 +36,7 @@ export default async function handler(req) {
       return new Response(buildIcs(b), { headers: { 'Content-Type': 'text/calendar; charset=utf-8', 'Content-Disposition': 'attachment; filename="meinsternum-termin.ics"' } });
     }
     if (req.method === 'GET' && route === 'booking') return json(await getBooking(deps, url.searchParams.get('t')));
-    if (req.method === 'POST' && route === 'book') return json(await createBooking(deps, await body(req)), 201);
+    if (req.method === 'POST' && route === 'book') return json(await createBooking(deps, await body(req), Date.now(), marke), 201);
     if (req.method === 'POST' && route === 'cancel') return json({ booking: await cancelBooking(deps, (await body(req)).t) });
     if (req.method === 'POST' && route === 'reschedule') {
       const b = await body(req);
