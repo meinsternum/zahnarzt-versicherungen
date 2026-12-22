@@ -41,6 +41,9 @@ verwandt:
   - berufshaftpflicht-pflicht-mindestsumme-zahnaerzt-innen
   - berufshaftpflicht-implantologie-lachgas-sedierung-zahnaerzt-innen
   - rechtsschutz-angestellte-zahnaerzt-innen
+  - berufshaftpflicht-behandlungsfehler-vorwurf-zahnaerzt-innen
+  - berufshaftpflicht-praxisabgabe-ruhestand-vertretung-zahnaerzt-innen
+  - berufshaftpflicht-studium-famulatur-zahnmedizin
 hinweise:
   - nach: "Was deckt der Vertrag der Praxis nicht ab?"
     art: einschaetzen
@@ -87,7 +90,7 @@ Eine zweite Grenze fällt weniger auf: Die Rechte aus dem Vertrag darf in der Re
 **Fiktives Beispiel:** Eine Assistenzzahnärztin arbeitet von Montag bis Donnerstag in einer Praxis, die sie mitversichert hat.
 
 - **Fall 1:** Am Dienstag verletzt sie bei einer Behandlung einen Nerv. Der Patient fordert Schadenersatz von der Praxis und von ihr. Das ist ein Fall für die Berufshaftpflicht der Praxis.
-- **Fall 2:** Am Freitag vertritt sie auf eigene Rechnung einen erkrankten Kollegen in dessen Praxis, und dort passiert dasselbe. Der Vertrag ihres Arbeitgebers gilt dafür nicht. Es gibt Verträge, in denen die vertretene Praxis ihre Vertretung mitversichert, in anderen ist deren persönliche Haftpflicht ausgeschlossen. Sicher ist sie mit einem eigenen Vertrag, der Vertretungen einschließt.
+- **Fall 2:** Am Freitag vertritt sie auf eigene Rechnung einen erkrankten Kollegen in dessen Praxis, und dort passiert dasselbe. Der Vertrag ihres Arbeitgebers gilt dafür nicht. Es gibt Verträge, in denen die vertretene Praxis ihre Vertretung mitversichert, in anderen ist deren persönliche Haftpflicht ausgeschlossen. Verlässlicher ist ein eigener Vertrag, der Vertretungen in diesem Umfang einschließt.
 
 ## Was leistet eine eigene Police für Angestellte?
 

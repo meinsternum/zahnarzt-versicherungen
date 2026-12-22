@@ -247,7 +247,7 @@ export const grafiken = {
       spalten: ['Deine Tätigkeit', 'Vertrag der Praxis', 'Eigener Vertrag'],
       zeilen: [
         ['Behandlung in deiner Praxis', 'Assistenz in der Regel, fest angestellt je nach Vertrag', 'Je nach Vertrag nur nachrangig'],
-        ['Vertretung in einer anderen Praxis auf eigene Rechnung', 'Gilt nicht für den Vertrag deines Arbeitgebers', 'Je nach Vertrag, zum Teil mit Höchstzahl an Tagen'],
+        ['Vertretung in einer anderen Praxis auf eigene Rechnung', 'Über den Vertrag deines Arbeitgebers nicht versichert', 'Je nach Vertrag, zum Teil mit Höchstzahl an Tagen'],
         ['Gutachten auf eigene Rechnung', 'Nicht versichert', 'Kann eingeschlossen sein, wenn du es gelegentlich übernimmst'],
         ['Notfälle und Freundschaftsdienste außerhalb der Arbeit', 'Es gibt Verträge, die das einschließen', 'Kann eingeschlossen sein'],
       ],
@@ -285,6 +285,96 @@ export const grafiken = {
         { titel: 'Vertrag lesen', text: 'Ist sie genannt, ausgeschlossen oder gar nicht erwähnt?' },
         { titel: 'Versicherer melden', text: 'Am besten von dir aus und vor der ersten Behandlung.' },
         { titel: 'Bestätigung ablegen', text: 'Lass dir den Einschluss schriftlich geben.' },
+      ],
+    },
+  ],
+  'berufshaftpflicht-behandlungsfehler-vorwurf-zahnaerzt-innen': [
+    {
+      typ: 'ablauf', nach: 'Was tust du in den ersten Tagen?',
+      titel: 'Vorwurf Behandlungsfehler: deine Reihenfolge',
+      schritte: [
+        { titel: 'Gesundheit zuerst', text: 'Kontrolle oder Überweisung anbieten, wenn sie nötig ist.' },
+        { titel: 'Festhalten und sichern', text: 'Gespräch notieren, Akte, Röntgenbilder und Aufklärungsbogen zusammenlegen.' },
+        { titel: 'Berufshaftpflicht informieren', text: 'Am besten am selben Tag, sachlich und ohne rechtliche Bewertung.' },
+        { titel: 'Abstimmen, dann antworten', text: 'Keine Zusage und keine Zahlung ohne Absprache mit dem Versicherer.' },
+      ],
+    },
+    {
+      typ: 'tabelle', nach: 'Wer führt den Streit: du oder die Versicherung?',
+      titel: 'Wer macht was nach einem Vorwurf?',
+      spalten: ['Aufgabe', 'Du', 'Dein Versicherer'],
+      zeilen: [
+        ['Forderung prüfen', 'Unterlagen und Auskunft geben', 'Prüft, ob du haftest'],
+        ['Antwort zur Haftung', 'Vorher abstimmen', 'Gibt Erklärungen in deinem Namen ab'],
+        ['Einsicht in die Akte', 'Unverzüglich gewähren', 'Sagt dir, welche Unterlagen er braucht'],
+        ['Mahnbescheid', 'Fristgerecht Widerspruch einlegen und melden', 'Übernimmt danach die Abwehr'],
+        ['Klage', 'Unverzüglich melden, Vollmacht erteilen', 'Führt den Prozess auf seine Kosten'],
+      ],
+    },
+  ],
+  'berufshaftpflicht-wechseln-zahnaerzt-innen': [
+    {
+      typ: 'ablauf', nach: 'In welcher Reihenfolge wechselst du?',
+      titel: 'Berufshaftpflicht wechseln in vier Schritten',
+      schritte: [
+        { titel: 'Bestand aufschreiben', text: 'Tätigkeit, Behandlungen, Team, Vertretungen und bisherige Schäden.' },
+        { titel: 'Neuen Vertrag beantragen', text: 'Fragen vollständig beantworten, Versicherungsschein lesen.' },
+        { titel: 'Alten Vertrag kündigen', text: 'Erst mit der neuen Bestätigung, nahtlos zum selben Tag.' },
+        { titel: 'Nachweise verschicken', text: 'Mit Kassenzulassung an den Zulassungsausschuss.' },
+      ],
+    },
+    {
+      typ: 'tabelle', nach: 'Welcher Vertrag zahlt für Behandlungen vor dem Wechsel?',
+      titel: 'Fiktives Beispiel: Wechsel zum 1. Januar 2027',
+      spalten: ['Fall', 'Behandlung', 'Schaden tritt ein', 'Zuständig'],
+      zeilen: [
+        ['Nerv bei Implantation verletzt', 'November 2026', 'November 2026', 'Alter Vertrag'],
+        ['Krone löst sich und wird eingeatmet', 'November 2026', 'März 2027', 'Neuer Vertrag'],
+      ],
+      fuss: 'Gilt, wenn beide Verträge auf das Schadenereignis abstellen.',
+    },
+  ],
+  'berufshaftpflicht-praxisabgabe-ruhestand-vertretung-zahnaerzt-innen': [
+    {
+      typ: 'karten', nach: 'Wie lange gilt die Nachhaftung?',
+      titel: 'So unterschiedlich kann die Nachhaftung sein',
+      karten: [
+        { kopf: 'Feste Dauer', punkte: ['Zum Beispiel zehn Jahre nach Vertragsende'] },
+        { kopf: 'Nach Laufzeit', punkte: ['So lange, wie der Vertrag vorher lief', 'Zum Beispiel ab fünf Jahren Laufzeit unbefristet'] },
+        { kopf: 'Unbegrenzt', punkte: ['Von vornherein ohne zeitliche Grenze', 'Die Summe kann trotzdem begrenzt sein'] },
+      ],
+    },
+    {
+      typ: 'tabelle', nach: 'Bist du im Ruhestand für Vertretungen versichert?',
+      titel: 'Welcher Schutz gilt nach der Praxisabgabe?',
+      spalten: ['Situation', 'Nachhaftung', 'Vertrag für den Ruhestand'],
+      zeilen: [
+        ['Späterer Schaden aus deiner Zeit in der Praxis', 'Ja, wenn vereinbart und die Tätigkeit ganz endet', 'Kann eingeschlossen sein'],
+        ['Gelegentliche Vertretung', 'Nein', 'Kann eingeschlossen sein'],
+        ['Gutachten, Notfälle, Freundschaftsdienste', 'Nein', 'Kann eingeschlossen sein'],
+        ['Behandlung in eigener Praxis', 'Nein', 'Kann ausgeschlossen sein'],
+      ],
+    },
+  ],
+  'berufshaftpflicht-studium-famulatur-zahnmedizin': [
+    {
+      typ: 'tabelle', nach: 'Was ändert sich mit der Approbation?',
+      titel: 'Vom Studium zur ersten Stelle: wer dich absichern kann',
+      spalten: ['Phase', 'Möglicher Schutz', 'Das klärst du'],
+      zeilen: [
+        ['Kurse an der Universität', 'Bei der Universität erfragen, sonst eigener Vertrag', 'Ist deine persönliche Haftpflicht mitversichert?'],
+        ['Famulatur', 'Über die Praxis oder eigener Vertrag', 'Bestätigung des Versicherers der Praxis'],
+        ['Assistenzzeit', 'In der Regel über die Praxis', 'Nachweis für die Kammer, Tätigkeiten auf eigene Rechnung'],
+      ],
+    },
+    {
+      typ: 'ablauf', nach: 'Bist du in der Famulatur über die Praxis versichert?',
+      titel: 'So klärst du deinen Schutz vor der Famulatur',
+      schritte: [
+        { titel: 'Universität fragen', text: 'Bist du in der Famulatur persönlich mitversichert?' },
+        { titel: 'Praxis fragen', text: 'Sie erkundigt sich bei ihrem Versicherer.' },
+        { titel: 'Antworten aufheben', text: 'Schriftlich, zum Beispiel per E-Mail.' },
+        { titel: 'Lücke schließen', text: 'Fehlt eine klare Zusage, kommt ein eigener Vertrag infrage, der Zahnmedizin nennt.' },
       ],
     },
   ],

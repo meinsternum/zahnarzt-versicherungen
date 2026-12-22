@@ -37,6 +37,7 @@ verwandt:
   - rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen
   - rechtsschutz-kammer-berufsrecht-approbation-zahnaerzt-innen
   - rechtsschutz-strafverfahren-zahnaerzt-innen
+  - berufshaftpflicht-praxisabgabe-ruhestand-vertretung-zahnaerzt-innen
 hinweise:
   - nach: "Was gilt beim Wechsel des Versicherers?"
     art: einschaetzen

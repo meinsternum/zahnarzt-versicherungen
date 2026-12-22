@@ -35,6 +35,7 @@ verwandt:
   - rechtsschutz-strafverfahren-zahnaerzt-innen
   - rechtsschutz-zahnarztpraxis-team-vermieter-vertraege
   - cyber-datenleck-haftung-patienten-zahnarztpraxis
+  - berufshaftpflicht-behandlungsfehler-vorwurf-zahnaerzt-innen
 hinweise:
   - nach: "Was gilt, wenn gegen dich strafrechtlich ermittelt wird?"
     art: einschaetzen

@@ -30,6 +30,7 @@ faq:
 verwandt:
   - berufshaftpflicht-pflicht-mindestsumme-zahnaerzt-innen
   - berufshaftpflicht-angestellt-assistenzzeit-zahnaerzt-innen
+  - berufshaftpflicht-wechseln-zahnaerzt-innen
 hinweise:
   - nach: "Ist Lachgas versichert, und was gilt bei Vollnarkose?"
     art: mail
@@ -82,9 +83,9 @@ Hier gehen die Verträge am weitesten auseinander. Entscheidend ist, ob es für 
 
 Ja, am besten von dir aus und bevor du beginnst. Es gibt Verträge, in denen du Veränderungen deines Risikos unverzüglich und ohne Aufforderung melden musst, zum Beispiel wenn sich etwas ändert, wonach im Antrag gefragt wurde. Ob eine neue Behandlung dazugehört, solltest du im Zweifel vorher klären.
 
-Ein neues Risiko, das erst nach dem Abschluss entsteht, ist in der Regel zunächst mitversichert, mit Ausnahmen, zum Beispiel für Risiken, die kürzer als ein Jahr bestehen. Man nennt das Vorsorgeversicherung: Sie überbrückt die Zeit, bis der Vertrag angepasst ist.
+Ein neues Risiko, das erst nach dem Abschluss entsteht, ist in der Regel zunächst mitversichert. Es gibt aber Ausnahmen, zum Beispiel für Risiken, für die eine Versicherungspflicht besteht. Ob das deine neue Behandlung betrifft, lass dir vom Versicherer beantworten. Man nennt das Vorsorgeversicherung: Sie überbrückt die Zeit, bis der Vertrag angepasst ist.
 
-Der Versicherer darf dich zur Meldung auffordern. Das kann auch ein Satz auf der Beitragsrechnung sein. Ab dann läuft eine Frist, je nach Vertrag zum Beispiel ein Monat oder vier Monate. Versäumst du sie, fällt der Schutz für das neue Risiko rückwirkend weg. Dasselbe passiert, wenn ihr euch nicht über den Beitrag dafür einigt.
+Der Versicherer darf dich zur Meldung auffordern. Das kann auch ein Satz auf der Beitragsrechnung sein. Ab dann läuft eine Frist, je nach Vertrag zum Beispiel ein Monat oder vier Monate. Versäumst du sie, fällt der Schutz für das neue Risiko in der Regel rückwirkend weg. Dasselbe passiert, wenn ihr euch nicht über den Beitrag dafür einigt.
 
 Verlass dich auf diese Überbrückung nicht bei kosmetischen Behandlungen. Es gibt Verträge, in denen sie dafür nicht gilt. Eine neue kosmetische Behandlung ist dort erst versichert, wenn du sie vereinbart hast.
 

@@ -48,6 +48,7 @@ verwandt:
   - rechtsschutz-wartezeit-wechsel-nachhaftung-zahnaerzt-innen
   - rechtsschutz-angestellte-zahnaerzt-innen
   - cyber-datenleck-haftung-patienten-zahnarztpraxis
+  - berufshaftpflicht-behandlungsfehler-vorwurf-zahnaerzt-innen
 hinweise:
   - nach: "Warum zahlt der normale Straf-Rechtsschutz beim Vorwurf des Abrechnungsbetrugs nicht?"
     art: einschaetzen

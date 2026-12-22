@@ -42,6 +42,7 @@ verwandt:
   - krankengeld-luecke-zahnaerzt-innen
   - pkv-oder-gkv-wechsel-zahnaerzt-innen
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
+  - berufshaftpflicht-studium-famulatur-zahnmedizin
 hinweise:
   - nach: "Was zählt, wenn du zum Berufsstart oder in der Assistenzzeit abschließt?"
     art: termin

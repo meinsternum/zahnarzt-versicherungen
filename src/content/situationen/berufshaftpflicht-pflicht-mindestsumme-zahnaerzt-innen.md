@@ -50,6 +50,9 @@ verwandt:
   - rechtsschutz-oder-berufshaftpflicht-zahnaerzt-innen
   - berufshaftpflicht-angestellt-assistenzzeit-zahnaerzt-innen
   - berufshaftpflicht-implantologie-lachgas-sedierung-zahnaerzt-innen
+  - berufshaftpflicht-wechseln-zahnaerzt-innen
+  - berufshaftpflicht-praxisabgabe-ruhestand-vertretung-zahnaerzt-innen
+  - berufshaftpflicht-studium-famulatur-zahnmedizin
 hinweise:
   - nach: "Welche Mindestsumme gilt?"
     art: einschaetzen
