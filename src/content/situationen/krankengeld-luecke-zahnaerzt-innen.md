@@ -48,6 +48,7 @@ verwandt:
   - pkv-oder-gkv-wechsel-zahnaerzt-innen
   - krankentagegeld-praxisinhaber-zahnaerzt-innen
   - pkv-im-alter-beitraege-zahnaerzt-innen
+  - berufsunfaehigkeit-bedingungen-zahnaerzt-innen
 hinweise:
   - nach: "Wo entsteht bei gutem Gehalt die Lücke?"
     art: einschaetzen

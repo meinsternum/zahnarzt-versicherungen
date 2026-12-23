@@ -32,6 +32,8 @@ verwandt:
   - krankengeld-luecke-zahnaerzt-innen
   - unfallversicherung-zahnaerzt-innen-braucht-man-das
   - unfallversicherung-gliedertaxe-hand-finger-zahnaerzt-innen
+  - berufsunfaehigkeit-bedingungen-zahnaerzt-innen
+  - berufsunfaehigkeit-praxisinhaber-umorganisation-zahnaerzt-innen
 hinweise:
   - nach: "Was verlangt das Versorgungswerk?"
     art: einschaetzen

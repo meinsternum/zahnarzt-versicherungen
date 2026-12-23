@@ -110,6 +110,51 @@ export const grafiken = {
       fuss: 'Dein Vertrag und deine Satzung können abweichen.',
     },
   ],
+  // BU-Bedingungen und Umorganisation (23.12.2026)
+  'berufsunfaehigkeit-bedingungen-zahnaerzt-innen': [
+    {
+      typ: 'tabelle', nach: 'Darf dich der Versicherer auf einen anderen Beruf verweisen?',
+      titel: 'Rente trotz neuem Beruf? Zwei Verträge im Vergleich',
+      spalten: ['', 'Vertrag A', 'Vertrag B'],
+      zeilen: [
+        ['Du könntest etwas anderes arbeiten', 'Rente möglich, Verzicht auf abstrakte Verweisung', 'Rente möglich, Verzicht auf abstrakte Verweisung'],
+        ['Du arbeitest in einem vergleichbaren anderen Beruf', 'Keine Rente, wenn Ausbildung und Lebensstellung entsprechen', 'Rente möglich, Verzicht auch auf konkrete Verweisung'],
+        ['Zumutbarer Einkommensverlust', 'Höchstens 20 Prozent brutto', 'Spielt für den neuen Beruf keine Rolle'],
+      ],
+    },
+    {
+      typ: 'tabelle', nach: 'Zahlt die BU schon bei langer Krankschreibung?',
+      titel: 'Rente bei Krankschreibung: Zwei Verträge im Vergleich',
+      spalten: ['', 'Vertrag A', 'Vertrag B'],
+      zeilen: [
+        ['Wann wird gezahlt?', 'Seit sechs Monaten krankgeschrieben oder seit drei Monaten und voraussichtlich drei weitere', 'Mindestens sechs Monate krankgeschrieben, anfangs genügt eine fachärztliche Prognose über mindestens sechs Monate'],
+        ['Wie lange höchstens?', '36 Monate für alle Krankschreibungen zusammen, eine vereinbarte Karenzzeit (Wartezeit bis zur ersten Zahlung) wird abgezogen', '36 Monate für alle Krankschreibungen zusammen'],
+        ['Zusammen mit der BU-Rente?', 'Nein, nicht für denselben Zeitraum', 'Nein, nicht für denselben Zeitraum'],
+      ],
+    },
+  ],
+  'berufsunfaehigkeit-praxisinhaber-umorganisation-zahnaerzt-innen': [
+    {
+      typ: 'ablauf', nach: 'Was bedeutet Umorganisation in der BU?',
+      titel: 'So läuft die Prüfung mit eigener Praxis',
+      schritte: [
+        { titel: 'Dein Beruf', text: 'Kannst du deine bisherige Arbeit gesundheitlich noch ausreichend ausüben?' },
+        { titel: 'Verzicht', text: 'Falls nein: Verzichtet dein Vertrag bei dir auf die Prüfung der Umorganisation? Dann entfällt der nächste Schritt.' },
+        { titel: 'Umorganisation', text: 'Ohne Verzicht: Könntest du die Aufgaben in der Praxis zumutbar so verteilen, dass du weiterarbeiten kannst?' },
+        { titel: 'Ergebnis', text: 'Gilt der Verzicht oder ist eine Umorganisation nicht zumutbar, bist du nach dem Vertrag berufsunfähig, wenn auch die übrigen Voraussetzungen erfüllt sind.' },
+      ],
+    },
+    {
+      typ: 'tabelle', nach: 'Was ändert sich, wenn du Zahnärzt*innen anstellst?',
+      titel: 'Wird die Umorganisation geprüft?',
+      spalten: ['Deine Praxis', 'Vertrag A', 'Vertrag B'],
+      zeilen: [
+        ['Weniger als fünf Mitarbeiter*innen', 'Nein', 'Nein, wenn du das nachweist'],
+        ['Fünf oder mehr, du bist die einzige Zahnärztin oder der einzige Zahnarzt', 'Nein', 'Nein, wenn du das nachweist'],
+        ['Fünf oder mehr, darunter angestellte Zahnärzt*innen', 'Nein', 'Nur dann nicht, wenn und solange du nachweist, dass keine Umorganisation stattgefunden hat'],
+      ],
+    },
+  ],
   'altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen': [
     {
       typ: 'karten', nach: 'Wie entsteht eine Rentenlücke?',

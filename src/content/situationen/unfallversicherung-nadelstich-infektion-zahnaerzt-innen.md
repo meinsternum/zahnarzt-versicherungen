@@ -36,6 +36,7 @@ verwandt:
   - unfallversicherung-gliedertaxe-hand-finger-zahnaerzt-innen
   - unfallversicherung-fristen-invaliditaet-zahnaerzt-innen
   - berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen
+  - berufsunfaehigkeit-bedingungen-zahnaerzt-innen
 hinweise:
   - nach: "Was regelt eine Infektionsklausel für Heilberufe?"
     art: einschaetzen
