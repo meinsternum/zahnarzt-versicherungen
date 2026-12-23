@@ -11,12 +11,13 @@ export function staffForType(typeId) {
  * Berechnet freie Startzeiten.
  * getBusy(staff, fromMs, toMs) -> [{start, end}] in UTC-Millisekunden
  * ignore: {staffId, start, end} blendet einen bestehenden Termin aus (beim Verlegen)
+ * ohne: Personen, die auf dieser Website nicht angeboten werden
  * Rückgabe: [{start, end, staffIds}] sortiert, start/end in UTC-Millisekunden
  */
-export async function computeSlots({ typeId, staffId = 'any', fromDate, days = 14, now = Date.now(), getBusy, ignore = null }) {
+export async function computeSlots({ typeId, staffId = 'any', fromDate, days = 14, now = Date.now(), getBusy, ignore = null, ohne = [] }) {
   const type = appointmentTypes[typeId];
   if (!type) throw new Error('unknown_type');
-  const candidates = staffForType(typeId).filter((s) => staffId === 'any' || s.id === staffId);
+  const candidates = staffForType(typeId).filter((s) => (staffId === 'any' || s.id === staffId) && !ohne.includes(s.id));
 
   const earliest = now + settings.minNoticeHours * 3600e3;
   const latest = now + settings.maxDaysAhead * 86400e3;

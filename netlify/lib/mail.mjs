@@ -1,5 +1,6 @@
 // E-Mail-Versand (Bestätigung, Absage, Verlegung, Erinnerung, Info an hallo@) inklusive Kalenderdatei.
 import fs from 'node:fs/promises';
+import { marken, markeVonToken } from './marke.mjs';
 import path from 'node:path';
 import { settings, appointmentTypes, staff as allStaff, channels, office } from './config.mjs';
 import { useSmtp, dataDir } from './env.mjs';
@@ -68,7 +69,10 @@ export function buildIcs(b, { cancel = false } = {}) {
   return lines.join('\r\n');
 }
 
-export const manageUrl = (b) => `${settings.siteUrl}${settings.managePath}?t=${encodeURIComponent(b.token)}`;
+// Links zeigen auf die Website, über die gebucht wurde (siehe marke.mjs)
+const seiteVon = (b) => marken[markeVonToken(b.token)]?.siteUrl || settings.siteUrl;
+const buchPfadVon = (b) => (marken[markeVonToken(b.token)]?.siteUrl ? marken[markeVonToken(b.token)].bookPath : settings.bookPath);
+export const manageUrl = (b) => `${seiteVon(b)}${settings.managePath}?t=${encodeURIComponent(b.token)}`;
 
 function when(b) {
   const s = Date.parse(b.start_at);
@@ -126,7 +130,7 @@ function calendarLinks(b) {
   return {
     google: `https://calendar.google.com/calendar/render?${q({ action: 'TEMPLATE', text: title, dates: `${icsDate(start)}/${icsDate(end)}`, details: info.text, location })}`,
     outlook: `https://outlook.live.com/calendar/0/deeplink/compose?${q({ path: '/calendar/action/compose', rru: 'addevent', subject: title, startdt: new Date(start).toISOString(), enddt: new Date(end).toISOString(), body: info.text, location })}`,
-    ics: `${settings.siteUrl}/api/ics?t=${encodeURIComponent(b.token)}`,
+    ics: `${seiteVon(b)}/api/ics?t=${encodeURIComponent(b.token)}`,
   };
 }
 
@@ -254,7 +258,7 @@ ${button(manageUrl(b), 'Termin absagen oder erneut verschieben')}
   },
   cancelled(b) {
     const { type, person } = typeAndPerson(b);
-    const bookUrl = settings.siteUrl + settings.bookPath;
+    const bookUrl = seiteVon(b) + buchPfadVon(b);
     const text = `Hallo ${firstName(b)},
 
 deine ${type.title} mit ${person.name} am ${when(b)} wurde abgesagt.
