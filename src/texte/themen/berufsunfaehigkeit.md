@@ -6,6 +6,8 @@ Die private Berufsunfähigkeitsversicherung setzt früher an: bei deinem zuletzt
 
 Zwei Fragen entscheiden über einen guten Vertrag: wann du abschließt, weil die Gesundheitsfragen mit jedem Jahr ohne Erkrankung leichter zu beantworten sind ([Wann solltest du als Zahnärztin oder Zahnarzt eine BU abschließen?](/ratgeber/berufsunfaehigkeit-zahnaerztin-berufsstart)), und wie hoch die Rente sein muss, gerechnet mit und ohne Leistung des Versorgungswerks ([Wie hoch sollte die BU-Rente für Zahnärzt\*innen sein?](/ratgeber/berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen)).
 
+Auch das Kleingedruckte zählt. Ob dich der Versicherer auf einen anderen Beruf verweisen darf und was bei einem Tätigkeitsverbot oder langer Krankschreibung gilt, liest du auf [Auf welche BU-Klauseln kommt es für Zahnärzt\*innen an?](/ratgeber/berufsunfaehigkeit-bedingungen-zahnaerzt-innen). Hast du eine eigene Praxis, kommt eine weitere Frage dazu: [Zahlt die BU, wenn ich meine Zahnarztpraxis umorganisieren könnte?](/ratgeber/berufsunfaehigkeit-praxisinhaber-umorganisation-zahnaerzt-innen)
+
 ## Unsere Einschätzung
 
 Aus unserer Sicht braucht jede Zahnärztin und jeder Zahnarzt, die oder der vom eigenen Einkommen lebt, neben dem Versorgungswerk eine private BU. Bei der Auswahl achten wir vor allem auf drei Punkte: Leistung schon bei teilweiser Berufsunfähigkeit, Verzicht auf die abstrakte Verweisung und eine Regelung für Tätigkeitsverbote nach dem Infektionsschutzgesetz. Abschließen würden wir so früh, wie Gesundheit und Budget es erlauben, mit einer Rente für den heutigen Bedarf und einer Nachversicherungsgarantie für später.

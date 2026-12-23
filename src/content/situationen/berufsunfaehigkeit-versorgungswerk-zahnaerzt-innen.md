@@ -46,6 +46,8 @@ verwandt:
   - unfallversicherung-nadelstich-infektion-zahnaerzt-innen
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
+  - berufsunfaehigkeit-bedingungen-zahnaerzt-innen
+  - berufsunfaehigkeit-praxisinhaber-umorganisation-zahnaerzt-innen
 hinweise:
   - nach: "Was bedeutet „Praxis aufgeben“ für die Rente?"
     art: einschaetzen

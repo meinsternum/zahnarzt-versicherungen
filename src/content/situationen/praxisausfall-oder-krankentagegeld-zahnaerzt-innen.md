@@ -40,6 +40,7 @@ verwandt:
   - pkv-oder-gkv-wechsel-zahnaerzt-innen
   - krankentagegeld-praxisinhaber-zahnaerzt-innen
   - unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen
+  - berufsunfaehigkeit-praxisinhaber-umorganisation-zahnaerzt-innen
 hinweise:
   - nach: "Was ersetzt eine Praxisausfallversicherung?"
     art: einschaetzen
