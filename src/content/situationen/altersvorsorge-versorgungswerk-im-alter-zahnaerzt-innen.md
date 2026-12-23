@@ -36,6 +36,7 @@ faq:
   - frage: "Wie groß ist meine Rentenlücke?"
     antwort: "Das ist deine eigene Rechnung: Bedarf im Ruhestand in heutigen Preisen minus die erwarteten Renten. Rechne zwei Fälle, mit und ohne Anpassung der Rente an die Preise."
 verwandt:
+  - versorgungswerk-rentenhoehe-zahnaerzt-innen
   - altersvorsorgedepot-2027-ueberblick-zahnaerzt-innen
   - altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen
   - berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen
@@ -69,7 +70,7 @@ Eine lebenslange Altersrente, deren Höhe von deinen Beiträgen abhängt. Wann s
 
 **Beispiel Niedersachsen.** Das Rentenalter hängt von deinem Jahrgang ab. Vorgezogen geht es frühestens ab 60. Bist du ab 2012 Mitglied geworden, frühestens ab 62. Für Beiträge ab 2019 rechnet die Satzung mit einer eigenen Formel aus Beitragssumme, Rentenfaktor und Generationenfaktor.
 
-Einen Betrag in Euro kannst du der Satzung nicht entnehmen. Die verlässlichste Zahl bekommst du direkt von deinem Versorgungswerk.
+Einen Betrag in Euro kannst du der Satzung nicht entnehmen. Die verlässlichste Zahl bekommst du direkt von deinem Versorgungswerk. Wie sie zustande kommt, erklären wir im Beitrag zur [Höhe der Rente aus dem Versorgungswerk](/ratgeber/versorgungswerk-rentenhoehe-zahnaerzt-innen).
 
 ## Woran knüpft dein Beitrag an?
 

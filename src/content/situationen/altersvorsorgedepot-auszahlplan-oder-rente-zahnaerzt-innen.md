@@ -28,6 +28,7 @@ faq:
   - frage: "Wann muss ich mich beim Altersvorsorgedepot für eine Auszahlform entscheiden?"
     antwort: "Einen Zeitpunkt für die Wahl nennt das Gesetz nicht, maßgeblich sind die Vertragsbedingungen. Frühestens zwei Jahre vor Beginn der Auszahlung muss dich der Anbieter schriftlich über Form, Höhe und Dauer der Auszahlungen und die Kosten informieren. Den Beginn wählst du aus einem Zeitraum von mindestens fünf Jahren und sagst ihn spätestens drei Monate vorher an."
 verwandt:
+  - versorgungswerk-rentenhoehe-zahnaerzt-innen
   - altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen

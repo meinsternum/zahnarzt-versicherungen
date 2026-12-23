@@ -6,6 +6,30 @@
 // Status: alle Grafiken geprüft am 16.11.2026 (Regelwerk Fassung 5).
 
 export const grafiken = {
+  'versorgungswerk-rentenhoehe-zahnaerzt-innen': [
+    {
+      typ: 'ablauf', nach: 'Wie wird die Rente berechnet?',
+      titel: 'So wird aus Beiträgen eine Rente, zum Beispiel in Sachsen',
+      schritte: [
+        { titel: 'Jahreszahl', text: 'Dein Jahresbeitrag geteilt durch den Durchschnittsbeitrag. Genau Durchschnitt ergibt 1,0.' },
+        { titel: 'Summe', text: 'Die Zahlen aller Beitragsjahre werden zusammengezählt.' },
+        { titel: 'Rentenbeginn', text: 'Früher in Rente: 0,4 Prozent weniger je Monat. Später: 0,5 Prozent mehr je Monat.' },
+        { titel: 'Umrechnung in Euro', text: 'Die Summe wird mit dem Punktwert malgenommen, im Frühjahr 2025 waren das 68,02 Euro. Das Ergebnis ist die Monatsrente.' },
+      ],
+    },
+    {
+      typ: 'tabelle', nach: 'Wie viel weniger ist es mit 62?',
+      titel: 'Fiktives Beispiel: Dr. K. geht mit 67 oder mit 62',
+      spalten: ['', 'Rente mit 67', 'Rente mit 62'],
+      zeilen: [
+        ['Beitragsjahre', '40', '35'],
+        ['Summe der Jahreszahlen', '47,0', '40,5'],
+        ['Abschlag', 'keiner', '24 Prozent'],
+        ['Summe nach Abschlag', '47,0', '30,78'],
+        ['Rente im Monat', 'rund 3.197 Euro', 'rund 2.094 Euro'],
+      ],
+    },
+  ],
   'berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen': [
     {
       typ: 'karten', nach: 'Was bedeutet „Praxis aufgeben“ für die Rente?',

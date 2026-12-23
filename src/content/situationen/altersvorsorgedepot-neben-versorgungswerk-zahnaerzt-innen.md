@@ -32,6 +32,7 @@ faq:
   - frage: "Muss ich dem Versorgungswerk melden, dass ich ein Altersvorsorgedepot habe?"
     antwort: "Nein, eine solche Pflicht steht im Versorgungsstatut aus Sachsen-Anhalt (Stand 01.08.2025) nicht. Bist du angestellt und willst die Förderung, gibst du beim Versorgungswerk aber eine Einwilligung ab. Damit erlaubst du ihm, dich bei der Zulagenstelle als förderberechtigt zu melden. Das betrifft die Förderung, nicht deinen Vertrag."
 verwandt:
+  - versorgungswerk-rentenhoehe-zahnaerzt-innen
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
   - altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen

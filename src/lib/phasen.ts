@@ -24,6 +24,7 @@ export const themaJeSeite: Record<string, ThemaId> = {
   'berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen': 'berufsunfaehigkeit',
   'berufsunfaehigkeit-teilweise-zahnaerzt-innen': 'berufsunfaehigkeit',
   'altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen': 'altersvorsorge',
+  'versorgungswerk-rentenhoehe-zahnaerzt-innen': 'altersvorsorge',
   'altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen': 'altersvorsorge',
   'altersvorsorgedepot-foerderung-zahnaerzt-innen': 'altersvorsorge',
   'altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen': 'altersvorsorge',
@@ -73,6 +74,7 @@ export const menueTitel: Record<string, string> = {
   'berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen': 'Wie hoch sollte die BU-Rente sein?',
   'berufsunfaehigkeit-teilweise-zahnaerzt-innen': 'Nur noch teilweise arbeiten können',
   'altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen': 'Reicht das Versorgungswerk im Alter?',
+  'versorgungswerk-rentenhoehe-zahnaerzt-innen': 'Wie hoch ist die Rente?',
   'altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen': 'Todesfall: Was bekommen Hinterbliebene?',
   'altersvorsorgedepot-foerderung-zahnaerzt-innen': 'Bekomme ich die Depot-Förderung?',
   'altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen': 'Depot neben dem Versorgungswerk',
@@ -116,6 +118,7 @@ export const menueTitel: Record<string, string> = {
 
 // Berufsphase je Seite (Kennzeichnung auf der Karte).
 export const phaseJeSeite: Record<string, string> = {
+  'versorgungswerk-rentenhoehe-zahnaerzt-innen': 'Jede Berufsphase',
   'berufsunfaehigkeit-zahnaerztin-berufsstart': 'Studium und Berufsstart',
   'krankengeld-luecke-zahnaerzt-innen': 'Angestellt',
   'pkv-oder-gkv-wechsel-zahnaerzt-innen': 'Berufsstart, Anstellung und Praxisgründung',
