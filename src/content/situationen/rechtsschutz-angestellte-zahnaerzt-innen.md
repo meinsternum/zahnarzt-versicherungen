@@ -37,6 +37,7 @@ verwandt:
   - rechtsschutz-kammer-berufsrecht-approbation-zahnaerzt-innen
   - rechtsschutz-zahnarztpraxis-team-vermieter-vertraege
   - berufshaftpflicht-angestellt-assistenzzeit-zahnaerzt-innen
+  - vorbereitungsassistenz-kzv-genehmigung-zahnaerzt-innen
 hinweise:
   - nach: "Was deckt ein Rechtsschutz für angestellte Zahnärzt*innen?"
     art: einschaetzen

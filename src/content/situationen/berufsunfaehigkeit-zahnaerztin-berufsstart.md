@@ -44,6 +44,7 @@ verwandt:
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
   - berufshaftpflicht-studium-famulatur-zahnmedizin
   - berufsunfaehigkeit-bedingungen-zahnaerzt-innen
+  - berufsstart-zahnaerzt-innen-was-wann-erledigen
 hinweise:
   - nach: "Was zählt, wenn du zum Berufsstart oder in der Assistenzzeit abschließt?"
     art: termin

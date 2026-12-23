@@ -38,6 +38,7 @@ verwandt:
   - rechtsschutz-kzv-wirtschaftlichkeitspruefung-zahnaerzt-innen
   - rechtsschutz-wartezeit-wechsel-nachhaftung-zahnaerzt-innen
   - unfallversicherung-bgw-freiwillig-praxisinhaber-zahnaerzt-innen
+  - vorbereitungsassistenz-kzv-genehmigung-zahnaerzt-innen
 hinweise:
   - nach: "Gibt es Schutz schon in der Vorbereitungszeit?"
     art: termin

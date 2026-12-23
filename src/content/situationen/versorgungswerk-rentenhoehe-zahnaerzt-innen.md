@@ -34,6 +34,7 @@ verwandt:
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen
   - altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen
   - altersvorsorgedepot-auszahlplan-oder-rente-zahnaerzt-innen
+  - befreiung-rentenversicherung-zahnaerzt-innen
 hinweise:
   - nach: "Wie viel weniger ist es mit 62?"
     art: einschaetzen

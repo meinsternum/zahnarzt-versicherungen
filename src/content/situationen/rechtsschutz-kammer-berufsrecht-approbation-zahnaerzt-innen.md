@@ -47,6 +47,7 @@ verwandt:
   - rechtsschutz-welche-bausteine-zahnaerzt-innen
   - rechtsschutz-angestellte-zahnaerzt-innen
   - rechtsschutz-wartezeit-wechsel-nachhaftung-zahnaerzt-innen
+  - berufsstart-zahnaerzt-innen-was-wann-erledigen
 hinweise:
   - nach: "Welche Verfahren kann die Zahnärztekammer einleiten?"
     art: einschaetzen

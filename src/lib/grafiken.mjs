@@ -6,6 +6,65 @@
 // Status: alle Grafiken geprüft am 16.11.2026 (Regelwerk Fassung 5).
 
 export const grafiken = {
+  'berufsstart-zahnaerzt-innen-was-wann-erledigen': [
+    {
+      typ: 'tabelle', nach: 'start',
+      titel: 'Berufsstart auf einen Blick',
+      spalten: ['Wann', 'Was', 'Wer'],
+      zeilen: [
+        ['Vor der Prüfung', 'Unterlagen für die Approbation und Impfpass prüfen', 'Du'],
+        ['Nach der Prüfung', 'Approbation abschließen, Meldefrist der Zahnärztekammer erfragen, Krankenversicherung bis zum Start klären', 'Du'],
+        ['Vor dem ersten Arbeitstag', 'Masernnachweis vorlegen', 'Du'],
+        ['Vor dem ersten Arbeitstag', 'Haftpflicht schriftlich klären', 'Du und die Praxis'],
+        ['Vor dem ersten Arbeitstag', 'Genehmigung der KZV für die Assistenz', 'Die Praxis, du fragst nach'],
+        ['Erste Wochen', 'Krankenkasse nennen, bei Kammer und Versorgungswerk anmelden', 'Du'],
+        ['Erste drei Monate', 'Befreiung von der Rentenversicherung beantragen', 'Du, über das Versorgungswerk'],
+      ],
+    },
+  ],
+  'befreiung-rentenversicherung-zahnaerzt-innen': [
+    {
+      typ: 'ablauf', nach: 'Wie stellst du den Antrag?',
+      titel: 'So läuft die Befreiung',
+      schritte: [
+        { titel: 'Kammer und Versorgungswerk', text: 'Du meldest dich bei beiden an. Beide Pflichtmitgliedschaften sind Voraussetzung.' },
+        { titel: 'Antrag', text: 'Du stellst ihn elektronisch über dein Versorgungswerk, innerhalb von drei Monaten.' },
+        { titel: 'Weiterleitung', text: 'Das Versorgungswerk bestätigt deine Mitgliedschaften und schickt den Antrag weiter.' },
+        { titel: 'Entscheidung', text: 'Die Deutsche Rentenversicherung Bund entscheidet und informiert dich und deinen Arbeitgeber.' },
+        { titel: 'Zuschuss', text: 'Dein Arbeitgeber zahlt seinen Anteil als Zuschuss zum Versorgungswerk.' },
+      ],
+    },
+    {
+      typ: 'tabelle', nach: 'Bis wann muss der Antrag da sein?',
+      titel: 'Fiktives Beispiel: erste Stelle ab 1. Februar',
+      spalten: ['', 'Antrag am 20. März', 'Antrag am 10. Juni'],
+      zeilen: [
+        ['Innerhalb von drei Monaten?', 'Ja', 'Nein'],
+        ['Befreit ab', '1. Februar', '10. Juni'],
+        ['Zeit davor', 'Keine Lücke', 'Gesetzliche Rentenversicherung vom 1. Februar bis 9. Juni'],
+      ],
+    },
+  ],
+  'vorbereitungsassistenz-kzv-genehmigung-zahnaerzt-innen': [
+    {
+      typ: 'tabelle', nach: 'Welche Zeiten zählen für die zwei Jahre?',
+      titel: 'Fiktives Beispiel: drei Wege zu 24 Monaten',
+      spalten: ['', 'Kassenpraxis', 'Universitätszahnklinik', 'Vorgabe erfüllt?'],
+      zeilen: [
+        ['Zahnärztin A.', '24 Monate', 'keine', 'Ja'],
+        ['Zahnärztin B.', '6 Monate', '18 Monate', 'Ja'],
+        ['Zahnärztin C.', '3 Monate', '21 Monate', 'Ja, 3 Klinikmonate ersetzen Praxismonate'],
+      ],
+    },
+    {
+      typ: 'karten', nach: 'Was klärst du vor dem ersten Tag als Assistenz?',
+      titel: 'Wer kümmert sich worum?',
+      karten: [
+        { kopf: 'Die Praxis', punkte: ['Beantragt die Genehmigung bei der KZV', 'Befristet die Beschäftigung', 'Bestätigt dir den Haftpflichtschutz'] },
+        { kopf: 'Du', punkte: ['Fragst vor dem Start nach der Genehmigung', 'Bewahrst Genehmigung, Verträge und Zeugnisse auf', 'Beantragst nach der Vorbereitungszeit die Eintragung ins Zahnarztregister'] },
+      ],
+    },
+  ],
   'versorgungswerk-rentenhoehe-zahnaerzt-innen': [
     {
       typ: 'ablauf', nach: 'Wie wird die Rente berechnet?',
