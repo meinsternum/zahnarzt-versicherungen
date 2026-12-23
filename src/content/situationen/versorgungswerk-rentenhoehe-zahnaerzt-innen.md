@@ -1,7 +1,7 @@
 ---
 frage: "Wie hoch ist die Rente aus dem Versorgungswerk für Zahnärzt*innen?"
 titel: "Rente aus dem Versorgungswerk: Höhe für Zahnärzt*innen"
-kurzantwort: "Die Rente von Zahnärzt*innen hängt davon ab, wie viel und wie lange sie einzahlen und wann sie beginnt. Beispielsweise in Sachsen bringt ein Jahr mit dem Durchschnittsbeitrag nach dem Wert aus dem Frühjahr 2025 rund 68 Euro Monatsrente. Bei Rentenbeginn mit 62 statt 67 gehen 24 Prozent ab, und fünf Beitragsjahre fehlen."
+kurzantwort: "Die Rente von Zahnärzt*innen hängt davon ab, wie viel und wie lange sie einzahlen und wann sie beginnt. Beispielsweise in Sachsen bringt ein Jahr mit dem Durchschnittsbeitrag nach dem Wert aus dem Frühjahr 2025 rund 68 Euro Monatsrente. Bei Rentenbeginn mit 62 statt 67 gehen 24 Prozent ab, dazu fehlen fünf Beitragsjahre."
 metaDescription: "So wird die Rente aus dem zahnärztlichen Versorgungswerk berechnet: Rechenweg am Beispiel Sachsen, Abschlag ab 62, Teilzeit, Niederlassung und Zuzahlung."
 status: freigegeben
 stand: "2026-12-23"
