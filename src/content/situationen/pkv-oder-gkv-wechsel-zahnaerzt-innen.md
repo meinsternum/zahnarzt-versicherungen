@@ -58,6 +58,9 @@ verwandt:
   - altersvorsorge-versorgungswerk-im-alter-zahnaerzt-innen
   - krankentagegeld-praxisinhaber-zahnaerzt-innen
   - pkv-im-alter-beitraege-zahnaerzt-innen
+  - berufsstart-zahnaerzt-innen-was-wann-erledigen
+  - befreiung-rentenversicherung-zahnaerzt-innen
+  - vorbereitungsassistenz-kzv-genehmigung-zahnaerzt-innen
 hinweise:
   - nach: "Wie läuft der Wechsel als angestellte Zahnärztin oder angestellter Zahnarzt?"
     art: einschaetzen

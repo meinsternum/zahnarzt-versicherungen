@@ -35,6 +35,7 @@ verwandt:
   - berufshaftpflicht-angestellt-assistenzzeit-zahnaerzt-innen
   - berufshaftpflicht-pflicht-mindestsumme-zahnaerzt-innen
   - berufsunfaehigkeit-zahnaerztin-berufsstart
+  - berufsstart-zahnaerzt-innen-was-wann-erledigen
 hinweise:
   - nach: "Bist du in der Famulatur über die Praxis versichert?"
     art: whatsapp

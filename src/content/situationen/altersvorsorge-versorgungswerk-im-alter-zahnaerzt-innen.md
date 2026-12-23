@@ -46,6 +46,7 @@ verwandt:
   - altersvorsorge-todesfall-versorgungswerk-depot-zahnaerzt-innen
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
   - altersvorsorgedepot-neben-versorgungswerk-zahnaerzt-innen
+  - befreiung-rentenversicherung-zahnaerzt-innen
 hinweise:
   - nach: "Woran knüpft dein Beitrag an?"
     art: einschaetzen

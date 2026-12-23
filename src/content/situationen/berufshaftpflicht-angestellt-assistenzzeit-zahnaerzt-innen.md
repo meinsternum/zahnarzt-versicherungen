@@ -44,6 +44,8 @@ verwandt:
   - berufshaftpflicht-behandlungsfehler-vorwurf-zahnaerzt-innen
   - berufshaftpflicht-praxisabgabe-ruhestand-vertretung-zahnaerzt-innen
   - berufshaftpflicht-studium-famulatur-zahnmedizin
+  - berufsstart-zahnaerzt-innen-was-wann-erledigen
+  - vorbereitungsassistenz-kzv-genehmigung-zahnaerzt-innen
 hinweise:
   - nach: "Was deckt der Vertrag der Praxis nicht ab?"
     art: einschaetzen

@@ -5,6 +5,7 @@
 // zeigen nur Themen und einige Fragen, damit sie bei vielen Unterseiten nicht überlaufen.
 // Themen ohne sichtbare Seite werden nirgends angezeigt (keine toten Links).
 export const themen = [
+  { id: 'berufsstart', titel: 'Berufsstart', icon: 'kalender', beschreibung: 'Was du rund um Approbation, erste Stelle und Vorbereitungsassistenz erledigst und in welcher Reihenfolge.' },
   { id: 'berufsunfaehigkeit', titel: 'Berufsunfähigkeit', icon: 'schild', beschreibung: 'Was das Versorgungswerk bei Berufsunfähigkeit zahlt, wann eine private BU sinnvoll ist und wie hoch die Rente sein sollte.' },
   { id: 'praxisausfall', titel: 'Praxisausfall', icon: 'uhr', beschreibung: 'Wann die Praxisausfallversicherung zahlt, wie du den Tagessatz bestimmst und wie sie sich vom Krankentagegeld abgrenzt.' },
   { id: 'praxisinhalt', titel: 'Praxisinhalt', icon: 'praxis', beschreibung: 'Was in der Inhaltsversicherung deiner Zahnarztpraxis versichert ist und wie Unterversicherung entsteht.' },
@@ -19,6 +20,9 @@ export const themen = [
 export type ThemaId = (typeof themen)[number]['id'];
 
 export const themaJeSeite: Record<string, ThemaId> = {
+  'berufsstart-zahnaerzt-innen-was-wann-erledigen': 'berufsstart',
+  'befreiung-rentenversicherung-zahnaerzt-innen': 'berufsstart',
+  'vorbereitungsassistenz-kzv-genehmigung-zahnaerzt-innen': 'berufsstart',
   'berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen': 'berufsunfaehigkeit',
   'berufsunfaehigkeit-zahnaerztin-berufsstart': 'berufsunfaehigkeit',
   'berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen': 'berufsunfaehigkeit',
@@ -71,6 +75,9 @@ export const themaJeSeite: Record<string, ThemaId> = {
 // Kurze Bezeichnung je Seite für das Menü (Entwurf zur Freigabe, 14.11.2026).
 // Fehlt ein Eintrag, zeigt das Menü den Seitentitel.
 export const menueTitel: Record<string, string> = {
+  'berufsstart-zahnaerzt-innen-was-wann-erledigen': 'Was muss ich wann erledigen?',
+  'befreiung-rentenversicherung-zahnaerzt-innen': 'Befreiung von der Rentenversicherung',
+  'vorbereitungsassistenz-kzv-genehmigung-zahnaerzt-innen': 'Vorbereitungsassistenz und KZV',
   'berufsunfaehigkeit-versorgungswerk-zahnaerzt-innen': 'Reicht die BU-Rente des Versorgungswerks?',
   'berufsunfaehigkeit-zahnaerztin-berufsstart': 'Wann eine BU abschließen?',
   'berufsunfaehigkeit-rentenhoehe-zahnaerzt-innen': 'Wie hoch sollte die BU-Rente sein?',
@@ -122,6 +129,9 @@ export const menueTitel: Record<string, string> = {
 
 // Berufsphase je Seite (Kennzeichnung auf der Karte).
 export const phaseJeSeite: Record<string, string> = {
+  'berufsstart-zahnaerzt-innen-was-wann-erledigen': 'Studium und Berufsstart',
+  'befreiung-rentenversicherung-zahnaerzt-innen': 'Berufsstart und Stellenwechsel',
+  'vorbereitungsassistenz-kzv-genehmigung-zahnaerzt-innen': 'Berufsstart',
   'versorgungswerk-rentenhoehe-zahnaerzt-innen': 'Jede Berufsphase',
   'berufsunfaehigkeit-zahnaerztin-berufsstart': 'Studium und Berufsstart',
   'berufsunfaehigkeit-bedingungen-zahnaerzt-innen': 'Jede Berufsphase',

@@ -159,5 +159,9 @@ export const fotoJeSeite: Record<string, FotoKey> = {
   'unfallversicherung-gliedertaxe-hand-finger-zahnaerzt-innen': 'patrick-06-hoch',
   'unfallversicherung-nadelstich-infektion-zahnaerzt-innen': 'patrick-02-hoch',
   'unfallversicherung-fristen-invaliditaet-zahnaerzt-innen': 'patrick-05-hoch',
+  // Berufsstart (23.12.2026): drei verschiedene Motive, 100 anders als Nachbar 94 (patrick-05).
+  'berufsstart-zahnaerzt-innen-was-wann-erledigen': 'patrick-03-hoch',
+  'befreiung-rentenversicherung-zahnaerzt-innen': 'patrick-06-hoch',
+  'vorbereitungsassistenz-kzv-genehmigung-zahnaerzt-innen': 'patrick-02-hoch',
 };
 export const STANDARD_FOTO: FotoKey = 'patrick-01-hoch';

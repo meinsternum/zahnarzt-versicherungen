@@ -48,6 +48,7 @@ verwandt:
   - altersvorsorgedepot-foerderung-zahnaerzt-innen
   - berufsunfaehigkeit-bedingungen-zahnaerzt-innen
   - berufsunfaehigkeit-praxisinhaber-umorganisation-zahnaerzt-innen
+  - befreiung-rentenversicherung-zahnaerzt-innen
 hinweise:
   - nach: "Was bedeutet „Praxis aufgeben“ für die Rente?"
     art: einschaetzen
