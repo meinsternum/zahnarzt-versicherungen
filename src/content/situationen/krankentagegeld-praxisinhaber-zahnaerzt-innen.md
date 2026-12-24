@@ -25,6 +25,7 @@ quellen:
   - titel: "Satzung des Versorgungswerkes der Zahnärztekammer Westfalen-Lippe, Stand Juli 2026, §§ 36, 41, 42"
     url: "https://vzwl.de/satzung.html"
   - titel: "Versicherungsbedingungen eines Versicherers zur Krankentagegeldversicherung, Stand 01.01.2026"
+  - titel: "Versicherungsbedingungen eines Versicherers zur Krankentagegeldversicherung für Ärzte und Zahnärzte, Tarif Stand 01.01.2022"
   - titel: "Versicherungsbedingungen eines Versicherers zur Krankentagegeldversicherung, Stand 01.01.2025, Tarif Stand 01.01.2018"
 faq:
   - frage: "Zahlt das Versorgungswerk, wenn ich als Zahnärztin oder Zahnarzt ein paar Wochen krank bin?"
