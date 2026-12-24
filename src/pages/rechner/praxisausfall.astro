@@ -1,0 +1,95 @@
+---
+// Rechner Praxisausfall, Variante B: Tagessatz plus Karenzzeit (Entscheidung Patrick, 24.12.2026).
+// Rechnet nur im Browser: nichts wird gespeichert oder gesendet. Reine Arithmetik mit Werten der Nutzer*innen.
+import Base from '../../layouts/Base.astro';
+import CtaBlock from '../../components/CtaBlock.astro';
+
+const kosten = [
+  ['personal', 'Personal', 24000],
+  ['raum', 'Raumkosten', 5000],
+  ['finanz', 'Leasing, Zinsen, Abschreibungen', 3500],
+  ['sonst', 'Übrige laufende Kosten', 2500],
+] as const;
+---
+<Base title="Rechner Praxisausfall: Tagessatz und Karenzzeit" description="Rechne aus, welcher Tagessatz zu deiner Zahnarztpraxis passt und was du in der Karenzzeit selbst trägst. Ohne Anmeldung, nichts wird gespeichert." path="/rechner/praxisausfall" krumen={[{ name: 'Rechner Praxisausfall', href: '/rechner/praxisausfall' }]}>
+  <div class="rahmen pr">
+    <h1>Praxisausfall: Tagessatz und Karenzzeit berechnen</h1>
+    <p class="pr-einleitung">Trag deine laufenden Kosten ein. Du siehst den Tagessatz und den Betrag, den deine Praxis in der Karenzzeit selbst trägt, also in den ersten Tagen ohne Leistung. Die vorausgefüllten Zahlen sind ein fiktives Beispiel. Deine Eingaben bleiben in deinem Browser.</p>
+
+    <form id="pr-form" class="pr-karte" onsubmit="return false">
+      <fieldset>
+        <legend>Laufende Kosten pro Monat (Euro)</legend>
+        {kosten.map(([id, name, wert]) => <label>{name}<input type="number" inputmode="numeric" min="0" step="100" id={id} class="pr-kosten" value={wert} /></label>)}
+      </fieldset>
+      <fieldset>
+        <legend>Vertrag und Ausfall</legend>
+        <label>Gewinn pro Jahr, falls mitversichert (Euro, freiwillig)<input type="number" inputmode="numeric" min="0" step="1000" id="gewinn" /></label>
+        <label>Karenzzeit in Kalendertagen<input type="number" inputmode="numeric" min="0" id="karenz" value="28" /></label>
+        <label>Dauer des Ausfalls in Monaten<input type="number" inputmode="decimal" min="0" step="0.5" id="monate" value="3" /></label>
+        <label>Praxistage pro Jahr, falls dein Vertrag so rechnet (freiwillig)<input type="number" inputmode="numeric" min="1" max="365" id="praxistage" /></label>
+      </fieldset>
+    </form>
+
+    <section class="pr-ergebnis" aria-live="polite" aria-label="Ergebnis">
+      <dl>
+        <div><dt>Versicherte Jahressumme</dt><dd id="r-jahr">420.000 €</dd></div>
+        <div><dt>Tagessatz (365 Tage)</dt><dd id="r-tag">1.151 €</dd></div>
+        <div id="z-pt" hidden><dt>Tagessatz je Praxistag</dt><dd id="r-pt"></dd></div>
+        <div class="pr-stark"><dt>In der Karenzzeit trägst du selbst</dt><dd id="r-karenz">32.219 €</dd></div>
+        <div><dt>Auf die Zeit danach entfallen</dt><dd id="r-danach">72.781 €</dd></div>
+        <div><dt>Gesamter Betrag im Ausfall</dt><dd id="r-gesamt">105.000 €</dd></div>
+      </dl>
+      <p>Das ist eine Orientierung, keine Zusage. Wie Karenztage gezählt werden, wie lange gezahlt wird (Haftzeit) und was angerechnet wird, steht in deinem Vertrag. Gesparte Kosten und Einnahmen einer Vertretung können die Leistung mindern.</p>
+    </section>
+
+    <h2>So wird gerechnet</h2>
+    <ol>
+      <li>Jahressumme: Monatskosten mal 12, plus Gewinn, falls eingetragen.</li>
+      <li>Tagessatz: Jahressumme geteilt durch 365. Mit Praxistagen zusätzlich geteilt durch deine Zahl.</li>
+      <li>Ausfall: Jahressumme mal Monate geteilt durch 12.</li>
+      <li>Karenzzeit: Jahressumme geteilt durch 365, mal Karenztage, höchstens der Betrag des Ausfalls.</li>
+    </ol>
+    <p><em>Fiktives Beispiel:</em> 35.000 Euro Kosten im Monat ergeben 420.000 Euro im Jahr und rund 1.151 Euro pro Kalendertag. Bei 28 Tagen Karenzzeit trägst du rund 32.219 Euro selbst. Dauert der Ausfall drei Monate, geht es insgesamt um 105.000 Euro.</p>
+    <p>Welche Kosten weiterlaufen, erklären wir bei <a href="/ratgeber/praxisausfall-tagessatz-fixkosten-zahnaerzt-innen">Tagessatz der Zahnarztpraxis berechnen</a>, die Fristen bei <a href="/ratgeber/praxisausfall-wann-zahlt-karenzzeit-leistungsdauer-zahnaerzt-innen">Karenzzeit und Haftzeit</a>.</p>
+    <p><small>Allgemeine Information, keine individuelle Beratung. Stand: 24.12.2026.</small></p>
+  </div>
+  <CtaBlock neu titel="Mit deinen Zahlen weiterrechnen" text="Bring deine betriebswirtschaftliche Auswertung mit. Im Erstgespräch gehen wir durch, welche Kosten weiterlaufen und welche Karenzzeit zu deinen Rücklagen passt. Das Gespräch kostet nichts." kampagne="rechner-praxisausfall" />
+</Base>
+
+<script>
+  const $ = (id: string) => document.getElementById(id)!;
+  const zahl = (id: string) => Math.max(0, Number(($(id) as HTMLInputElement).value) || 0);
+  const euro = (n: number) => `${Math.round(n).toLocaleString('de-DE')} €`;
+  function rechne() {
+    const monat = [...document.querySelectorAll<HTMLInputElement>('.pr-kosten')].reduce((s, f) => s + Math.max(0, Number(f.value) || 0), 0);
+    const jahr = monat * 12 + zahl('gewinn');
+    const gesamt = (jahr * zahl('monate')) / 12;
+    const karenz = Math.min(gesamt, (jahr / 365) * zahl('karenz'));
+    const pt = Math.min(365, zahl('praxistage'));
+    $('r-jahr').textContent = euro(jahr);
+    $('r-tag').textContent = euro(jahr / 365);
+    $('z-pt').hidden = pt < 1;
+    if (pt >= 1) $('r-pt').textContent = euro(jahr / pt);
+    $('r-karenz').textContent = euro(karenz);
+    $('r-danach').textContent = euro(gesamt - karenz);
+    $('r-gesamt').textContent = euro(gesamt);
+  }
+  $('pr-form').addEventListener('input', rechne);
+  rechne();
+</script>
+
+<style>
+  .pr { max-width: var(--text-breite); padding-top: 2rem; padding-bottom: 2rem; }
+  .pr h1 { font-size: clamp(1.7rem, 6vw, 2.4rem); line-height: 1.2; }
+  .pr-karte, .pr-ergebnis { background: var(--weiss); border: 1px solid var(--linie); border-radius: var(--radius); box-shadow: var(--schatten); padding: 1.25rem; margin: 1.5rem 0; }
+  fieldset { border: 0; padding: 0; margin: 0 0 1rem; min-width: 0; }
+  legend { font-weight: 700; margin-bottom: 0.5rem; }
+  label { display: block; margin-bottom: 0.75rem; color: var(--text-leise); font-size: 0.95rem; }
+  input { display: block; width: 100%; box-sizing: border-box; margin-top: 0.25rem; min-height: 44px; padding: 0.5rem 0.75rem; font: inherit; font-size: 1rem; color: var(--text); border: 1px solid var(--schiefer); border-radius: var(--radius-klein); }
+  dl { margin: 0; }
+  dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.6rem 0; border-bottom: 1px solid var(--linie); }
+  dl div[hidden] { display: none; }
+  dt { margin: 0; } dd { margin: 0; font-weight: 700; white-space: nowrap; }
+  .pr-stark { color: var(--navy-tief); font-size: 1.1rem; }
+  .pr-ergebnis p { font-size: 0.9rem; color: var(--text-leise); margin-bottom: 0; }
+</style>
