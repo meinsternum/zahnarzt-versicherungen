@@ -4,7 +4,7 @@ titel: "Praxisinhalt: Versicherungssumme und Unterversicherung"
 kurzantwort: "Ist die Versicherungssumme deiner Zahnarztpraxis niedriger als der Wert der Einrichtung, zahlt der Versicherer auch bei kleinen Schäden nur anteilig. Das ist Unterversicherung. Es gibt Verträge, die darauf verzichten und stattdessen mit festen Höchstgrenzen oder der Zahl der Behandlungsstühle arbeiten."
 metaDescription: "Wie Unterversicherung in der Zahnarztpraxis entsteht, wie gekürzt wird und welche Verträge darauf verzichten. Mit fiktivem Rechenbeispiel."
 status: freigegeben
-stand: "2026-11-16"
+stand: "2026-12-24"
 pruefenBis: "2027-11-16"
 reihenfolge: 52
 quellen:
@@ -19,6 +19,8 @@ quellen:
   - titel: "GDV: Musterklauseln zur Verbundenen Sach-Gewerbeversicherung (VSG 2010), Version 01.06.2020 (unverbindliche Bekanntgabe)"
     url: "https://www.gdv.de/resource/blob/5958/fb52b5726e97b4e9b673dcd1be32d2ae/02-musterklauseln-zur-verbundenen-sach-gewerbeversicherung-vsg-2010--data.pdf"
   - titel: "Versicherungsbedingungen eines Versicherers zur Inhalts- und Ertragsausfallversicherung für Zahnarztpraxen, Stand 01.09.2026"
+  - titel: "Versicherungsbedingungen eines Versicherers zur Inhaltsversicherung, Stand 07/2021"
+  - titel: "Versicherungsbedingungen eines Versicherers zur Inhaltsversicherung (zweiter Anbieter), Stand 09/2025"
 faq:
   - frage: "Was ist Unterversicherung?"
     antwort: "Unterversicherung liegt vor, wenn die vereinbarte Versicherungssumme deutlich niedriger ist als der Wert der versicherten Sachen zum Zeitpunkt des Schadens. Der Versicherer zahlt dann nur im Verhältnis von Summe zu Wert, sofern der Vertrag nichts anderes regelt."
@@ -102,6 +104,8 @@ Dann muss der Vertrag mitwachsen. Was du dafür tun musst, hängt davon ab, wie 
 - **Verträge mit Versicherungssumme:** Die Summe muss angepasst werden. Nach den Mustern des Versicherungsverbands geht das auch über eine vereinbarte Anpassung nach einem Index, also einer Kennzahl für die Preisentwicklung. Die Indexanpassung hebt die Regeln zur Unterversicherung aber nicht auf. Neue Großgeräte gehören trotzdem in die Summe.
 - **Verträge, die nach Behandlungsstühlen rechnen:** Neue Stühle musst du melden. Ein neues DVT oder eine CAD/CAM-Einheit verändert den Wert deiner Einrichtung aber deutlich, ohne dass ein Stuhl dazukommt. Achte deshalb darauf, dass die Höchstgrenze je Schadenfall auch nach solchen Anschaffungen noch reicht.
 
+Es gibt Verträge mit Versicherungssumme, die eine sogenannte Vorsorge enthalten: einen Zuschlag zur Summe für Werte, die neu dazukommen. In Bedingungen, die uns vorliegen, sind das 10 oder 15 Prozent. Der Zuschlag ist begrenzt und an Voraussetzungen geknüpft, etwa an eine vereinbarte Summenanpassung oder eine jährliche Meldung. Bei einem großen Gerät solltest du dich nicht darauf verlassen, sondern es gleich melden.
+
 ## Neuwert oder Zeitwert: Was wird im Schadenfall gezahlt?
 
 Bei vereinbartem Neuwert bekommst du zunächst den Zeitwert, also den Wert nach Abzug für Alter und Abnutzung. Den Rest bis zum Neuwert gibt es, wenn du innerhalb einer Frist sicherstellst, dass das Geld für Wiederbeschaffung oder Reparatur verwendet wird, etwa durch einen verbindlichen Auftrag. In den Mustern sind das drei Jahre, und es gibt Verträge mit derselben Frist. Nach den Mustern gilt außerdem nur der Zeitwert, wenn er unter einen vereinbarten Prozentsatz des Neuwerts gefallen ist. Bei älterer Medizintechnik kann das eine Rolle spielen.
@@ -130,4 +134,4 @@ Wir bevorzugen für Zahnarztpraxen Verträge, die keine Unterversicherung anrech
 
 Unterversicherung entsteht leise: Die Praxis wächst, der Vertrag nicht. Nimm einmal im Jahr deine Anlagenliste, also die Aufstellung deiner Geräte und Einrichtung, und vergleiche sie mit dem Vertrag, am besten zusammen mit dem Jahresabschluss. Ein Gespräch ist sinnvoll, wenn deine Summe seit der Gründung unverändert ist oder du nicht weißt, ob dein Vertrag auf die Unterversicherung verzichtet.
 
-*Allgemeine Information, keine individuelle Beratung. Stand: 16.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 24.12.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*
