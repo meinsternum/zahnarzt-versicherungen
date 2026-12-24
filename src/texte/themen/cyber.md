@@ -1,6 +1,6 @@
 ## Worauf es bei der Cyberversicherung für Zahnarztpraxen ankommt
 
-Eine Cyberversicherung schließt die Lücke, die Inhalts- und Elektronikversicherung bei Daten lassen: Daten sind dort keine Sachen und werden nur nach einem Schaden am Datenträger ersetzt. Was der Vertrag leistet und für welche Praxen er wichtig ist, steht auf [Cyberversicherung für die Zahnarztpraxis: Braucht man das?](/ratgeber/cyberversicherung-zahnarztpraxis-braucht-man-das).
+Eine Cyberversicherung schließt die Lücke, die Inhalts- und Elektronikversicherung bei Daten lassen: Daten sind dort keine Sachen und werden in der Regel nur nach einem Schaden am Datenträger ersetzt. Was der Vertrag leistet und für welche Praxen er wichtig ist, steht auf [Cyberversicherung für die Zahnarztpraxis: Braucht man das?](/ratgeber/cyberversicherung-zahnarztpraxis-braucht-man-das).
 
 Im Ernstfall zählen die ersten Stunden: Meldung an den Versicherer, IT-Forensik und die Frage, ob die Datenschutzaufsicht und deine Patient\*innen informiert werden müssen. Den Ablauf erklärt [Hackerangriff in der Zahnarztpraxis: Was jetzt zu tun ist](/ratgeber/cyber-hackerangriff-zahnarztpraxis-erste-schritte-meldepflicht).
 

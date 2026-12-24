@@ -4,7 +4,7 @@ titel: "Cyberversicherung für die Zahnarztpraxis: Braucht man das?"
 kurzantwort: "Für eine Zahnarztpraxis, die Patientendaten digital verwaltet, ja: Inhalts- und Elektronikversicherung ersetzen verlorene Daten nach einem Angriff in der Regel nicht. Die Cyberversicherung zahlt Hilfe, die Wiederherstellung der Daten und Ansprüche Dritter, die Verantwortung für die IT-Sicherheit bleibt aber bei dir."
 metaDescription: "Braucht deine Zahnarztpraxis eine Cyberversicherung? Was sie zahlt, was Inhalts- und Elektronikversicherung nicht abdecken und was die KZBV verlangt."
 status: freigegeben
-stand: "2026-11-19"
+stand: "2026-12-24"
 pruefenBis: "2027-11-19"
 reihenfolge: 80
 quellen:
@@ -27,6 +27,7 @@ quellen:
     url: "https://www.kzbv.de/zahnaerzte/digitales/it%E2%80%90sicherheit/"
   - titel: "Art. 32 DSGVO, Sicherheit der Verarbeitung (EUR-Lex)"
     url: "https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679"
+  - titel: "Klauseln eines Versicherers zur Elektronikversicherung, Stand 01.10.2026"
 faq:
   - frage: "Brauche ich als angestellte Zahnärztin oder angestellter Zahnarzt eine eigene Cyberversicherung?"
     antwort: "In der Regel nicht. Die Cyberversicherung schließt die Praxis ab, und in den Bedingungen, die wir vergleichen, sind Angestellte mitversichert. Entscheidend ist also, ob die Praxis, in der du arbeitest, einen Vertrag hat."
@@ -80,7 +81,9 @@ Es gibt außerdem Verträge mit Zusatzbedingungen für Heilberufe, die Zahnärzt
 
 Für verschlüsselte oder gelöschte Patientendaten in der Regel nicht. Beide sind Sachversicherungen, sie ersetzen also beschädigte Gegenstände. Und nach den Verbandsmustern, den unverbindlichen Musterbedingungen des Versicherungsverbands, sind Daten keine Sachen.
 
-Beide ersetzen Daten nur, wenn der Verlust die Folge eines versicherten Schadens am Datenträger oder an der Anlage ist, zum Beispiel wenn der Server verbrennt. Die Inhaltsversicherung schließt dann Programmdaten ein und, bis zu einer vereinbarten Summe, auch die Wiederherstellung individueller Daten. Selbst die erweiterte Deckung für die technische Betriebseinrichtung schließt im Verbandsmuster der Inhaltsversicherung Datenverlust durch Schadprogramme oder nach einem Eindringen in Computersysteme ausdrücklich aus.
+Die Inhaltsversicherung ersetzt Daten in der Regel nur, wenn der Verlust die Folge eines versicherten Schadens am Datenträger oder an der Anlage ist, zum Beispiel wenn der Server verbrennt. Die Inhaltsversicherung schließt dann Programmdaten ein und, bis zu einer vereinbarten Summe, auch die Wiederherstellung individueller Daten. Selbst die erweiterte Deckung für die technische Betriebseinrichtung schließt im Verbandsmuster der Inhaltsversicherung Datenverlust durch Schadprogramme oder nach einem Eindringen in Computersysteme ausdrücklich aus.
+
+Für die Elektronikversicherung gilt im Grundsatz dasselbe. Es gibt aber Verträge mit einem Datenbaustein, der bei bestimmten Ursachen auch ohne Sachschaden zahlt, etwa nach einem Bedienfehler. Ein Hackerangriff von außen gehört dort nicht zu den genannten Ursachen.
 
 Verschlüsselt Schadsoftware die Patientenakten, fehlt aus unserer Sicht genau dieser Sachschaden: Der Rechner funktioniert, nur die Daten darauf sind unbrauchbar. Konkret heißt das: Für den Brand im Behandlungszimmer ist die Inhaltsversicherung da, für den Angriff auf das Praxisverwaltungssystem die Cyberversicherung. Was die Inhaltsversicherung bei Daten leistet, erklären wir bei [Praxisinhaltsversicherung: Was gehört hinein?](/ratgeber/praxisinhalt-was-gehoert-hinein-zahnaerzt-innen).
 
