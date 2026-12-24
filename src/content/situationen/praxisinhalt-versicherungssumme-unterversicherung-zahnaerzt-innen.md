@@ -104,7 +104,7 @@ Dann muss der Vertrag mitwachsen. Was du dafür tun musst, hängt davon ab, wie 
 - **Verträge mit Versicherungssumme:** Die Summe muss angepasst werden. Nach den Mustern des Versicherungsverbands geht das auch über eine vereinbarte Anpassung nach einem Index, also einer Kennzahl für die Preisentwicklung. Die Indexanpassung hebt die Regeln zur Unterversicherung aber nicht auf. Neue Großgeräte gehören trotzdem in die Summe.
 - **Verträge, die nach Behandlungsstühlen rechnen:** Neue Stühle musst du melden. Ein neues DVT oder eine CAD/CAM-Einheit verändert den Wert deiner Einrichtung aber deutlich, ohne dass ein Stuhl dazukommt. Achte deshalb darauf, dass die Höchstgrenze je Schadenfall auch nach solchen Anschaffungen noch reicht.
 
-Es gibt Verträge mit Versicherungssumme, die eine sogenannte Vorsorge enthalten: einen Zuschlag zur Summe für Werte, die neu dazukommen. In Bedingungen, die uns vorliegen, sind das 10 oder 15 Prozent. Der Zuschlag ist begrenzt und an Voraussetzungen geknüpft, etwa an eine vereinbarte Summenanpassung oder eine jährliche Meldung. Bei einem großen Gerät solltest du dich nicht darauf verlassen, sondern es gleich melden.
+Es gibt Verträge mit Versicherungssumme, die eine sogenannte Vorsorge enthalten: einen Zuschlag zur Summe für Werte, die neu dazukommen. In Bedingungen zur Inhaltsversicherung, die uns vorliegen, sind das 10 oder 15 Prozent. Der Zuschlag ist begrenzt und an Voraussetzungen geknüpft, etwa an eine vereinbarte Summenanpassung oder eine jährliche Meldung. Bei einem großen Gerät solltest du dich nicht darauf verlassen, sondern es gleich melden.
 
 ## Neuwert oder Zeitwert: Was wird im Schadenfall gezahlt?
 
