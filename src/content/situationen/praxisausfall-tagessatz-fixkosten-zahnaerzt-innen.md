@@ -80,6 +80,8 @@ Eine Zahnarztpraxis hat diese monatlichen laufenden Kosten:
 
 Zwei Dinge zeigt das Beispiel. Erstens: Ein Tagessatz sagt ohne den Teiler nichts aus. 1.151 Euro und 1.909 Euro können dieselbe Absicherung sein. Zweitens: Ob der Gewinn in die Summe gehört, macht einen großen Unterschied. Dein Einkommen kann auch über ein Krankentagegeld abgesichert sein. Wie beides zusammenpasst, erklären wir bei [Praxisausfall oder Krankentagegeld in der Zahnarztpraxis](/ratgeber/praxisausfall-oder-krankentagegeld-zahnaerzt-innen).
 
+Mit deinen eigenen Zahlen kannst du das im [Rechner zum Praxisausfall](/rechner/praxisausfall) nachrechnen, samt dem Betrag, den du in der Karenzzeit selbst trägst. Deine Eingaben werden dabei nicht gespeichert und nicht gesendet.
+
 ## Was mindert die Zahlung?
 
 In Verträgen, die den tatsächlichen Ausfall ersetzen, gilt: Ersetzt wird nur, was die Praxis wegen des Ausfalls nicht erwirtschaften konnte. Kosten, die du während des Ausfalls sparst, werden angerechnet. Arbeitet eine Vertretung und erzielt die Praxis weiter Einnahmen, sinkt die Entschädigung entsprechend.
