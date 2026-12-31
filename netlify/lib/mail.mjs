@@ -16,6 +16,18 @@ const TEAL = '#31708f';
 const TEXT = '#25324a';
 const LEISE = '#566479';
 
+// Buchungen über meinsternum.de bekommen dessen Farben (Entscheidung Patrick, 31.12.2026).
+// Mails zu zahnarzt-versicherungen.de bleiben unverändert.
+const MS_FARBEN = { [NAVY]: '#111f36', [TEAL]: '#3d5c75', [TEXT]: '#16233a', '#2f4770': '#111f36', '#1f7f95': '#4d6f86', '#fafafb': '#f7f6f3', '#f2f5f9': '#e6e9ed' };
+const MS_KNOPF = '#cc3a22';
+export function markenLook(b, mail) {
+  if (markeVonToken(b.token) !== 'meinsternum') return mail;
+  const html = mail.html
+    .replaceAll(`background:${NAVY};border-radius:999px`, `background:${MS_KNOPF};border-radius:999px`)
+    .replace(/#[0-9a-f]{6}/g, (farbe) => MS_FARBEN[farbe] || farbe);
+  return { ...mail, html };
+}
+
 export const minutesLabel = (m) => {
   const h = Math.floor(m / 60);
   const r = m % 60;
@@ -200,7 +212,7 @@ ${button(calendarLinks(b).google, 'Im Google Kalender eintragen')}
 <p style="margin:0 0 4px">Möchtest du den Termin ändern?</p>
 ${buttonLight(manageUrl(b), 'Absagen oder verschieben')}
 <p style="margin:0">${questionsHtml}</p>`);
-    return { subject: `Dein meinsternum-Termin am ${dateSubject(b)}`, text, html, ics: buildIcs(b) };
+    return markenLook(b, { subject: `Dein meinsternum-Termin am ${dateSubject(b)}`, text, html, ics: buildIcs(b) });
   },
   reminder(b, hours) {
     const { type, person } = typeAndPerson(b);
@@ -228,7 +240,7 @@ ${detailsBox(rows)}
 <p style="margin:14px 0 0">Falls es nicht passt, kannst du den Termin hier absagen oder verschieben:</p>
 ${button(manageUrl(b), 'Termin absagen oder verschieben')}
 <p style="margin:0">${questionsHtml}</p>`);
-    return { subject: `Erinnerung: Dein meinsternum-Termin am ${dateSubject(b)}`, text, html };
+    return markenLook(b, { subject: `Erinnerung: Dein meinsternum-Termin am ${dateSubject(b)}`, text, html });
   },
   rescheduled(b) {
     const { type, person } = typeAndPerson(b);
@@ -254,7 +266,7 @@ ${detailsBox(rows)}
 <p style="margin:0 0 4px">${info.html}</p>
 ${button(manageUrl(b), 'Termin absagen oder erneut verschieben')}
 <p style="margin:0">${questionsHtml}</p>`);
-    return { subject: `Dein meinsternum-Termin wurde verschoben auf den ${dateSubject(b)}`, text, html, ics: buildIcs(b) };
+    return markenLook(b, { subject: `Dein meinsternum-Termin wurde verschoben auf den ${dateSubject(b)}`, text, html, ics: buildIcs(b) });
   },
   cancelled(b) {
     const { type, person } = typeAndPerson(b);
@@ -271,7 +283,7 @@ ${signatureText}`;
 <p style="margin:0 0 6px">deine ${esc(type.title)} mit ${esc(person.name)} am ${esc(when(b))} wurde abgesagt.</p>
 <p style="margin:14px 0 0">Wenn du einen neuen Termin möchtest, kannst du hier direkt buchen:</p>
 ${button(bookUrl, 'Neuen Termin buchen')}`);
-    return { subject: `Dein meinsternum-Termin am ${dateSubject(b)} wurde abgesagt`, text, html, ics: buildIcs(b, { cancel: true }) };
+    return markenLook(b, { subject: `Dein meinsternum-Termin am ${dateSubject(b)} wurde abgesagt`, text, html, ics: buildIcs(b, { cancel: true }) });
   },
   internal(kind, b, extra = '') {
     const { type, person } = typeAndPerson(b);
