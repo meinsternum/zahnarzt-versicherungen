@@ -42,8 +42,7 @@ const STERN = 'M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.
   <section class="s-hero">
     <div class="rahmen s-hero-raster">
       <div class="s-hero-text">
-        <p class="s-eyebrow">{hero.eyebrow}</p>
-        <h1>{hero.h1}</h1>
+        <h1><span class="s-eyebrow">{hero.eyebrow}</span> <span>{hero.h1}</span></h1>
         <p class="s-lead">{hero.lead.text}</p>
         <p class="s-knoepfe">
           <a class="s-knopf s-knopf-hell" href={TERMIN_URL}>{hero.cta}</a>
@@ -219,6 +218,7 @@ const STERN = 'M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.
   .startseite .s-hero-text p { margin: 0; }
   .startseite .s-eyebrow { font-size: 0.875rem; letter-spacing: 0.08em; text-transform: uppercase; }
   .startseite .s-hero h1 { color: #fff; font-size: clamp(2rem, 4.6vw, 2.875rem); line-height: 1.12; font-weight: 600; letter-spacing: -0.03em; }
+  .startseite .s-hero h1 .s-eyebrow { display: block; margin-bottom: 1.25rem; line-height: 1.4; font-weight: 600; }
   .startseite .s-lead { font-size: 1.1875rem; line-height: 1.55; max-width: 35rem; }
   .startseite .s-haken { display: flex; align-items: center; gap: 0.6rem; padding-top: 1.25rem; border-top: 1px solid rgba(255, 255, 255, 0.3); max-width: 35rem; font-size: 0.94rem; line-height: 1.5; }
   .startseite .s-haken svg { flex: none; }
