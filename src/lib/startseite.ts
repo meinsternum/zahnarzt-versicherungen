@@ -4,7 +4,7 @@
 // Quelle: Herkunft des Wortlauts (bestehende Startseite, Über-uns-Seite, Pflichthinweis).
 
 export const hero = {
-  h1: 'Was passiert mit Praxis und Einkommen, wenn du nicht behandeln kannst?', // Patrick, 02.01.2027
+  h1: 'Passt deine BU noch? Ist deine Praxis richtig versichert?', // Patrick, 02.01.2027
   lead: {
     text: 'Vom Berufsstart bis zur Praxisabgabe.', // neues Design, 26.11.2026 (Patrick: mehr Text braucht es nicht)
     entwurf: false,
