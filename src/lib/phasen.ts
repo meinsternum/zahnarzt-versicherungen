@@ -5,16 +5,16 @@
 // zeigen nur Themen und einige Fragen, damit sie bei vielen Unterseiten nicht überlaufen.
 // Themen ohne sichtbare Seite werden nirgends angezeigt (keine toten Links).
 export const themen = [
-  { id: 'berufsstart', titel: 'Berufsstart', icon: 'kalender', beschreibung: 'Was du rund um Approbation, erste Stelle und Vorbereitungsassistenz erledigst und in welcher Reihenfolge.' },
-  { id: 'berufsunfaehigkeit', titel: 'Berufsunfähigkeit', icon: 'schild', beschreibung: 'Was das Versorgungswerk bei Berufsunfähigkeit zahlt, wann eine private BU sinnvoll ist und wie hoch die Rente sein sollte.' },
-  { id: 'praxisausfall', titel: 'Praxisausfall', icon: 'uhr', beschreibung: 'Wann die Praxisausfallversicherung zahlt, wie du den Tagessatz bestimmst und wie sie sich vom Krankentagegeld abgrenzt.' },
-  { id: 'praxisinhalt', titel: 'Praxisinhalt', icon: 'praxis', beschreibung: 'Was in der Inhaltsversicherung deiner Zahnarztpraxis versichert ist und wie Unterversicherung entsteht.' },
-  { id: 'krankenversicherung', titel: 'Krankenversicherung', icon: 'puls', beschreibung: 'Wann du zwischen privater und gesetzlicher Krankenversicherung wählen kannst, was bei längerer Krankheit vom Einkommen bleibt und wie ein Krankentagegeld die Lücke schließt.' },
-  { id: 'altersvorsorge', titel: 'Altersvorsorge', icon: 'sparen', beschreibung: 'Was das Versorgungswerk im Alter zahlt und wie du eine mögliche Rentenlücke berechnest.' },
-  { id: 'berufshaftpflicht', titel: 'Berufshaftpflicht', icon: 'waage', beschreibung: 'Pflicht, Mindestsummen und worauf du im Vertrag deiner Berufshaftpflicht achtest.' },
-  { id: 'rechtsschutz', titel: 'Rechtsschutz', icon: 'dokument', beschreibung: 'Welche Bausteine du brauchst, wo die Berufshaftpflicht zuständig ist und was bei Strafverfahren, KZV und Streit in der Praxis gilt.' },
-  { id: 'cyber', titel: 'Cyberversicherung', icon: 'schloss', beschreibung: 'Was eine Cyberversicherung für deine Zahnarztpraxis leistet, was nach einem Angriff zu tun ist und welche IT-Sicherheit der Vertrag verlangt.' },
-  { id: 'unfallversicherung', titel: 'Unfallversicherung', icon: 'pflaster', beschreibung: 'Was die private Unfallversicherung neben BU und Versorgungswerk leistet, wie du dich bei der BGW freiwillig versicherst und worauf es bei Gliedertaxe, Infektionen und Fristen ankommt.' },
+  { id: 'berufsstart', frage: 'Was erledigst du vor der ersten Stelle?', titel: 'Berufsstart', icon: 'kalender', beschreibung: 'Was du rund um Approbation, erste Stelle und Vorbereitungsassistenz erledigst und in welcher Reihenfolge.' },
+  { id: 'berufsunfaehigkeit', frage: 'Reicht dein BU-Schutz noch?', titel: 'Berufsunfähigkeit', icon: 'schild', beschreibung: 'Was das Versorgungswerk bei Berufsunfähigkeit zahlt, wann eine private BU sinnvoll ist und wie hoch die Rente sein sollte.' },
+  { id: 'praxisausfall', frage: 'Wer zahlt deine Praxiskosten, wenn du ausfällst?', titel: 'Praxisausfall', icon: 'uhr', beschreibung: 'Wann die Praxisausfallversicherung zahlt, wie du den Tagessatz bestimmst und wie sie sich vom Krankentagegeld abgrenzt.' },
+  { id: 'praxisinhalt', frage: 'Ist deine Praxiseinrichtung richtig versichert?', titel: 'Praxisinhalt', icon: 'praxis', beschreibung: 'Was in der Inhaltsversicherung deiner Zahnarztpraxis versichert ist und wie Unterversicherung entsteht.' },
+  { id: 'krankenversicherung', frage: 'Passt deine Krankenversicherung noch zu dir?', titel: 'Krankenversicherung', icon: 'puls', beschreibung: 'Wann du zwischen privater und gesetzlicher Krankenversicherung wählen kannst, was bei längerer Krankheit vom Einkommen bleibt und wie ein Krankentagegeld die Lücke schließt.' },
+  { id: 'altersvorsorge', frage: 'Wie groß ist deine Rentenlücke?', titel: 'Altersvorsorge', icon: 'sparen', beschreibung: 'Was das Versorgungswerk im Alter zahlt und wie du eine mögliche Rentenlücke berechnest.' },
+  { id: 'berufshaftpflicht', frage: 'Deckt deine Haftpflicht alle Behandlungen?', titel: 'Berufshaftpflicht', icon: 'waage', beschreibung: 'Pflicht, Mindestsummen und worauf du im Vertrag deiner Berufshaftpflicht achtest.' },
+  { id: 'rechtsschutz', frage: 'Wer zahlt deinen Anwalt bei Streit um die Praxis?', titel: 'Rechtsschutz', icon: 'dokument', beschreibung: 'Welche Bausteine du brauchst, wo die Berufshaftpflicht zuständig ist und was bei Strafverfahren, KZV und Streit in der Praxis gilt.' },
+  { id: 'cyber', frage: 'Was machst du nach einem Angriff auf deine Praxis-IT?', titel: 'Cyberversicherung', icon: 'schloss', beschreibung: 'Was eine Cyberversicherung für deine Zahnarztpraxis leistet, was nach einem Angriff zu tun ist und welche IT-Sicherheit der Vertrag verlangt.' },
+  { id: 'unfallversicherung', frage: 'Was zahlt deine Unfallversicherung neben der BU?', titel: 'Unfallversicherung', icon: 'pflaster', beschreibung: 'Was die private Unfallversicherung neben BU und Versorgungswerk leistet, wie du dich bei der BGW freiwillig versicherst und worauf es bei Gliedertaxe, Infektionen und Fristen ankommt.' },
 ] as const;
 
 export type ThemaId = (typeof themen)[number]['id'];
