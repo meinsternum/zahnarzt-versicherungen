@@ -4,23 +4,27 @@ titel: "Rente aus dem Versorgungswerk: Höhe für Zahnärzt*innen"
 kurzantwort: "Die Rente von Zahnärzt*innen hängt davon ab, wie viel und wie lange sie einzahlen und wann sie beginnt. Beispielsweise in Sachsen bringt ein Jahr mit dem Durchschnittsbeitrag nach dem Wert aus dem Frühjahr 2025 rund 68 Euro Monatsrente. Bei Rentenbeginn mit 62 statt 67 gehen 24 Prozent ab, dazu fehlen fünf Beitragsjahre."
 metaDescription: "So wird die Rente aus dem zahnärztlichen Versorgungswerk berechnet: Rechenweg am Beispiel Sachsen, Abschlag ab 62, Teilzeit, Niederlassung und Zuzahlung."
 status: freigegeben
-stand: "2026-12-23"
-pruefenBis: "2027-01-15"
+stand: "2027-01-02"
+pruefenBis: "2027-11-15"
 reihenfolge: 26
 quellen:
   - titel: "Satzung der Zahnärzteversorgung Sachsen, gültig ab 01.01.2025, §§ 23, 25, 28, 29"
     url: "https://www.zahnaerzte-in-sachsen.de/fileadmin/Organisationen/LZKS/ZVS/DOKUMENTE/Satzung_2025.pdf"
   - titel: "Zahnärzteblatt Sachsen 3/2025, Zahnärzteversorgung Sachsen: Beitragsbemessungsgrenze, Jahresleistungszahl und Punktwert"
     url: "https://www.zahnaerzte-in-sachsen.de/fileadmin/Publikationen/LZKS/IZZ/DOKUMENTE/ZBS/2025/ZBS-2025-3.pdf"
-  - titel: "Zahnärzteblatt Sachsen 1-2/2026, Zahnärzteversorgung Sachsen: Abgabewerte 2026 und Erhöhung des Punktwerts zum 01.07.2025"
+  - titel: "Zahnärzteblatt Sachsen 1-2/2026, Zahnärzteversorgung Sachsen: Rechenwerte und Erhöhung des Punktwerts zum 01.07.2025"
     url: "https://www.zahnaerzte-in-sachsen.de/fileadmin/Publikationen/LZKS/IZZ/DOKUMENTE/ZBS/2026/ZBS-2026-1-2.pdf"
+  - titel: "Sozialversicherungsrechengrößen-Verordnung 2027 (BGBl. 2026 I Nr. 387), § 5 (Grundlage für den Durchschnittsbeitrag 2027)"
+    url: "https://www.recht.bund.de/bgbl/1/2026/387/VO"
+  - titel: "Bekanntmachung der Beitragssätze in der Rentenversicherung für das Jahr 2027 (BGBl. 2026 I Nr. 375)"
+    url: "https://www.recht.bund.de/bgbl/1/2026/375/VO"
   - titel: "Satzung des Versorgungswerkes der Zahnärztekammer Westfalen-Lippe, Stand Juli 2026 (Rentenbemessungsgrundlage als anderer Rechenweg)"
     url: "https://vzwl.de/satzung.html"
 faq:
   - frage: "Wie wird die Rente aus dem Versorgungswerk berechnet?"
     antwort: "Das legt die Satzung fest. Beispielsweise in Sachsen sammelst du jedes Jahr eine Zahl, die deinen Beitrag mit dem Durchschnittsbeitrag vergleicht. Alle Jahreszahlen zusammen, malgenommen mit einem Eurowert, ergeben die Monatsrente. Andere Versorgungswerke rechnen mit eigenen Formeln."
   - frage: "Wie viel Rente bringt ein Beitragsjahr?"
-    antwort: "Beispielsweise in Sachsen entspricht ein Jahr mit dem Durchschnittsbeitrag einem Punktwert. Im Frühjahr 2025 waren das 68,02 Euro Monatsrente, zum 1. Juli 2025 wurde der Wert um 3 Prozent erhöht. Der Durchschnittsbeitrag liegt dort 2026 bei 1.057 Euro im Monat."
+    antwort: "Beispielsweise in Sachsen entspricht ein Jahr mit dem Durchschnittsbeitrag einem Punktwert. Im Frühjahr 2025 waren das 68,02 Euro Monatsrente, zum 1. Juli 2025 wurde der Wert um 3 Prozent erhöht. Der Durchschnittsbeitrag liegt dort 2027 nach der Rechenregel der Satzung bei 1.107 Euro im Monat."
   - frage: "Wie viel verliere ich, wenn ich mit 62 in Rente gehe?"
     antwort: "Beispielsweise in Sachsen 0,4 Prozent für jeden Monat vor der Altersgrenze. Bei 62 statt 67 sind das 24 Prozent, und zwar dauerhaft. Zusätzlich fehlen dir die Beiträge der letzten fünf Jahre. Die Altersgrenzen 62 und 67 gelten dort ab Jahrgang 1961."
   - frage: "Bekomme ich mehr Rente, wenn ich länger arbeite?"
@@ -63,7 +67,7 @@ Wie genau gerechnet wird, legt die Satzung deines Versorgungswerks fest. In West
 
 In Sachsen sind es drei Schritte.
 
-**Schritt 1: Dein Jahr bekommt eine Zahl.** Das Versorgungswerk teilt deinen Jahresbeitrag durch den Durchschnittsbeitrag. Das Ergebnis heißt Jahresleistungszahl. Zahlst du genau den Durchschnitt, ist sie 1,0. Zahlst du die Hälfte, ist sie 0,5. Der Durchschnittsbeitrag liegt 2026 bei 1.057 Euro im Monat. Er hängt an der Beitragsbemessungsgrenze der gesetzlichen Rentenversicherung, das ist die Einkommensgrenze, bis zu der dort Beiträge berechnet werden.
+**Schritt 1: Dein Jahr bekommt eine Zahl.** Das Versorgungswerk teilt deinen Jahresbeitrag durch den Durchschnittsbeitrag. Das Ergebnis heißt Jahresleistungszahl. Zahlst du genau den Durchschnitt, ist sie 1,0. Zahlst du die Hälfte, ist sie 0,5. Der Durchschnittsbeitrag hängt an der Beitragsbemessungsgrenze der gesetzlichen Rentenversicherung, das ist die Einkommensgrenze, bis zu der dort Beiträge berechnet werden. Er ist ein Achtel davon, aufgerundet auf den nächsten durch zwölf teilbaren Betrag. Für 2027 ergibt das 13.284 Euro im Jahr, also 1.107 Euro im Monat.
 
 **Schritt 2: Alle Jahre werden zusammengezählt.** Jedes Jahr kommt eine neue Zahl dazu, vom ersten Beitrag bis zur Rente.
 
@@ -95,11 +99,11 @@ In die andere Richtung geht es auch: Schiebst du die Rente auf, steigt sie in Sa
 
 ## Was ändern Anstellung, Teilzeit und eigene Praxis?
 
-**Angestellt.** In der Regel lässt du dich von der gesetzlichen Rentenversicherung befreien und zahlst stattdessen ins Versorgungswerk. In Sachsen zahlst du dann mindestens den Beitrag, der sonst an die Rentenversicherung ginge, 2026 sind das 18,6 Prozent deines Bruttogehalts. Den Durchschnittsbeitrag von 1.057 Euro erreichst du damit bei rund 5.683 Euro brutto im Monat. An der Beitragsbemessungsgrenze sind es 1.571,70 Euro, das entspricht einer Jahresleistungszahl von knapp 1,5.
+**Angestellt.** In der Regel lässt du dich von der gesetzlichen Rentenversicherung befreien und zahlst stattdessen ins Versorgungswerk. In Sachsen zahlst du dann mindestens den Beitrag, der sonst an die Rentenversicherung ginge, 2027 sind das 18,6 Prozent deines Bruttogehalts. Den Durchschnittsbeitrag von 1.107 Euro erreichst du damit bei rund 5.952 Euro brutto im Monat. An der Beitragsbemessungsgrenze sind es 1.646,10 Euro, das entspricht einer Jahresleistungszahl von knapp 1,5.
 
 **Teilzeit und Elternzeit.** In Teilzeit sinkt der Beitrag mit dem Gehalt und damit auch die Zahl für dieses Jahr. In Elternzeit kannst du in Sachsen, solange du nicht arbeitest, den Beitrag auf 15 Prozent des Durchschnitts senken lassen. Das entlastet dich im Moment, bringt aber auch nur 0,15 für ein volles Jahr.
 
-**Eigene Praxis.** Hier rechnet Sachsen anders: Du zahlst 12 Prozent deiner Einkünfte aus zahnärztlicher Tätigkeit, und zwar aus dem vorletzten Jahr. Nach oben ist beim Doppelten des Durchschnittsbeitrags Schluss, 2026 also bei 2.114 Euro im Monat. In den ersten 24 Monaten nach der ersten Niederlassung kannst du den Beitrag auf 15 Prozent des Durchschnitts senken lassen, wenn du ausschließlich selbstständig arbeitest. Gerade in der Gründung ist das verlockend. Zwei Jahre mit 0,15 statt 1,3 kosten nach dem Punktwert aus dem Beispiel aber rund 156 Euro Monatsrente.
+**Eigene Praxis.** Hier rechnet Sachsen anders: Du zahlst 12 Prozent deiner Einkünfte aus zahnärztlicher Tätigkeit, und zwar aus dem vorletzten Jahr. Nach oben ist beim Doppelten des Durchschnittsbeitrags Schluss, 2027 also bei 2.214 Euro im Monat. In den ersten 24 Monaten nach der ersten Niederlassung kannst du den Beitrag auf 15 Prozent des Durchschnitts senken lassen, wenn du ausschließlich selbstständig arbeitest. Gerade in der Gründung ist das verlockend. Zwei Jahre mit 0,15 statt 1,3 kosten nach dem Punktwert aus dem Beispiel aber rund 156 Euro Monatsrente.
 
 Ausgleichen kannst du einen Teil davon mit freiwilligen Zuzahlungen. In Sachsen sind bis zu 20 Prozent des Pflichtbeitrags möglich, bei kleinen Beiträgen bis zum 57. Geburtstag auch mehr, nämlich bis zum Durchschnittsbeitrag. Den Antrag musst du bis zum 30. Juni des Folgejahres stellen.
 
@@ -129,4 +133,4 @@ Bei der Beitragssenkung in der Gründung sind wir zurückhaltend, aber nicht dag
 
 Deine Rente ist die Summe vieler einzelner Jahre. Jedes Jahr zählt so viel, wie du im Vergleich zum Durchschnitt eingezahlt hast. Ein früher Rentenbeginn kostet doppelt, durch den Abschlag und durch die fehlenden Jahre. Den Rechenweg deines Versorgungswerks findest du in seiner Satzung, deine Zahl in deinem Bescheid.
 
-*Allgemeine Information, keine individuelle Beratung. Stand: 23.12.2026.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 02.01.2027.*

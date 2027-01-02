@@ -1,11 +1,11 @@
 ---
 frage: "Wann können Zahnärzt*innen in die private Krankenversicherung wechseln?"
 titel: "PKV oder GKV: Wann können Zahnärzt*innen wechseln?"
-kurzantwort: "Angestellt kannst du wechseln, wenn dein regelmäßiges Jahresgehalt über der Jahresarbeitsentgeltgrenze liegt, 2026 sind das 77.400 Euro. Mit eigener Zahnarztpraxis bist du hauptberuflich selbstständig und nicht versicherungspflichtig. Der Weg zurück in die gesetzliche Kasse ist danach nur eng offen."
-metaDescription: "PKV oder GKV für Zahnärzt*innen: wann der Wechsel möglich ist, Grenze 2026, Vorbereitungsassistenz, eigene Praxis und der Weg zurück."
+kurzantwort: "Angestellt kannst du wechseln, wenn dein regelmäßiges Jahresgehalt über der Jahresarbeitsentgeltgrenze liegt, 2027 sind das 84.150 Euro. Mit eigener Zahnarztpraxis bist du hauptberuflich selbstständig und nicht versicherungspflichtig. Der Weg zurück in die gesetzliche Kasse ist danach nur eng offen."
+metaDescription: "PKV oder GKV für Zahnärzt*innen: wann der Wechsel möglich ist, Grenze 2027, Vorbereitungsassistenz, eigene Praxis und der Weg zurück."
 status: freigegeben
-stand: "2026-11-19"
-pruefenBis: "2027-01-15"
+stand: "2027-01-02"
+pruefenBis: "2027-11-15"
 reihenfolge: 31
 quellen:
   - titel: "§ 5 SGB V, Versicherungspflicht, und § 6 SGB V, Versicherungsfreiheit (gesetze-im-internet.de)"
@@ -22,8 +22,8 @@ quellen:
     url: "https://www.gesetze-im-internet.de/sgb_5/__44.html"
   - titel: "§ 257 SGB V, Beitragszuschüsse für Beschäftigte (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/sgb_5/__257.html"
-  - titel: "Sozialversicherungs-Rechengrößenverordnung 2026, § 2 (gesetze-im-internet.de)"
-    url: "https://www.gesetze-im-internet.de/svbezgrv_2026/__2.html"
+  - titel: "Sozialversicherungsrechengrößen-Verordnung 2027 (BGBl. 2026 I Nr. 387), § 2"
+    url: "https://www.recht.bund.de/bgbl/1/2026/387/VO"
   - titel: "§ 3 und § 32 Zulassungsverordnung für Vertragszahnärzte (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/zo-zahn_rzte/__3.html"
   - titel: "§ 6 SGB VI, Befreiung von der Versicherungspflicht (gesetze-im-internet.de)"
@@ -37,8 +37,8 @@ quellen:
   - titel: "Versicherungsbedingungen eines Versicherers zur Krankheitskostenversicherung, Stand 01.12.2024"
   - titel: "Versicherungsbedingungen eines Versicherers zur Krankheitskostenvollversicherung, Stand 01.05.2026"
 faq:
-  - frage: "Wie hoch ist die Jahresarbeitsentgeltgrenze 2026?"
-    antwort: "77.400 Euro im Jahr, umgerechnet 6.450 Euro im Monat. Über dieser Gehaltsgrenze müssen Angestellte nicht mehr gesetzlich versichert sein. Für Angestellte, die schon am 31.12.2002 wegen ihres Gehalts versicherungsfrei und privat versichert waren, gilt eine niedrigere Grenze von 69.750 Euro. Die Werte werden jedes Jahr neu festgesetzt."
+  - frage: "Wie hoch ist die Jahresarbeitsentgeltgrenze 2027?"
+    antwort: "84.150 Euro im Jahr, umgerechnet 7.012,50 Euro im Monat. Über dieser Gehaltsgrenze müssen Angestellte nicht mehr gesetzlich versichert sein. Für Angestellte, die schon am 31.12.2002 wegen ihres Gehalts versicherungsfrei und privat versichert waren, gilt eine niedrigere Grenze von 72.900 Euro. Wer am 31.12.2026 wegen seines Gehalts versicherungsfrei und privat versichert war, für den gelten 2027 80.550 Euro. Die Werte werden jedes Jahr neu festgesetzt."
   - frage: "Kann ich in der Vorbereitungsassistenz in die PKV?"
     antwort: "Nur, wenn dein regelmäßiges Jahresgehalt über der Jahresarbeitsentgeltgrenze liegt. Liegt es darunter, bist du als Angestellte oder Angestellter in der gesetzlichen Krankenversicherung versicherungspflichtig, eine Ausnahme für Zahnärzt*innen gibt es nicht."
   - frage: "Ab wann kann ich als angestellte Zahnärztin oder angestellter Zahnarzt wechseln?"
@@ -81,7 +81,7 @@ cta:
 
 Wählen darfst du, wenn du nicht versicherungspflichtig bist, also nicht von Gesetzes wegen in die gesetzliche Krankenkasse gehörst. Für Zahnärzt\*innen gibt es dafür zwei typische Wege: ein Gehalt über der Jahresarbeitsentgeltgrenze oder die eigene Praxis.
 
-Als Angestellte oder Angestellter bist du grundsätzlich versicherungspflichtig. Versicherungsfrei wirst du, wenn dein regelmäßiges Jahresgehalt die Jahresarbeitsentgeltgrenze übersteigt. Das ist die Gehaltsgrenze, ab der Angestellte nicht mehr in der gesetzlichen Kasse versichert sein müssen. Sie liegt 2026 bei 77.400 Euro im Jahr, also 6.450 Euro im Monat.
+Als Angestellte oder Angestellter bist du grundsätzlich versicherungspflichtig. Versicherungsfrei wirst du, wenn dein regelmäßiges Jahresgehalt die Jahresarbeitsentgeltgrenze übersteigt. Das ist die Gehaltsgrenze, ab der Angestellte nicht mehr in der gesetzlichen Kasse versichert sein müssen. Sie liegt 2027 bei 84.150 Euro im Jahr, also 7.012,50 Euro im Monat. Warst du schon am 31.12.2026 wegen deines Gehalts versicherungsfrei und privat versichert, gilt für dich 2027 eine eigene Grenze von 80.550 Euro.
 
 Mit eigener Praxis bist du hauptberuflich selbstständig und damit nicht versicherungspflichtig, egal wie viel die Praxis abwirft.
 
@@ -103,10 +103,10 @@ Endet die Versicherungspflicht, wirst du nicht automatisch privat versichert. Du
 
 *Fiktives Beispiel:*
 
-- Du bist seit zwei Jahren angestellte Zahnärztin in derselben Praxis und gesetzlich pflichtversichert. Zum 01.01.2026 steigt dein festes Gehalt auf 7.000 Euro im Monat, zwölfmal im Jahr.
-- Jahresgehalt: 12 × 7.000 Euro = 84.000 Euro.
-- Grenze 2026: 77.400 Euro. 84.000 Euro liegen darüber.
-- Ergebnis: Deine Versicherungspflicht endet mit Ablauf des 31.12.2026, wenn die 84.000 Euro auch über der Grenze für 2027 liegen, die die Bundesregierung noch festsetzt. Ab dem 01.01.2027 kannst du privat versichert sein, sofern du den Austritt rechtzeitig erklärst und die PKV nachweist.
+- Du bist seit zwei Jahren angestellte Zahnärztin in derselben Praxis und gesetzlich pflichtversichert. Zum 01.01.2027 steigt dein festes Gehalt auf 7.500 Euro im Monat, zwölfmal im Jahr.
+- Jahresgehalt: 12 × 7.500 Euro = 90.000 Euro.
+- Grenze 2027: 84.150 Euro. 90.000 Euro liegen darüber.
+- Ergebnis: Deine Versicherungspflicht endet mit Ablauf des 31.12.2027, wenn die 90.000 Euro auch über der Grenze für 2028 liegen, die die Bundesregierung noch festsetzt. Ab dem 01.01.2028 kannst du privat versichert sein, sofern du den Austritt rechtzeitig erklärst und die PKV nachweist.
 
 Auch in der PKV beteiligt sich dein Arbeitgeber am Beitrag. Der Zuschuss richtet sich nach dem, was er bei gesetzlicher Versicherung tragen würde, und beträgt höchstens die Hälfte deines Beitrags.
 
@@ -139,7 +139,7 @@ Innerhalb der PKV gibt es dagegen Bewegung. Du kannst von deinem Versicherer ver
 In der gesetzlichen Kasse können Kinder beitragsfrei familienversichert sein. Das entfällt, wenn alle drei Punkte zutreffen:
 
 - Du bist mit dem anderen Elternteil verheiratet oder lebst mit ihm in eingetragener Lebenspartnerschaft.
-- Er oder sie ist nicht gesetzlich versichert und hat regelmäßig ein Gesamteinkommen über einem Zwölftel der Jahresarbeitsentgeltgrenze, 2026 also über 6.450 Euro im Monat.
+- Er oder sie ist nicht gesetzlich versichert und hat regelmäßig ein Gesamteinkommen über einem Zwölftel der Jahresarbeitsentgeltgrenze, 2027 also über 7.012,50 Euro im Monat.
 - Dieses Einkommen ist höher als das des gesetzlich versicherten Elternteils.
 
 Konkret heißt das für Ehepaare, in denen beide Zahnärztin oder Zahnarzt sind oder einer von beiden die Praxis führt: Wechselt der besser verdienende Elternteil in die PKV, sind die Kinder in der Regel nicht mehr beitragsfrei mitversichert. In der PKV ist jedes Familienmitglied einzeln versichert und kostet einen eigenen Beitrag. Sind deine Kinder nicht gesetzlich versichert, musst du für sie eine Krankenversicherung abschließen. Das gehört aus unserer Sicht in jede Wechselentscheidung, bevor sie fällt.
@@ -173,4 +173,4 @@ Aus unserer Sicht ist der Wechsel in die PKV eine Entscheidung für viele Jahre,
 
 Ob du in die private Krankenversicherung kannst, entscheiden Gehalt und Berufsform, nicht der Beruf Zahnärztin oder Zahnarzt. Angestellt brauchst du ein Gehalt über der Jahresarbeitsentgeltgrenze, mit eigener Praxis hast du die Wahl. Ein Blick auf Gehaltsabrechnung, Niederlassungsplan und Familiensituation zeigt dir, ob die Frage jetzt oder erst später ansteht. Ein Gespräch ist sinnvoll, bevor du der Kasse den Austritt erklärst, denn danach lässt sich die Entscheidung nur schwer zurückdrehen.
 
-*Allgemeine Information, keine individuelle Beratung. Stand: 19.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 02.01.2027. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen.*

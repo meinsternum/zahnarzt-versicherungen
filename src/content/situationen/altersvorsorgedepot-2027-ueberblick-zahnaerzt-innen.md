@@ -111,7 +111,6 @@ Einige Fragen beantwortet der Gesetzestext nicht (Stand 28.11.2026):
 - **Anweisungen der Finanzverwaltung:** Unsere Beiträge zum Altersvorsorgedepot stützen sich auf den Gesetzestext. Anweisungen des Bundesfinanzministeriums, wie die Finanzämter die Änderungen ab 2027 anwenden sollen, sind darin nicht berücksichtigt.
 - **Einwilligung beim Versorgungswerk:** Das Gesetz nennt Form und Frist, regelt aber nicht im Einzelnen, wie das Versorgungswerk die Einwilligung entgegennimmt.
 - **Früherer Beginn der Auszahlung:** Ob eine vorgezogene Altersrente des Versorgungswerks als Leistung aus einem gesetzlichen Alterssicherungssystem zählt, sagt der Gesetzestext nicht ausdrücklich.
-- **Werte für 2027:** Die Beispielrechnungen zum Beitrag an das Versorgungswerk in unseren Beiträgen nutzen die Werte für 2026.
 
 ## Worauf du achten kannst
 

@@ -220,7 +220,7 @@ export const grafiken = {
       titel: 'Drei Punkte bestimmen die Lücke',
       karten: [
         { kopf: 'Dein Bedarf', punkte: ['Lebensstil, Verpflichtungen, Wohnsituation', 'Eine allgemeine Zahl gibt es nicht'] },
-        { kopf: 'Die Beitragsgrenze', punkte: ['Beitragsbemessungsgrenze 2026: 101.400 € im Jahr', 'Beitragssatz 2026: 18,6 Prozent', 'Darüber wächst der Pflichtbeitrag nicht mit'] },
+        { kopf: 'Die Beitragsgrenze', punkte: ['Beitragsbemessungsgrenze 2027: 106.200 € im Jahr', 'Beitragssatz 2027: 18,6 Prozent', 'Darüber wächst der Pflichtbeitrag nicht mit'] },
         { kopf: 'Die Preisentwicklung', punkte: ['Inflationsrate 2025: 2,2 Prozent', 'Oktober 2026: 2,8 Prozent', 'Gemessene Werte der Vergangenheit'] },
       ],
     },
@@ -512,7 +512,7 @@ export const grafiken = {
       titel: 'Zeitachse bei Krankheit (angestellt, gesetzlich versichert)',
       schritte: [
         { titel: 'Woche 1 bis 6', text: 'Dein Arbeitgeber zahlt das Gehalt weiter' },
-        { titel: 'Ab Woche 7', text: 'Krankengeld: 70 Prozent des Bruttos, höchstens 90 Prozent des Nettos, 2026 höchstens 4.068,75 € im Monat' },
+        { titel: 'Ab Woche 7', text: 'Krankengeld: 70 Prozent des Bruttos, höchstens 90 Prozent des Nettos, 2027 höchstens 4.462,50 € im Monat' },
         { titel: 'Längstens 78 Wochen', text: 'Für dieselbe Krankheit innerhalb von drei Jahren, die Entgeltfortzahlung zählt mit' },
       ],
     },
@@ -521,7 +521,7 @@ export const grafiken = {
       titel: 'Fiktives Beispiel: Gehalt und Krankengeld',
       spalten: ['Brutto im Monat', 'Krankengeld höchstens', 'Abstand zum Brutto'],
       zeilen: [
-        ['7.000 €', '4.068,75 €', '2.931,25 €'],
+        ['7.000 €', '4.462,50 €', '2.537,50 €'],
         ['5.000 €', '3.500 €', '1.500 €'],
       ],
       fuss: 'Ohne Steuern und Abzüge. Die Grenze von 90 Prozent des Nettos kann das Krankengeld weiter senken.',
@@ -877,19 +877,19 @@ export const grafiken = {
       spalten: ['Situation', 'Krankenversicherung'],
       zeilen: [
         ['Angestellt, auch in der Vorbereitungsassistenz, Gehalt bis zur Grenze', 'Versicherungspflicht in der gesetzlichen Kasse'],
-        ['Angestellt, regelmäßiges Jahresgehalt über der Grenze (2026: 77.400 Euro)', 'versicherungsfrei: freiwillig gesetzlich oder privat'],
+        ['Angestellt, regelmäßiges Jahresgehalt über der Grenze (2027: 84.150 Euro)', 'versicherungsfrei: freiwillig gesetzlich oder privat'],
         ['Eigene Zahnarztpraxis, hauptberuflich selbstständig', 'nicht versicherungspflichtig: privat oder, nach ausreichender Vorversicherung, freiwillig gesetzlich'],
         ['Ab 55 eigentlich wieder versicherungspflichtig, vorher fünf Jahre nicht gesetzlich versichert', 'trotzdem versicherungsfrei, wenn du mindestens die Hälfte dieser Zeit versicherungsfrei, befreit oder selbstständig warst'],
       ],
     },
     {
       typ: 'ablauf', nach: 'Wie läuft der Wechsel als angestellte Zahnärztin oder angestellter Zahnarzt?',
-      titel: 'Fiktives Beispiel: Wechsel bei 7.000 Euro Monatsgehalt',
+      titel: 'Fiktives Beispiel: Wechsel bei 7.500 Euro Monatsgehalt',
       schritte: [
-        { titel: 'Gehalt 2026', text: '12 × 7.000 Euro = 84.000 Euro, über der Grenze von 77.400 Euro' },
-        { titel: 'Prüfung Folgejahr', text: 'Die Versicherungspflicht endet nur, wenn das Gehalt auch über der Grenze für 2027 liegt' },
+        { titel: 'Gehalt 2027', text: '12 × 7.500 Euro = 90.000 Euro, über der Grenze von 84.150 Euro' },
+        { titel: 'Prüfung Folgejahr', text: 'Die Versicherungspflicht endet nur, wenn das Gehalt auch über der Grenze für 2028 liegt' },
         { titel: 'Hinweis der Kasse', text: 'Ohne Austritt binnen zwei Wochen geht es freiwillig gesetzlich weiter' },
-        { titel: 'Ab 01.01.2027', text: 'Privat versichert, wenn der Austritt erklärt und die PKV nachgewiesen ist' },
+        { titel: 'Ab 01.01.2028', text: 'Privat versichert, wenn der Austritt erklärt und die PKV nachgewiesen ist' },
       ],
       fuss: 'Annahme: Gehaltserhöhung in bestehender Stelle, festes Gehalt, zwölf Monatsgehälter.',
     },
