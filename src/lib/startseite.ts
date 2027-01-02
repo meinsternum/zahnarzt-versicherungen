@@ -4,14 +4,14 @@
 // Quelle: Herkunft des Wortlauts (bestehende Startseite, Über-uns-Seite, Pflichthinweis).
 
 export const hero = {
-  h1: 'Absicherung für Zahnärzt*innen: Antworten auf konkrete Fragen', // bestehende Startseite
+  h1: 'Was passiert mit Praxis und Einkommen, wenn du nicht behandeln kannst?', // Patrick, 02.01.2027
   lead: {
     text: 'Vom Berufsstart bis zur Praxisabgabe.', // neues Design, 26.11.2026 (Patrick: mehr Text braucht es nicht)
     entwurf: false,
   },
   cta: 'Termin wählen', // neues Design, 26.11.2026
   zweit: 'Zu den Fragen', // bestehende Startseite
-  eyebrow: 'Für Zahnärzt*innen',
+  eyebrow: 'Absicherung für Zahnärzt*innen', // erste Zeile der H1, damit der Suchbegriff in der Überschrift bleibt
   vertrauen: 'Jede Antwort nennt ihre Quellen und ihren Stand.', // Sachaussage zur Seite, siehe Seitenregeln
 };
 
@@ -21,10 +21,10 @@ export const laufbahn = {
   h2: 'Fragen nach Laufbahn',
   lead: 'Such dir die Stufe aus, auf der du gerade stehst.',
   stufen: [
-    { titel: 'Studium und Berufsstart', text: 'Der Berufsstart legt Weichen für Absicherung und Vorsorge.', themen: ['berufsunfaehigkeit', 'krankenversicherung', 'altersvorsorge'] },
-    { titel: 'Assistenz und Anstellung', text: 'Als Angestellte*r gelten andere Regeln als in der eigenen Praxis.', themen: ['berufsunfaehigkeit', 'berufshaftpflicht', 'rechtsschutz', 'krankenversicherung'] },
-    { titel: 'Praxis gründen oder übernehmen', text: 'Mit Gründung oder Übernahme kommen neue Risiken und Pflichten dazu.', themen: ['praxisinhalt', 'praxisausfall', 'rechtsschutz', 'cyber', 'berufshaftpflicht'] },
-    { titel: 'Praxis führen und abgeben', text: 'Im laufenden Betrieb und vor der Abgabe lohnt ein Blick auf bestehende Verträge.', themen: ['praxisausfall', 'unfallversicherung', 'altersvorsorge', 'krankenversicherung'] },
+    { titel: 'Studium und Berufsstart', text: 'Was solltest du vor der ersten Stelle absichern?', themen: ['berufsunfaehigkeit', 'krankenversicherung', 'altersvorsorge'] },
+    { titel: 'Assistenz und Anstellung', text: 'Bist du über die Praxis ausreichend haftpflichtversichert?', themen: ['berufsunfaehigkeit', 'berufshaftpflicht', 'rechtsschutz', 'krankenversicherung'] },
+    { titel: 'Praxis gründen oder übernehmen', text: 'Was regelst du, bevor du unterschreibst?', themen: ['praxisinhalt', 'praxisausfall', 'rechtsschutz', 'cyber', 'berufshaftpflicht'] },
+    { titel: 'Praxis führen und abgeben', text: 'Wer zahlt die laufenden Kosten, wenn du ausfällst?', themen: ['praxisausfall', 'unfallversicherung', 'altersvorsorge', 'krankenversicherung'] },
   ],
 };
 
