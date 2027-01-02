@@ -4,7 +4,7 @@ titel: "BGW für Zahnärzt*innen mit Praxis: freiwillig versichern"
 kurzantwort: "Nein. Als Inhaberin oder Inhaber einer Zahnarztpraxis bist du nicht automatisch gesetzlich unfallversichert, dein angestelltes Team dagegen schon. Du kannst dich bei der BGW freiwillig gegen Arbeits- und Wegeunfälle sowie Berufskrankheiten versichern und die Versicherungssumme selbst wählen."
 metaDescription: "Warum Zahnärzt*innen mit eigener Praxis nicht gesetzlich unfallversichert sind und wie die freiwillige Versicherung bei der BGW funktioniert."
 status: freigegeben
-stand: "2026-11-25"
+stand: "2027-01-02"
 pruefenBis: "2027-11-25"
 reihenfolge: 91
 quellen:
@@ -16,6 +16,8 @@ quellen:
     url: "https://www.gesetze-im-internet.de/sgb_7/__47.html"
   - titel: "§ 56 SGB VII, Voraussetzungen und Höhe des Rentenanspruchs (gesetze-im-internet.de)"
     url: "https://www.gesetze-im-internet.de/sgb_7/__56.html"
+  - titel: "Sozialversicherungsrechengrößen-Verordnung 2027 (BGBl. 2026 I Nr. 387), § 1 (Bezugsgröße 2027)"
+    url: "https://www.recht.bund.de/bgbl/1/2026/387/VO"
   - titel: "Satzung der Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege (BGW) vom 24.05.2024 in der Fassung des 1. Nachtrags, gültig ab 01.01.2026"
     url: "https://www.bgw-online.de/resource/blob/19550/62d38354ba27176b249b47f4695e05a3/bgw03-04-004-satzung-der-bgw-data.pdf"
   - titel: "BGW: Freiwillige Versicherung für Ärztinnen und Ärzte, Merkblatt BGW 03-04-010, Stand 04/2022"
@@ -30,7 +32,7 @@ faq:
   - frage: "Wie melde ich mich bei der BGW freiwillig an?"
     antwort: "Mit einem schriftlichen oder elektronischen Antrag an die BGW, in dem du die gewünschte Versicherungssumme angibst. Ohne Angabe gilt die Mindestversicherungssumme. Der Schutz beginnt mit dem Tag nach dem Eingang des Antrags, wenn du keinen späteren Zeitpunkt wählst."
   - frage: "Wie hoch kann die Versicherungssumme bei der BGW sein?"
-    antwort: "Mindestens 60 Prozent der Bezugsgröße, eines Rechenwerts der Sozialversicherung, höchstens 120.000 Euro nach der Satzung der BGW (Fassung gültig ab 01.01.2026). Die Summe wird auf volle 1.000 Euro aufgerundet."
+    antwort: "Mindestens 60 Prozent der Bezugsgröße, eines Rechenwerts der Sozialversicherung, höchstens 120.000 Euro nach der Satzung der BGW (Fassung gültig ab 01.01.2026). Die Summe wird auf volle 1.000 Euro aufgerundet, 2027 sind es mindestens 30.000 Euro."
   - frage: "Zahlt die BGW auch bei einem Unfall in der Freizeit?"
     antwort: "Nein. Die BGW leistet nur bei Arbeitsunfällen, Wegeunfällen und Berufskrankheiten. Für Unfälle in der Freizeit brauchst du eine private Unfallversicherung."
   - frage: "Ab wann zahlt die BGW eine Rente?"
@@ -97,7 +99,7 @@ Beispiele aus der Zahnarztpraxis können eine Schnittverletzung an der Hand oder
 
 ## Welche Versicherungssumme ist sinnvoll?
 
-Die Versicherungssumme beträgt nach der Satzung der BGW mindestens 60 Prozent der Bezugsgröße, eines Rechenwerts der Sozialversicherung, und höchstens 120.000 Euro (Fassung gültig ab 01.01.2026). Innerhalb dieses Rahmens wählst du selbst, aufgerundet auf volle 1.000 Euro.
+Die Versicherungssumme beträgt nach der Satzung der BGW mindestens 60 Prozent der Bezugsgröße, eines Rechenwerts der Sozialversicherung, und höchstens 120.000 Euro (Fassung gültig ab 01.01.2026). Innerhalb dieses Rahmens wählst du selbst, aufgerundet auf volle 1.000 Euro. 2027 liegt die Untergrenze bei 30.000 Euro.
 
 *Fiktives Beispiel.* Ein Zahnarzt mit eigener Praxis ist freiwillig bei der BGW versichert und hat 120.000 Euro als Versicherungssumme gewählt. Er hat einen Arbeitsunfall in der Praxis.
 
@@ -127,4 +129,4 @@ Wir empfehlen Zahnärzt\*innen mit eigener Praxis, die freiwillige BGW-Versicher
 
 Dein Team ist über die BGW versichert, du selbst nur, wenn du dich anmeldest. Der Antrag geht schriftlich oder elektronisch, und die Versicherungssumme bestimmt, was im Ernstfall ankommt. Ein Gespräch ist sinnvoll, wenn du gerade gründest oder übernimmst oder wenn du nicht weißt, ob und mit welcher Summe du heute bei der BGW versichert bist.
 
-*Allgemeine Information, keine individuelle Beratung. Stand: 25.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen und die Satzung der BGW.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 02.01.2027. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen und die Satzung der BGW.*

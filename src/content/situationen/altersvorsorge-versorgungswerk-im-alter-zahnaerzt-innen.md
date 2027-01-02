@@ -4,8 +4,8 @@ titel: "Reicht das Versorgungswerk im Alter für Zahnärzt*innen?"
 kurzantwort: "Aus unserer Erfahrung für viele Zahnärzt*innen nicht ganz. Beispielsweise in Westfalen-Lippe und Niedersachsen orientiert sich der Pflichtbeitrag am Höchstbeitrag der gesetzlichen Rentenversicherung. Wer mehr verdient, sichert dort nur einen Teil seines Einkommens ab. Ob eine Lücke entsteht, hängt von deinem Bedarf ab."
 metaDescription: "Wie bei Zahnärzt*innen trotz Versorgungswerk eine Rentenlücke entsteht: Beitragsgrenze, Anpassung, Inflation. Mit Satzungsbeispielen und fiktiver Rechnung."
 status: freigegeben
-stand: "2026-11-16"
-pruefenBis: "2027-01-15"
+stand: "2027-01-02"
+pruefenBis: "2027-11-15"
 reihenfolge: 21
 quellen:
   - titel: "Satzung des Versorgungswerkes der Zahnärztekammer Westfalen-Lippe, Stand Juli 2026, §§ 3, 6, 7, 14, 15, 16, 18, 19, 37, 38, 51, 52, 69"
@@ -14,17 +14,17 @@ quellen:
     url: "https://zkn.de/wp-content/uploads/2024/06/ABH-gueltig-ab-01.02.2024.pdf"
   - titel: "Bundeszahnärztekammer: Schritte in das zahnärztliche Berufsleben (Pflichtmitgliedschaft)"
     url: "https://www.bzaek.de/fileadmin/PDFs/b/schritte_in_das_zahnaerztliche_berufsleben.pdf"
-  - titel: "Sozialversicherungsrechengrößen-Verordnung 2026, § 4 Abs. 1 Nr. 1 (gesetze-im-internet.de)"
-    url: "https://www.gesetze-im-internet.de/svbezgrv_2026/BJNR1160A0025.html"
-  - titel: "Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2026 (gesetze-im-internet.de)"
-    url: "https://www.gesetze-im-internet.de/rvbeitrsbek_2026/BJNR1230A0025.html"
+  - titel: "Sozialversicherungsrechengrößen-Verordnung 2027 (BGBl. 2026 I Nr. 387), § 5"
+    url: "https://www.recht.bund.de/bgbl/1/2026/387/VO"
+  - titel: "Bekanntmachung der Beitragssätze in der Rentenversicherung für das Jahr 2027 (BGBl. 2026 I Nr. 375)"
+    url: "https://www.recht.bund.de/bgbl/1/2026/375/VO"
   - titel: "Statistisches Bundesamt: Inflationsrate im Jahr 2025 bei +2,2 % (Pressemitteilung Nr. 019 vom 16.01.2026, Korrekturfassung)"
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_019_611.html"
   - titel: "Statistisches Bundesamt: Inflationsrate im Oktober 2026 bei +2,8 % (Pressemitteilung Nr. 392 vom 11.11.2026)"
     url: "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html"
 faq:
   - frage: "Wie hoch ist der Beitrag zum Versorgungswerk?"
-    antwort: "Das regelt deine Satzung. Beispielsweise in Westfalen-Lippe entspricht die allgemeine Pflichtabgabe dem Höchstbeitrag zur gesetzlichen Rentenversicherung, in Niedersachsen dem Beitrag für Angestellte mit Einkommen über der Beitragsbemessungsgrenze. 2026 sind das 18,6 Prozent von 101.400 Euro, also 18.860,40 Euro im Jahr."
+    antwort: "Das regelt deine Satzung. Beispielsweise in Westfalen-Lippe entspricht die allgemeine Pflichtabgabe dem Höchstbeitrag zur gesetzlichen Rentenversicherung, in Niedersachsen dem Beitrag für Angestellte mit Einkommen über der Beitragsbemessungsgrenze. 2027 sind das 18,6 Prozent von 106.200 Euro, also 19.753,20 Euro im Jahr."
   - frage: "Wann bekomme ich die Altersrente?"
     antwort: "Beispielsweise in Westfalen-Lippe ab dem Monat nach dem 67. Geburtstag, vorgezogen und dauerhaft gekürzt ab 62. Für ältere Mitglieder gelten Übergangsregeln. In Niedersachsen hängt das Rentenalter vom Jahrgang ab. Maßgeblich ist die Satzung deines Versorgungswerks."
   - frage: "Wird meine Rente aus dem Versorgungswerk an die Preise angepasst?"
@@ -77,7 +77,7 @@ Einen Betrag in Euro kannst du der Satzung nicht entnehmen. Die verlässlichste 
 
 An die gesetzliche Rentenversicherung, genauer an ihre Beitragsbemessungsgrenze. Das ist die Einkommensgrenze, bis zu der Rentenbeiträge berechnet werden. Für das Einkommen darüber fällt kein Beitrag mehr an.
 
-2026 liegt die Beitragsbemessungsgrenze bei 101.400 Euro im Jahr, der Beitragssatz bei 18,6 Prozent. Daraus ergibt sich ein Höchstbeitrag von 18.860,40 Euro im Jahr. Die Werte ändern sich jedes Jahr.
+2027 liegt die Beitragsbemessungsgrenze bei 106.200 Euro im Jahr, der Beitragssatz bei 18,6 Prozent. Daraus ergibt sich ein Höchstbeitrag von 19.753,20 Euro im Jahr. Die Werte ändern sich jedes Jahr.
 
 **Beispiel Westfalen-Lippe.** Die Pflichtabgabe entspricht dem Höchstbeitrag zur gesetzlichen Rentenversicherung und ändert sich mit ihm. Mit eigener Praxis kannst du beantragen, dass deine tatsächlichen Einkünfte zugrunde gelegt werden, wenn sie darunter liegen. Bist du angestellt und verdienst weniger als die Grenze, zahlst du den Betrag, der sonst an die Rentenversicherung ginge.
 
@@ -140,4 +140,4 @@ Aus unserer Sicht ist das Versorgungswerk eine gute Grundlage, für Zahnärzt\*i
 
 Das Versorgungswerk ist eine solide Grundlage, aber es bildet hohe Einkommen nur bis zur Beitragsgrenze ab, und eine Anpassung an die Preise ist nicht zugesagt. Rechne deine Lücke einmal mit echten Zahlen. Ein Gespräch lohnt sich, wenn dein Einkommen deutlich über der Beitragsbemessungsgrenze liegt oder du nicht weißt, was dein Versorgungswerk dir heute zusagt.
 
-*Allgemeine Information, keine individuelle Beratung. Stand: 16.11.2026.*
+*Allgemeine Information, keine individuelle Beratung. Stand: 02.01.2027.*

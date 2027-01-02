@@ -4,8 +4,8 @@ titel: "Wie hoch sollte die BU-Rente für Zahnärzt*innen sein?"
 kurzantwort: "Eine feste Zahl gibt es nicht. Für Zahnärzt*innen rechnen wir so: laufende Ausgaben und Verpflichtungen, die bei Berufsunfähigkeit weiterlaufen, abzüglich dessen, was das Versorgungswerk sicher zahlt. Rechne dabei immer auch den Fall, dass das Versorgungswerk nicht zahlt."
 metaDescription: "Wie Zahnärzt*innen die Höhe ihrer BU-Rente herleiten: Ausgaben, Verpflichtungen, Versorgungswerk und Steuer. Mit fiktivem Rechenbeispiel."
 status: freigegeben
-stand: "2026-11-16"
-pruefenBis: "2027-11-16"
+stand: "2027-01-02"
+pruefenBis: "2027-11-15"
 reihenfolge: 13
 quellen:
   - titel: "§ 172 VVG, Berufsunfähigkeit (gesetze-im-internet.de)"
@@ -95,7 +95,7 @@ Der Abstand zwischen beiden Fällen ist der eigentliche Punkt. Wer nur mit Fall 
 
 ## Wird die BU-Rente besteuert?
 
-Ja, aber nicht immer gleich. Das Einkommensteuergesetz unterscheidet zwei Wege. Renten unter anderem aus berufsständischen Versorgungseinrichtungen wie dem Versorgungswerk werden mit einem Besteuerungsanteil besteuert. Das ist der Teil der Rente, der steuerpflichtig ist, und er hängt vom Jahr des Rentenbeginns ab. Für 2026 sind es 84 Prozent. Andere Leibrenten, also Renten, die an das Leben einer Person geknüpft sind, werden nur mit ihrem Ertragsanteil besteuert, also mit dem Teil, der als Ertrag gilt. Für zeitlich begrenzte Renten gibt es dafür eine eigene Tabelle. Welche Regel für deine konkrete Rente gilt, klärt deine Steuerberatung. In der Rechnung solltest du die Steuer aber nicht vergessen.
+Ja, aber nicht immer gleich. Das Einkommensteuergesetz unterscheidet zwei Wege. Renten unter anderem aus berufsständischen Versorgungseinrichtungen wie dem Versorgungswerk werden mit einem Besteuerungsanteil besteuert. Das ist der Teil der Rente, der steuerpflichtig ist, und er hängt vom Jahr des Rentenbeginns ab. Für 2027 sind es 84,5 Prozent. Andere Leibrenten, also Renten, die an das Leben einer Person geknüpft sind, werden nur mit ihrem Ertragsanteil besteuert, also mit dem Teil, der als Ertrag gilt. Für zeitlich begrenzte Renten gibt es dafür eine eigene Tabelle. Welche Regel für deine konkrete Rente gilt, klärt deine Steuerberatung. In der Rechnung solltest du die Steuer aber nicht vergessen.
 
 ## Worauf du achten kannst
 
@@ -113,4 +113,4 @@ Wir empfehlen, die BU-Rente so zu planen, dass sie auch im ungünstigen Fall ohn
 
 Die richtige BU-Rente ergibt sich aus deinen Zahlen, nicht aus einer Faustregel. Rechne mit und ohne Versorgungswerk, dann siehst du, wie groß deine Lücke im ungünstigen Fall ist. Ein Gespräch lohnt sich, wenn du die Rechnung einmal mit jemandem durchgehen willst, der sie oft macht.
 
-*Allgemeine Information, keine individuelle Beratung oder Steuerberatung. Stand: 16.11.2026. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen und die Satzung deines Versorgungswerks.*
+*Allgemeine Information, keine individuelle Beratung oder Steuerberatung. Stand: 02.01.2027. Verträge unterscheiden sich, maßgeblich sind deine Versicherungsbedingungen und die Satzung deines Versorgungswerks.*
